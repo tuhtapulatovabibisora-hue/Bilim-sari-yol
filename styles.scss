@@ -1,0 +1,9 @@
+@import "styles.css";
+
+$brand-green: #2f7251;
+$page-background: #f6f7f2;
+
+:root {
+  --green: #{$brand-green};
+  --page: #{$page-background};
+}

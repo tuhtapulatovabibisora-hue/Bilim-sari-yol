@@ -1,0 +1,152 @@
+<!doctype html>
+<html lang="uz">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f6f7f2">
+  <meta name="description" content="Bilim sari yo‘l — matematika bilimingizni aniqlang va qiziqarli testlar bilan rivojlantiring.">
+  <title>Bilim sari yo‘l — Matematika olami</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+  <script src="app.js" defer></script>
+</head>
+<body>
+  <div class="loader" id="loader" aria-label="Sayt yuklanmoqda">
+    <div class="loader__mark">∑</div>
+    <p>Bilim sari yo‘l</p>
+    <span class="loader__track"><i></i></span>
+  </div>
+
+  <div class="app-shell" id="app">
+    <header class="site-header">
+      <a class="brand" href="#" aria-label="Bilim sari yo‘l bosh sahifa" data-home>
+        <span class="brand__icon">∑</span>
+        <span class="brand__text">bilim<span>sari yo‘l</span></span>
+      </a>
+      <nav class="main-nav" aria-label="Asosiy navigatsiya">
+        <a href="#home" data-i18n="navHome">Bosh sahifa</a>
+        <a href="#topics" data-i18n="navTopics">Mavzular</a>
+        <a href="#about" data-i18n="navAbout">Biz haqimizda</a>
+      </nav>
+      <div class="header-actions">
+        <label class="language-select">
+          <span class="sr-only">Tilni tanlang</span>
+          <select id="language-select" aria-label="Tilni tanlang">
+            <option value="uz">UZ</option>
+            <option value="en">EN</option>
+            <option value="ru">RU</option>
+          </select>
+        </label>
+        <button class="theme-toggle" id="theme-toggle" type="button" aria-label="Rang mavzusini almashtirish" title="Rang mavzusini almashtirish">
+          <svg class="icon-sun" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4"></circle><path d="M12 2v2m0 16v2M4.93 4.93l1.42 1.42m11.3 11.3 1.42 1.42M2 12h2m16 0h2M4.93 19.07l1.42-1.42m11.3-11.3 1.42-1.42"></path></svg>
+          <svg class="icon-moon" viewBox="0 0 24 24" aria-hidden="true"><path d="M20.2 15.4A8.5 8.5 0 0 1 8.6 3.8 8.6 8.6 0 1 0 20.2 15.4Z"></path></svg>
+        </button>
+        <button class="profile-button" id="profile-button" type="button"><span class="profile-avatar">S</span><span id="profile-name">Salom!</span></button>
+        <button class="menu-toggle" id="menu-toggle" type="button" aria-label="Menyuni ochish"><span></span><span></span><span></span></button>
+      </div>
+    </header>
+
+    <main>
+      <section class="hero section-wrap" id="home">
+        <div class="hero__copy">
+          <span class="eyebrow"><span class="eyebrow__dot"></span><span data-i18n="heroEyebrow">MATEMATIKA OLAMIGA XUSH KELIBSIZ</span></span>
+          <h1 data-i18n="heroTitle">Bilimingizni sinang,<br><em>o‘z darajangizni</em> toping.</h1>
+          <p class="hero__description" data-i18n="heroDescription">Qiziqarli savollar, yangi mavzular va o‘zingizga mos o‘rganish yo‘li — barchasi shu yerda.</p>
+          <div class="hero__actions">
+            <button class="button button--primary" id="start-diagnostic" type="button"><span data-i18n="heroButton">Darajamni aniqlash</span><span class="button__arrow">↗</span></button>
+            <a class="text-link" href="#topics"><span data-i18n="exploreTopics">Mavzularni ko‘rish</span><span>↓</span></a>
+          </div>
+          <div class="hero__proof"><div class="avatar-stack"><span>✦</span><span>π</span><span>√</span></div><p><strong data-i18n="heroProofStrong">Bilimni kashf eting</strong><br><span data-i18n="heroProofText">Har kuni kichik qadam — katta natija</span></p></div>
+        </div>
+        <div class="hero-art" aria-label="Matematika belgilaridan iborat bezak">
+          <div class="hero-art__ring hero-art__ring--outer"></div><div class="hero-art__ring hero-art__ring--inner"></div>
+          <span class="math-float math-float--one">π</span><span class="math-float math-float--two">÷</span><span class="math-float math-float--three">√</span><span class="math-float math-float--four">x²</span>
+          <div class="hero-art__card">
+            <div class="mini-chart"><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span></div>
+            <div class="hero-art__equation">f(x) = <span>?</span></div><div class="hero-art__caption"><span class="status-dot"></span><span data-i18n="alwaysLearning">O‘rganish davom etmoqda</span></div>
+          </div>
+          <div class="floating-note"><span class="floating-note__icon">✦</span><div><strong>25</strong><small data-i18n="challengeQuestions">ta sinov savoli</small></div></div>
+          <div class="floating-note floating-note--bottom"><span class="floating-note__icon floating-note__icon--green">✓</span><div><strong data-i18n="yourPace">Sizning sur’atingiz</strong><small data-i18n="yourPath">Sizga mos o‘rganish yo‘li</small></div></div>
+        </div>
+        <div class="hero__scribble" aria-hidden="true">x + y = ∞</div>
+      </section>
+
+      <section class="stats section-wrap" aria-label="Platforma haqida">
+        <div class="stat"><strong>20<span>+</span></strong><span data-i18n="statTopics">muhim mavzu</span></div>
+        <div class="stat"><strong>300<span>+</span></strong><span data-i18n="statQuestions">mashq savollari</span></div>
+        <div class="stat"><strong>3</strong><span data-i18n="statLanguages">qulay til</span></div>
+        <div class="stats__note"><span>✳</span><span data-i18n="statNote">Har bir savol — yangi imkoniyat</span></div>
+      </section>
+
+      <section class="diagnostic section-wrap" id="diagnostic">
+        <div class="section-heading">
+          <div><span class="eyebrow"><span class="eyebrow__dot"></span><span data-i18n="diagnosticEyebrow">BIRINCHI QADAM</span></span><h2 data-i18n="diagnosticTitle">Matematika darajangiz<br>qanday ekan?</h2></div>
+          <p data-i18n="diagnosticDescription">Turli qiyinlikdagi 25 ta savolga javob bering. Natijangiz va o‘rganishingiz kerak bo‘lgan mavzularni bilib oling.</p>
+        </div>
+        <div class="diagnostic-card">
+          <div class="diagnostic-card__left"><div class="diagnostic-card__icon">✎</div><div><span class="card-kicker" data-i18n="diagnosticCardKicker">BILIMINGIZNI KASHF ETING</span><h3 data-i18n="diagnosticCardTitle">Darajani aniqlash testi</h3><p data-i18n="diagnosticCardText">25 ta savol <span>·</span> Taxminan 10 daqiqa <span>·</span> Bepul</p></div></div>
+          <button class="button button--dark" id="begin-test" type="button"><span data-i18n="beginTest">Testni boshlash</span><span class="button__arrow">↗</span></button>
+          <span class="diagnostic-card__decor">?</span>
+        </div>
+      </section>
+
+      <section class="topics-section" id="topics">
+        <div class="section-wrap">
+          <div class="section-heading section-heading--topics">
+            <div><span class="eyebrow"><span class="eyebrow__dot"></span><span data-i18n="topicsEyebrow">O‘RGANISHNI DAVOM ETTIRING</span></span><h2 data-i18n="topicsTitle">Qaysi mavzuni<br>kashf etamiz?</h2></div>
+            <p data-i18n="topicsDescription">Qiziqqan mavzuingizni tanlang va 15 ta savoldan iborat mashqni boshlang. Har bir to‘g‘ri javob sizni oldinga yetaklaydi.</p>
+          </div>
+          <div class="topic-filters" id="topic-filters" role="group" aria-label="Mavzular filtri"></div>
+          <div class="topic-grid" id="topic-grid"></div>
+          <div class="topics-footer"><span data-i18n="topicsCount">20 ta mavzu — cheksiz imkoniyat</span><span class="topics-footer__line"></span><span>01 — 20</span></div>
+        </div>
+      </section>
+
+      <section class="quote-section section-wrap" id="about">
+        <div class="quote-mark">“</div><blockquote data-i18n="quote">Matematika — shunchaki sonlar emas. Bu dunyoni ko‘rishning yangi usuli.</blockquote>
+        <p><span class="quote-line"></span><span data-i18n="quoteAuthor">Bilim sari yo‘l falsafasi</span></p>
+      </section>
+      <section class="fact-strip" aria-label="Matematika faktlari"><span class="fact-strip__label"><span>✳</span><span data-i18n="factLabel">BILASIZMI?</span></span><div class="fact-strip__viewport"><div class="fact-strip__track" id="fact-track"></div></div><span class="fact-strip__sparkle">✧</span></section>
+    </main>
+    <footer class="site-footer section-wrap"><a class="brand brand--footer" href="#" data-home><span class="brand__icon">∑</span><span class="brand__text">bilim<span>sari yo‘l</span></span></a><p data-i18n="footerText">Bilim sari yo‘l — har bir javob yangi imkoniyat.</p><span>© 2025 <span data-i18n="footerRights">Barcha huquqlar himoyalangan</span></span></footer>
+  </div>
+
+  <div class="modal-backdrop" id="registration-modal" role="dialog" aria-modal="true" aria-labelledby="registration-title" hidden>
+    <form class="modal registration-card" id="registration-form">
+      <button class="modal-close" type="button" data-close-registration aria-label="Yopish">×</button>
+      <div class="modal-logo">∑</div><span class="eyebrow"><span class="eyebrow__dot"></span><span data-i18n="welcomeEyebrow">SIZNING SAYOHATINGIZ BOSHLANADI</span></span>
+      <h2 id="registration-title" data-i18n="welcomeTitle">Xush kelibsiz!</h2><p data-i18n="welcomeText">Boshlash uchun ismingizni kiriting. Siz uchun shaxsiy o‘rganish yo‘lini tayyorlaymiz.</p>
+      <label class="form-label" for="student-name" data-i18n="nameLabel">Ismingiz</label><input id="student-name" name="name" type="text" maxlength="32" autocomplete="given-name" required data-i18n-placeholder="namePlaceholder" placeholder="Masalan, Madina">
+      <p class="form-error" id="name-error" aria-live="polite"></p><button class="button button--primary button--full" type="submit"><span data-i18n="enterButton">Boshlash</span><span class="button__arrow">↗</span></button>
+      <span class="registration-card__foot" data-i18n="privacyNote">Ro‘yxatdan o‘tish tez va bepul</span>
+    </form>
+  </div>
+
+  <div class="modal-backdrop" id="quiz-modal" role="dialog" aria-modal="true" aria-labelledby="quiz-title" hidden>
+    <div class="modal quiz-modal">
+      <div class="quiz-top"><div class="quiz-brand"><span class="brand__icon">∑</span><span id="quiz-mode-label">Darajani aniqlash testi</span></div><button class="modal-close" id="close-quiz" type="button" aria-label="Testni yopish">×</button></div>
+      <div class="quiz-progress"><div class="quiz-progress__meta"><span id="question-count">Savol 1 / 25</span><span id="question-percent">4%</span></div><div class="progress-track"><span id="progress-fill"></span></div></div>
+      <div class="quiz-content" id="quiz-content">
+        <div class="question-category" id="question-category"></div><h2 class="quiz-question" id="quiz-title"></h2><div class="answer-list" id="answer-list"></div>
+      </div>
+      <div class="quiz-bottom"><span id="quiz-hint">Javobni tanlang</span><button class="button button--primary" id="next-question" type="button" disabled><span data-i18n="nextQuestion">Keyingi savol</span><span class="button__arrow">→</span></button></div>
+    </div>
+  </div>
+
+  <div class="modal-backdrop" id="result-modal" role="dialog" aria-modal="true" aria-labelledby="result-title" hidden>
+    <div class="modal result-modal">
+      <button class="modal-close" id="close-result" type="button" aria-label="Natijani yopish">×</button>
+      <div class="result-confetti" aria-hidden="true"><span>✳</span><span>✦</span><span>＋</span></div>
+      <div class="result-badge" id="result-badge">B</div><span class="eyebrow"><span class="eyebrow__dot"></span><span data-i18n="resultEyebrow">SIZNING NATIJANGIZ</span></span>
+      <h2 id="result-title">Ajoyib natija!</h2><p class="result-subtitle" id="result-subtitle"></p>
+      <div class="result-score"><strong id="score-number">0</strong><span>/ <span id="score-total">25</span></span><small data-i18n="correctAnswers">to‘g‘ri javob</small></div>
+      <div class="level-result"><span data-i18n="yourLevel">Sizning darajangiz</span><strong id="level-name"></strong><p id="level-description"></p></div>
+      <div class="mistakes-panel" id="mistakes-panel"><h3 data-i18n="reviewMistakes">Ko‘rib chiqish kerak</h3><div id="mistakes-list"></div></div>
+      <div class="result-actions"><button class="button button--primary" id="retry-quiz" type="button"><span data-i18n="tryAgain">Yana bir urinish</span><span class="button__arrow">↻</span></button><button class="button button--outline" id="close-result-continue" type="button" data-i18n="continueLearning">O‘rganishni davom ettirish</button></div>
+    </div>
+  </div>
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+</body>
+</html>
