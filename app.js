@@ -17,7 +17,7 @@ const translations = {
     quoteAuthor: "Bilim sari yo‘l falsafasi", factLabel: "BILASIZMI?", footerText: "Bilim sari yo‘l — har bir javob yangi imkoniyat.",
     footerRights: "Barcha huquqlar himoyalangan", welcomeEyebrow: "SIZNING SAYOHATINGIZ BOSHLANADI",
     welcomeTitle: "Xush kelibsiz!", welcomeText: "Boshlash uchun ismingizni kiriting. Siz uchun shaxsiy o‘rganish yo‘lini tayyorlaymiz.",
-    nameLabel: "Ismingiz", namePlaceholder: "Masalan, Madina", enterButton: "Boshlash", privacyNote: "Ro‘yxatdan o‘tish tez va bepul",
+    nameLabel: "Ismingiz", namePlaceholder: "Masalan, Bibisora", enterButton: "Boshlash", privacyNote: "Ro‘yxatdan o‘tish tez va bepul",
     nextQuestion: "Keyingi savol", selectAnswer: "Javobni tanlang", answerSelected: "Javob tanlandi",
     question: "Savol", of: "/", resultEyebrow: "SIZNING NATIJANGIZ", correctAnswers: "to‘g‘ri javob",
     yourLevel: "Sizning darajangiz", reviewMistakes: "Xatolarni ko‘rib chiqish", tryAgain: "Yana bir urinish",
