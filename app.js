@@ -1,11 +1,12 @@
 const translations = {
   uz: {
-    navHome: "Bosh sahifa", navTopics: "Mavzular", navAbout: "Biz haqimizda",
-    heroEyebrow: "MATEMATIKA OLAMIGA XUSH KELIBSIZ", heroTitle: "Bilimingizni sinang,<br><em>o‘z darajangizni</em> toping.",
-    heroDescription: "Qiziqarli savollar, yangi mavzular va o‘zingizga mos o‘rganish yo‘li — barchasi shu yerda.",
+    navHome: "Bosh sahifa", navMath: "Matematika", navEnglish: "Ingliz tili", navTopics: "Mavzular", navAbout: "Biz haqimizda",
+    heroEyebrow: "BILIM SAYOHATINGIZ BU YERDA BOSHLANADI", heroTitle: "Bilimingizni sinang,<br><em>salohiyatingizni</em> kashf eting.",
+    heroDescription: "Qiziqarli testlar, turli fanlar va aniq natijalar — bilim yo‘lida har bir qadamingizni sezilarli qilamiz.",
     heroButton: "Darajamni aniqlash", exploreTopics: "Mavzularni ko‘rish", heroProofStrong: "Bilimni kashf eting",
     heroProofText: "Har kuni kichik qadam — katta natija", alwaysLearning: "O‘rganish davom etmoqda",
-    challengeQuestions: "ta sinov savoli", yourPace: "Sizning sur’atingiz", yourPath: "Sizga mos o‘rganish yo‘li",
+    challengeQuestions: "ta sinov savoli", heroResultLabel: "Natija", heroResultTitle: "Bilimingiz <span>oshmoqda!</span>",
+    yourPace: "Sizning sur’atingiz", yourPath: "Sizga mos o‘rganish yo‘li",
     statTopics: "muhim mavzu", statQuestions: "mashq savollari", statLanguages: "qulay til",
     statNote: "Har bir savol — yangi imkoniyat", diagnosticEyebrow: "BIRINCHI QADAM",
     diagnosticTitle: "Matematika darajangiz<br>qanday ekan?", diagnosticDescription: "Turli qiyinlikdagi 25 ta savolga javob bering. Natijangiz va o‘rganishingiz kerak bo‘lgan mavzularni bilib oling.",
@@ -13,7 +14,7 @@ const translations = {
     diagnosticCardText: "25 ta savol <span>·</span> Taxminan 10 daqiqa <span>·</span> Bepul", beginTest: "Testni boshlash",
     topicsEyebrow: "O‘RGANISHNI DAVOM ETTIRING", topicsTitle: "Qaysi mavzuni<br>kashf etamiz?",
     topicsDescription: "Qiziqqan mavzuingizni tanlang va 15 ta savoldan iborat mashqni boshlang. Har bir to‘g‘ri javob sizni oldinga yetaklaydi.",
-    topicsCount: "20 ta mavzu — cheksiz imkoniyat", quote: "Matematika — shunchaki sonlar emas. Bu dunyoni ko‘rishning yangi usuli.",
+    topicsCount: "20 ta mavzu — cheksiz imkoniyat", quote: "Bilim — hech qachon tugamaydigan yo‘l. Har bir savol sizni o‘z salohiyatingizga bir qadam yaqinlashtiradi.",
     quoteAuthor: "Bilim sari yo‘l falsafasi", factLabel: "BILASIZMI?", footerText: "Bilim sari yo‘l — har bir javob yangi imkoniyat.",
     footerRights: "Barcha huquqlar himoyalangan", welcomeEyebrow: "SIZNING SAYOHATINGIZ BOSHLANADI",
     welcomeTitle: "Xush kelibsiz!", welcomeText: "Boshlash uchun ismingizni kiriting. Siz uchun shaxsiy o‘rganish yo‘lini tayyorlaymiz.",
@@ -35,15 +36,28 @@ const translations = {
     nameRequired: "Iltimos, ismingizni kiriting.", loading: "Yuklanmoqda…", exitConfirm: "Testdan chiqmoqchimisiz? Hozirgi natija saqlanmaydi.",
     factIntro: "Matematikadan qiziqarli faktlar", quizDiagnostic: "Darajani aniqlash testi",
     categoryNumbers: "Sonlar va arifmetika", categoryAlgebra: "Algebra", categoryGeometry: "Geometriya",
-    categoryMore: "Mantiq va tahlil", minutes: "daqiqa"
+    categoryMore: "Mantiq va tahlil", minutes: "daqiqa",
+    englishEyebrow: "IKKINCHI QADAM", englishTitle: "Ingliz tili darajangizni<br>aniqlang.",
+    englishDescription: "20 ta turli qiyinlikdagi savol bilan English bilimlaringizni sinang. Natija, daraja va xatolaringiz bo‘yicha tushuntirish olin.",
+    englishDiagnosticKicker: "ENGLISH LEVEL TEST", englishDiagnosticTitle: "Ingliz tili darajasini aniqlash",
+    englishDiagnosticText: "20 ta savol <span>·</span> Taxminan 8 daqiqa <span>·</span> Bepul", beginEnglishTest: "Testni boshlash",
+    englishTopicsEyebrow: "O‘RGANISHNI DAVOM ETTIRING", englishTopicsTitle: "Qaysi mavzuni<br>kashf etamiz?",
+    englishTopicsDescription: "Har bir mavzuda 15 ta interaktiv savol — grammatika, so‘z boyligi, tinglab tushunish va nutq ko‘nikmalari.",
+    englishTopicsCount: "20 ta mavzu · 300 ta savol", englishFactLabel: "ENGLISH FACTS",
+    englishDiagnostic: "Ingliz tili darajasini aniqlash", englishLevel1Desc: "Asosiy so‘zlar va oddiy jumlalar bilan boshlang.",
+    englishLevel2Desc: "Oddiy kundalik mavzularda mustahkamlaning va grammatika asoslarini takrorlang.",
+    englishLevel3Desc: "Kundalik muloqotga tayyor bo‘lasiz. Murakkabroq matnlar bilan mashq qiling.",
+    englishLevel4Desc: "Kuchli English darajasi! Murakkab grammatik tuzilma va so‘zlarni qo‘llay olasiz.",
+    englishLevel5Desc: "Ajoyib! Englishni erkin, aniq va ishonchli ravishda ishlatasiz."
   },
   en: {
-    navHome: "Home", navTopics: "Topics", navAbout: "About",
-    heroEyebrow: "WELCOME TO THE WORLD OF MATH", heroTitle: "Test your knowledge,<br><em>discover your level.</em>",
-    heroDescription: "Interesting questions, new topics, and a learning path made for you — all in one place.",
+    navHome: "Home", navMath: "Mathematics", navEnglish: "English", navTopics: "Topics", navAbout: "About",
+    heroEyebrow: "YOUR LEARNING JOURNEY STARTS HERE", heroTitle: "Test your knowledge,<br><em>discover your potential.</em>",
+    heroDescription: "Engaging tests, diverse subjects, and clear results — every step moves your knowledge forward.",
     heroButton: "Find my level", exploreTopics: "Explore topics", heroProofStrong: "Discover what you know",
     heroProofText: "Small steps every day lead to big results", alwaysLearning: "Learning in progress",
-    challengeQuestions: "challenge questions", yourPace: "At your own pace", yourPath: "A path made for you",
+    challengeQuestions: "challenge questions", heroResultLabel: "Result", heroResultTitle: "Your knowledge <span>grows!</span>",
+    yourPace: "At your own pace", yourPath: "A path made for you",
     statTopics: "key topics", statQuestions: "practice questions", statLanguages: "languages",
     statNote: "Every question is a new opportunity", diagnosticEyebrow: "YOUR FIRST STEP",
     diagnosticTitle: "What's your math<br>level?", diagnosticDescription: "Answer 25 questions of varying difficulty. Discover your result and what to learn next.",
@@ -51,7 +65,7 @@ const translations = {
     diagnosticCardText: "25 questions <span>·</span> About 10 minutes <span>·</span> Free", beginTest: "Start the test",
     topicsEyebrow: "KEEP LEARNING", topicsTitle: "What will you<br>explore today?",
     topicsDescription: "Choose a topic you like and start a 15-question practice. Every correct answer takes you a step further.",
-    topicsCount: "20 topics — endless possibilities", quote: "Mathematics is not just numbers. It is a new way to see the world.",
+    topicsCount: "20 topics — endless possibilities", quote: "Knowledge is a journey without an end. Every question brings you closer to your potential.",
     quoteAuthor: "The Bilim sari yo‘l philosophy", factLabel: "DID YOU KNOW?", footerText: "Bilim sari yo‘l — every answer opens a new possibility.",
     footerRights: "All rights reserved", welcomeEyebrow: "YOUR JOURNEY STARTS HERE",
     welcomeTitle: "Welcome!", welcomeText: "Enter your name to begin. We'll prepare a learning path just for you.",
@@ -73,15 +87,28 @@ const translations = {
     nameRequired: "Please enter your name.", loading: "Loading…", exitConfirm: "Leave the test? Your current progress will be lost.",
     factIntro: "Fun facts about mathematics", quizDiagnostic: "Math level assessment",
     categoryNumbers: "Numbers & arithmetic", categoryAlgebra: "Algebra", categoryGeometry: "Geometry",
-    categoryMore: "Logic & analysis", minutes: "min"
+    categoryMore: "Logic & analysis", minutes: "min",
+    englishEyebrow: "YOUR SECOND STEP", englishTitle: "Discover your<br>English level.",
+    englishDescription: "Test your English with 20 questions of varying difficulty. See your level, result, and clear feedback for every mistake.",
+    englishDiagnosticKicker: "ENGLISH LEVEL TEST", englishDiagnosticTitle: "English level assessment",
+    englishDiagnosticText: "20 questions <span>·</span> About 8 minutes <span>·</span> Free", beginEnglishTest: "Start the test",
+    englishTopicsEyebrow: "KEEP LEARNING", englishTopicsTitle: "Which topic will<br>you explore?",
+    englishTopicsDescription: "15 interactive questions in every topic — grammar, vocabulary, reading, listening, and speaking skills.",
+    englishTopicsCount: "20 topics · 300 questions", englishFactLabel: "ENGLISH FACTS",
+    englishDiagnostic: "English level assessment", englishLevel1Desc: "Start with basic words and simple sentences.",
+    englishLevel2Desc: "Build confidence with everyday topics and review core grammar.",
+    englishLevel3Desc: "You are ready for everyday conversations. Practice longer texts and richer vocabulary.",
+    englishLevel4Desc: "Strong English skills! You can use advanced grammar and vocabulary confidently.",
+    englishLevel5Desc: "Outstanding! You communicate in English clearly, accurately, and confidently."
   },
   ru: {
-    navHome: "Главная", navTopics: "Темы", navAbout: "О нас",
-    heroEyebrow: "ДОБРО ПОЖАЛОВАТЬ В МИР МАТЕМАТИКИ", heroTitle: "Проверьте знания,<br><em>узнайте свой уровень.</em>",
-    heroDescription: "Интересные вопросы, новые темы и индивидуальный путь обучения — всё в одном месте.",
+    navHome: "Главная", navMath: "Математика", navEnglish: "Английский", navTopics: "Темы", navAbout: "О нас",
+    heroEyebrow: "ВАШ ПУТЬ К ЗНАНИЯМ НАЧИНАЕТСЯ ЗДЕСЬ", heroTitle: "Проверьте знания,<br><em>откройте свой потенциал.</em>",
+    heroDescription: "Интересные тесты, разные предметы и понятные результаты — каждый шаг развивает ваши знания.",
     heroButton: "Определить уровень", exploreTopics: "Посмотреть темы", heroProofStrong: "Откройте свои знания",
     heroProofText: "Маленький шаг каждый день — большой результат", alwaysLearning: "Обучение продолжается",
-    challengeQuestions: "вопросов испытания", yourPace: "В вашем темпе", yourPath: "Ваш личный путь обучения",
+    challengeQuestions: "вопросов испытания", heroResultLabel: "Результат", heroResultTitle: "Ваши знания <span>растут!</span>",
+    yourPace: "В вашем темпе", yourPath: "Ваш личный путь обучения",
     statTopics: "важных тем", statQuestions: "вопросов для практики", statLanguages: "языка",
     statNote: "Каждый вопрос — новая возможность", diagnosticEyebrow: "ВАШ ПЕРВЫЙ ШАГ",
     diagnosticTitle: "Каков ваш уровень<br>математики?", diagnosticDescription: "Ответьте на 25 вопросов разной сложности. Узнайте свой результат и какие темы изучать дальше.",
@@ -89,7 +116,7 @@ const translations = {
     diagnosticCardText: "25 вопросов <span>·</span> Около 10 минут <span>·</span> Бесплатно", beginTest: "Начать тест",
     topicsEyebrow: "ПРОДОЛЖАЙТЕ УЧИТЬСЯ", topicsTitle: "Какую тему<br>изучим сегодня?",
     topicsDescription: "Выберите интересующую тему и начните практику из 15 вопросов. Каждый правильный ответ приближает вас к цели.",
-    topicsCount: "20 тем — безграничные возможности", quote: "Математика — это не только числа. Это новый способ увидеть мир.",
+    topicsCount: "20 тем — безграничные возможности", quote: "Знания — это путь без конца. Каждый вопрос приближает вас к вашему потенциалу.",
     quoteAuthor: "Философия Bilim sari yo‘l", factLabel: "ЗНАЛИ ЛИ ВЫ?", footerText: "Bilim sari yo‘l — каждый ответ открывает новые возможности.",
     footerRights: "Все права защищены", welcomeEyebrow: "ВАШ ПУТЬ НАЧИНАЕТСЯ",
     welcomeTitle: "Добро пожаловать!", welcomeText: "Введите имя, чтобы начать. Мы подготовим индивидуальный путь обучения.",
@@ -111,7 +138,19 @@ const translations = {
     nameRequired: "Пожалуйста, введите имя.", loading: "Загрузка…", exitConfirm: "Выйти из теста? Текущий результат не сохранится.",
     factIntro: "Интересные факты о математике", quizDiagnostic: "Тест на уровень математики",
     categoryNumbers: "Числа и арифметика", categoryAlgebra: "Алгебра", categoryGeometry: "Геометрия",
-    categoryMore: "Логика и анализ", minutes: "мин"
+    categoryMore: "Логика и анализ", minutes: "мин",
+    englishEyebrow: "ВАШ ВТОРОЙ ШАГ", englishTitle: "Узнайте свой<br>уровень английского.",
+    englishDescription: "Проверьте английский на 20 вопросах разной сложности. Узнайте уровень, результат и разбор каждой ошибки.",
+    englishDiagnosticKicker: "ENGLISH LEVEL TEST", englishDiagnosticTitle: "Тест на уровень английского",
+    englishDiagnosticText: "20 вопросов <span>·</span> Около 8 минут <span>·</span> Бесплатно", beginEnglishTest: "Начать тест",
+    englishTopicsEyebrow: "ПРОДОЛЖАЙТЕ УЧИТЬСЯ", englishTopicsTitle: "Какую тему<br>изучим сегодня?",
+    englishTopicsDescription: "По 15 интерактивных вопросов в каждой теме — грамматика, слова, чтение, аудирование и речь.",
+    englishTopicsCount: "20 тем · 300 вопросов", englishFactLabel: "ENGLISH FACTS",
+    englishDiagnostic: "Тест на уровень английского", englishLevel1Desc: "Начните с базовых слов и простых предложений.",
+    englishLevel2Desc: "Укрепите знания в повседневных темах и повторите основную грамматику.",
+    englishLevel3Desc: "Вы готовы к обычному общению. Практикуйте длинные тексты и более богатый словарный запас.",
+    englishLevel4Desc: "Сильный уровень! Вы уверенно используете сложную грамматику и лексику.",
+    englishLevel5Desc: "Прекрасно! Вы свободно и точно общаетесь на английском."
   }
 };
 
@@ -137,6 +176,52 @@ const topicSeed = [
   ["probability", "more", "Ehtimollik", "Probability", "Вероятность", "◌", "more"],
   ["statistics", "more", "Statistika va mantiq", "Statistics & logic", "Статистика и логика", "▥", "more"]
 ];
+
+const englishTopicSeed = [
+  ["alphabet", "basics", "Alifbo", "Alphabet", "Алфавит", "Aa", "Basics"],
+  ["pronouns", "grammar", "Olmoshlar", "Pronouns", "Местоимения", "I", "Grammar"],
+  ["articles", "grammar", "Artikllar", "Articles", "Артикли", "a/an", "Grammar"],
+  ["present-simple", "grammar", "Present Simple", "Present Simple", "Present Simple", "V1", "Grammar"],
+  ["present-continuous", "grammar", "Present Continuous", "Present Continuous", "Present Continuous", "ing", "Grammar"],
+  ["past-simple", "grammar", "Past Simple", "Past Simple", "Past Simple", "V2", "Grammar"],
+  ["future", "grammar", "Kelajak zamonlar", "Future tenses", "Будущие времена", "will", "Grammar"],
+  ["comparisons", "grammar", "Qiyoslash", "Comparisons", "Сравнения", "er", "Grammar"],
+  ["prepositions", "grammar", "Predloglar", "Prepositions", "Предлоги", "in/on", "Grammar"],
+  ["modal-verbs", "grammar", "Modal fe’llar", "Modal verbs", "Модальные глаголы", "can", "Grammar"],
+  ["daily-vocabulary", "vocabulary", "Kundalik so‘zlar", "Daily vocabulary", "Повседневные слова", "Hi!", "Vocabulary"],
+  ["travel", "vocabulary", "Sayohat", "Travel", "Путешествия", "✈", "Vocabulary"],
+  ["food", "vocabulary", "Ovqat va ichimlik", "Food & drinks", "Еда и напитки", "☕", "Vocabulary"],
+  ["work", "vocabulary", "Ish va kasb", "Work & careers", "Работа и профессии", "💼", "Vocabulary"],
+  ["nature", "vocabulary", "Tabiat", "Nature", "Природа", "🌿", "Vocabulary"],
+  ["phrasal-verbs", "vocabulary", "Phrasal verbs", "Phrasal verbs", "Фразовые глаголы", "get", "Vocabulary"],
+  ["reading", "skills", "O‘qish tushunishi", "Reading comprehension", "Понимание текста", "A…", "Skills"],
+  ["listening", "skills", "Tinglab tushunish", "Listening", "Аудирование", "♪", "Skills"],
+  ["writing", "skills", "Yozma nutq", "Writing", "Письмо", "✎", "Skills"],
+  ["speaking", "skills", "Og‘zaki nutq", "Speaking", "Говорение", "●)", "Skills"]
+];
+
+const englishTopicDescriptions = {
+  alphabet: ["Harflar, tartib va talaffuz.", "Letters, order, and pronunciation.", "Буквы, порядок и произношение."],
+  pronouns: ["Shaxs va egalik olmoshlari.", "Personal and possessive pronouns.", "Личные и притяжательные местоимения."],
+  articles: ["A, an va the artikllari.", "The articles a, an, and the.", "Артикли a, an и the."],
+  "present-simple": ["Kundalik odatlar va faktlar.", "Daily habits and facts.", "Повседневные привычки и факты."],
+  "present-continuous": ["Hozir davom etayotgan harakatlar.", "Actions happening now.", "Действия, происходящие сейчас."],
+  "past-simple": ["O‘tgan kundagi voqealar.", "Events in the past.", "События в прошлом."],
+  future: ["Reja, bashorat va qarorlar.", "Plans, predictions, and decisions.", "Планы, прогнозы и решения."],
+  comparisons: ["Sifatlarni taqqoslash.", "Compare adjectives.", "Сравнение прилагательных."],
+  prepositions: ["Vaqt va joy predloglari.", "Prepositions of time and place.", "Предлоги времени и места."],
+  "modal-verbs": ["Qobiliyat, ruxsat va maslahat.", "Ability, permission, and advice.", "Возможность, разрешение и совет."],
+  "daily-vocabulary": ["Kundalik muloqot uchun so‘zlar.", "Words for everyday conversations.", "Слова для повседневного общения."],
+  travel: ["Safar, aeroport va yo‘l ko‘rsatma.", "Travel, airports, and directions.", "Путешествия, аэропорт и направления."],
+  food: ["Taomlar, ichimliklar va buyurtma.", "Meals, drinks, and ordering.", "Блюда, напитки и заказ."],
+  work: ["Kasb, ish joyi va vazifalar.", "Jobs, workplaces, and duties.", "Профессии, работа и обязанности."],
+  nature: ["Hayvonlar, ob-havo va tabiat.", "Animals, weather, and nature.", "Животные, погода и природа."],
+  "phrasal-verbs": ["Kundalik phrasal verblar.", "Common phrasal verbs.", "Распространённые фразовые глаголы."],
+  reading: ["Matnni tushunib, savollarga javob bering.", "Understand a text and answer questions.", "Понимайте текст и отвечайте на вопросы."],
+  listening: ["Qisqa audio vaziyatlarni tushuning.", "Understand short audio situations.", "Понимайте короткие аудио-ситуации."],
+  writing: ["Jumlalar va qisqa matn yozing.", "Write sentences and short texts.", "Пишите предложения и короткие тексты."],
+  speaking: ["Oddiy savol-javob va nutq.", "Simple questions and spoken responses.", "Простые вопросы и устные ответы."]
+};
 
 const topicDescriptions = {
   arithmetic: ["Amallar tartibi va hisoblash.", "Order of operations and calculation.", "Порядок действий и вычисления."],
@@ -167,6 +252,12 @@ const categoryLabels = {
   ru: { numbers: "Числа", algebra: "Алгебра", geometry: "Геометрия", more: "Логика" }
 };
 
+const englishCategoryLabels = {
+  uz: { basics: "Asoslar", grammar: "Grammatika", vocabulary: "So‘z boyligi", skills: "Ko‘nikmalar" },
+  en: { basics: "Basics", grammar: "Grammar", vocabulary: "Vocabulary", skills: "Skills" },
+  ru: { basics: "Основы", grammar: "Грамматика", vocabulary: "Словарь", skills: "Навыки" }
+};
+
 const diagnosticQuestions = [
   ["7 + 8 = ?", "7 + 8 = ?", "7 + 8 = ?", ["13", "14", "15", "16"], 2, "numbers"],
   ["36 ÷ 6 = ?", "36 ÷ 6 = ?", "36 ÷ 6 = ?", ["5", "6", "7", "8"], 1, "numbers"],
@@ -195,6 +286,29 @@ const diagnosticQuestions = [
   ["Mashina 2 soatda 120 km yurdi. Tezligi qancha?", "A car travels 120 km in 2 hours. What is its speed?", "Автомобиль проехал 120 км за 2 часа. Какова его скорость?", ["40 km/h", "50 km/h", "60 km/h", "80 km/h"], 2, "more"]
 ];
 
+const englishDiagnosticQuestions = [
+  ["Choose the correct sentence.", "She ___ a teacher.", ["is", "are", "am", "be"], 0, "grammar", "Use “is” with the third-person singular she."],
+  ["Choose the correct article.", "I have ___ apple.", ["a", "an", "the", "no article"], 1, "grammar", "Use “an” before a vowel sound."],
+  ["Complete the sentence.", "They ___ football every Saturday.", ["plays", "play", "playing", "played"], 1, "grammar", "Use the base verb with “they” in Present Simple."],
+  ["Choose the opposite of “early”.", "Early", ["late", "fast", "soon", "quiet"], 0, "vocabulary", "The opposite of early is late."],
+  ["Choose the correct plural.", "One child, two ___ .", ["childs", "children", "childes", "child"], 1, "grammar", "“Children” is the irregular plural of child."],
+  ["Choose the correct preposition.", "The book is ___ the table.", ["at", "in", "on", "under"], 2, "grammar", "Use “on” for an object on a surface."],
+  ["Complete the sentence.", "I ___ to the cinema yesterday.", ["go", "went", "gone", "going"], 1, "grammar", "Use Past Simple “went” for yesterday."],
+  ["Choose the correct question.", "___ your name?", ["Who", "Where", "What", "Why"], 2, "grammar", "Use “What” to ask for a name."],
+  ["Choose the correct comparative.", "This road is ___ than that road.", ["wide", "wider", "widest", "more wide"], 1, "grammar", "Add “-er” to the short adjective wide."],
+  ["Choose the best response.", "How are you?", ["I am fine, thank you.", "I am 20 years.", "I have a book.", "It is Monday."], 0, "speaking", "“I am fine, thank you” is a natural response."],
+  ["Choose the correct word.", "A place where you can buy food is a ___.", ["hospital", "supermarket", "library", "hotel"], 1, "vocabulary", "A supermarket is a place to buy food."],
+  ["Complete the sentence.", "We ___ dinner now.", ["have", "are having", "had", "has"], 1, "grammar", "Use Present Continuous for an action happening now."],
+  ["Choose the correct modal verb.", "You ___ wear a seat belt in a car.", ["must", "may", "would", "did"], 0, "grammar", "“Must” expresses an important rule."],
+  ["Choose the correct synonym.", "Enormous", ["very large", "very small", "very quiet", "very old"], 0, "vocabulary", "Enormous means very large."],
+  ["Choose the correct sentence.", "___", ["He doesn't like coffee.", "He don't like coffee.", "He isn't likes coffee.", "He not like coffee."], 0, "grammar", "Use “doesn't” with he/she/it."],
+  ["Read: “Maya wakes up at 7 and walks to school.” When does Maya wake up?", "", ["At 7", "At 8", "At noon", "At night"], 0, "reading", "The text says she wakes up at 7."],
+  ["Choose the correct phrase.", "I would like to ___ a table.", ["book", "cook", "drive", "build"], 0, "vocabulary", "You book a table at a restaurant."],
+  ["Complete the sentence.", "If it rains, we ___ at home.", ["stay", "stayed", "will stay", "staying"], 2, "grammar", "Use “will stay” in the main clause of this conditional."],
+  ["Choose the correct word.", "The opposite of “cheap” is ___.", ["expensive", "easy", "small", "light"], 0, "vocabulary", "Expensive is the opposite of cheap."],
+  ["Choose the most natural sentence.", "Which sentence is correct?", ["There are two chairs in the room.", "There is two chairs in the room.", "There are two chair in the room.", "There two chairs is in the room."], 0, "writing", "Use “there are” with a plural noun."]
+];
+
 const facts = {
   uz: [
     "Nol raqami Hindistonda taxminan 1 500 yil avval kashf etilgan.",
@@ -216,6 +330,30 @@ const facts = {
     "Цифры числа пи (π) бесконечны и не повторяются.",
     "На шахматной доске 64 клетки.",
     "Любое число, умноженное на ноль, равно нулю."
+  ]
+};
+
+const englishFacts = {
+  uz: [
+    "English tilida 26 ta harf bor.",
+    "“I” so‘zi har doim bosh harf bilan yoziladi.",
+    "English tilida eng ko‘p ishlatiladigan so‘z — “the”.",
+    "Qisqa “the” artikli uchta turli talaffuzga ega.",
+    "English tili dunyo bo‘yicha 1 milliarddan ortiq odam tomonidan o‘rganiladi."
+  ],
+  en: [
+    "English has 26 letters.",
+    "The word “I” is always capitalized.",
+    "The most common English word is “the”.",
+    "The short word “the” has three different pronunciations.",
+    "More than one billion people are learning English worldwide."
+  ],
+  ru: [
+    "В английском алфавите 26 букв.",
+    "Слово «I» всегда пишется с заглавной буквы.",
+    "Самое частое английское слово — «the».",
+    "Короткое слово «the» произносится тремя разными способами.",
+    "Английский изучают более миллиарда человек по всему миру."
   ]
 };
 
@@ -248,7 +386,9 @@ function applyLanguage() {
   $(".profile-avatar").textContent = studentName ? studentName.trim().charAt(0).toUpperCase() : "S";
   renderFilters();
   renderTopics();
+  renderEnglishTopics();
   renderFacts();
+  renderEnglishFacts();
   if (!$("#quiz-modal").hidden && quizQuestions.length) renderQuestion();
 }
 
@@ -279,10 +419,33 @@ function renderTopics() {
   }).join("");
 }
 
+function getEnglishTopic(topic) {
+  const index = language === "uz" ? 2 : language === "en" ? 3 : 4;
+  return { id: topic[0], category: topic[1], name: topic[index], icon: topic[5], group: topic[6] };
+}
+
+function renderEnglishTopics() {
+  $("#english-topic-grid").innerHTML = englishTopicSeed.map((entry, index) => {
+    const topic = getEnglishTopic(entry);
+    const description = englishTopicDescriptions[topic.id][language === "uz" ? 0 : language === "en" ? 1 : 2];
+    const complete = localStorage.getItem(`bilim-english-topic-done-${topic.id}`) === "1";
+    return `<article class="english-topic-card english-topic-card--${topic.category}" style="--card-delay:${index * 45}ms">
+      <div class="topic-card__top"><span class="topic-card__icon">${topic.icon}</span><span class="topic-card__number">${String(index + 1).padStart(2, "0")}</span></div>
+      <span class="topic-card__category">${englishCategoryLabels[language][topic.category]}</span><h3>${topic.name}</h3>
+      <p>${description}</p><div class="topic-card__bottom"><span>${complete ? `<span class="topic-done">✓ ${t("topicDone")}</span>` : `15 ${t("topicProgress")}`}</span><button type="button" class="topic-start" data-english-topic="${topic.id}" aria-label="${t("startTopic")} ${topic.name}">${complete ? "↻" : "↗"}</button></div>
+    </article>`;
+  }).join("");
+}
+
 function renderFacts() {
   const factsForLanguage = facts[language];
   const items = [...factsForLanguage, ...factsForLanguage];
   $("#fact-track").innerHTML = items.map((fact) => `<span class="fact-item"><span>✳</span>${fact}</span>`).join("");
+}
+
+function renderEnglishFacts() {
+  const items = [...englishFacts.en, ...englishFacts.en];
+  $("#english-fact-track").innerHTML = items.map((fact) => `<span class="fact-item"><span>✦</span>${fact}</span>`).join("");
 }
 
 function makeQ(uz, en, ru, options, correct, category, explanation) {
@@ -477,6 +640,172 @@ function makeTopicQuestion(topicId, i) {
   return makeQ("12 + 8 = ?", "12 + 8 = ?", "12 + 8 = ?", ["20", "18", "22", "16"], 0, "numbers");
 }
 
+const englishTopicQuestionBank = {
+  alphabet: [
+    ["Which letter comes after B?", ["A", "C", "D", "E"], 1, "C comes after B."],
+    ["Which letter comes before M?", ["L", "N", "K", "O"], 0, "L comes before M."],
+    ["Which letter is a vowel?", ["B", "C", "A", "D"], 2, "A is a vowel."],
+    ["Which letter is last in the alphabet?", ["W", "X", "Y", "Z"], 3, "Z is the last letter."],
+    ["Which word starts with a consonant?", ["apple", "orange", "book", "egg"], 2, "Book starts with the consonant B."]
+  ],
+  pronouns: [
+    ["Complete: ___ am a student.", ["I", "He", "They", "We"], 0, "Use I with am."],
+    ["Complete: ___ are my friends.", ["He", "She", "They", "It"], 2, "Use they with are."],
+    ["Choose the possessive: This is ___ book.", ["my", "me", "I", "mine"], 0, "My shows possession before a noun."],
+    ["Complete: Anna likes ___ dog.", ["her", "she", "hers", "him"], 0, "Her is the possessive adjective for Anna."],
+    ["Choose the object pronoun: Please help ___.", ["we", "us", "our", "ours"], 1, "Us is the object form of we."]
+  ],
+  articles: [
+    ["Choose: ___ orange.", ["a", "an", "the", "no article"], 1, "Use an before a vowel sound."],
+    ["Choose: ___ university.", ["a", "an", "the", "no article"], 0, "Use a because university begins with a consonant sound."],
+    ["Choose: I saw ___ moon.", ["a", "an", "the", "no article"], 2, "Use the for a unique object."],
+    ["Choose: She has ___ idea.", ["a", "an", "the", "no article"], 1, "Use an before idea."],
+    ["Choose: ___ water is cold.", ["a", "an", "the", "no article"], 3, "No article is needed with uncountable water here."]
+  ],
+  "present-simple": [
+    ["Complete: He ___ every morning.", ["run", "runs", "running", "ran"], 1, "Add -s to the verb with he."],
+    ["Complete: We ___ English on Mondays.", ["study", "studies", "studying", "studied"], 0, "Use the base verb with we."],
+    ["Choose the question: ___ she live here?", ["Do", "Does", "Is", "Are"], 1, "Use does with she."],
+    ["Choose the negative: They ___ like rain.", ["doesn't", "don't", "aren't", "isn't"], 1, "Use don't with they."],
+    ["Complete: The sun ___ in the east.", ["rise", "rises", "rising", "rose"], 1, "Use rises for a general fact."]
+  ],
+  "present-continuous": [
+    ["Complete: I ___ studying now.", ["am", "is", "are", "be"], 0, "Use am with I."],
+    ["Complete: She ___ cooking.", ["am", "is", "are", "be"], 1, "Use is with she."],
+    ["Complete: They ___ playing outside.", ["am", "is", "are", "be"], 2, "Use are with they."],
+    ["Choose the question: ___ he sleeping?", ["Do", "Does", "Is", "Are"], 2, "Use is with he."],
+    ["Choose the negative: We ___ waiting.", ["isn't", "aren't", "don't", "doesn't"], 1, "Use aren't with we."]
+  ],
+  "past-simple": [
+    ["Complete: I ___ a letter yesterday.", ["write", "writes", "wrote", "writing"], 2, "Wrote is the Past Simple of write."],
+    ["Complete: She ___ home at 6.", ["leave", "leaves", "left", "leaving"], 2, "Left is the Past Simple of leave."],
+    ["Complete: We ___ a great film.", ["watch", "watched", "watching", "watches"], 1, "Add -ed to watch in Past Simple."],
+    ["Choose the question: ___ you visit London?", ["Do", "Did", "Does", "Are"], 1, "Use did for Past Simple questions."],
+    ["Choose the negative: He ___ come.", ["didn't", "doesn't", "don't", "wasn't"], 0, "Use didn't before the base verb."]
+  ],
+  future: [
+    ["Complete: I ___ call you tomorrow.", ["will", "am", "did", "have"], 0, "Use will for a future decision."],
+    ["Choose: We ___ visiting Paris next month.", ["are", "will be", "did", "have"], 1, "Use will be or are going to for a future plan."],
+    ["Complete: Look at the clouds. It ___ rain.", ["will", "is going to", "did", "has"], 1, "Use is going to for a prediction based on evidence."],
+    ["Choose the negative: She ___ come.", ["won't", "don't", "doesn't", "isn't"], 0, "Won't is the contraction of will not."],
+    ["Complete: Tomorrow ___ Monday.", ["is", "will be", "was", "are"], 1, "Use will be for a future fact."]
+  ],
+  comparisons: [
+    ["Complete: A car is ___ than a bicycle.", ["fast", "faster", "fastest", "more fast"], 1, "Add -er for a comparative."],
+    ["Complete: This is the ___ day.", ["hot", "hotter", "hottest", "most hot"], 2, "Use the superlative hottest."],
+    ["Complete: This book is ___ than that one.", ["interesting", "more interesting", "most interesting", "interest"], 1, "Use more with a long adjective."],
+    ["Complete: My bag is ___ yours.", ["big as", "as big as", "bigger", "the biggest"], 1, "Use as + adjective + as."],
+    ["Complete: She is the ___ student.", ["good", "better", "best", "more good"], 2, "Best is the superlative of good."]
+  ],
+  prepositions: [
+    ["Choose: The meeting is ___ Monday.", ["in", "on", "at", "by"], 1, "Use on with days."],
+    ["Choose: We meet ___ 10 o'clock.", ["in", "on", "at", "by"], 2, "Use at with exact times."],
+    ["Choose: I live ___ Tashkent.", ["in", "on", "at", "by"], 0, "Use in with a city."],
+    ["Choose: The keys are ___ the desk.", ["in", "on", "at", "by"], 1, "Use on for a surface."],
+    ["Choose: The cafe is ___ the bank.", ["next to", "on", "at", "in"], 0, "Next to means beside."]
+  ],
+  "modal-verbs": [
+    ["Complete: I ___ swim.", ["can", "must", "should", "would"], 0, "Can expresses ability."],
+    ["Complete: You ___ see a doctor.", ["can", "should", "may", "mustn't"], 1, "Should gives advice."],
+    ["Complete: You ___ park here.", ["mustn't", "can", "should", "would"], 0, "Mustn't expresses prohibition."],
+    ["Complete: ___ I open the window?", ["Can", "Should", "Must", "Would"], 0, "Can asks for permission."],
+    ["Complete: He ___ be at home; his car is outside.", ["may", "must", "can't", "shouldn't"], 1, "Must expresses a strong conclusion."]
+  ],
+  "daily-vocabulary": [
+    ["What do you say when meeting someone?", ["Good morning", "Goodbye", "Sorry", "Thank you"], 0, "Good morning is a greeting."],
+    ["Choose the opposite of “happy”.", ["sad", "busy", "tired", "kind"], 0, "Sad is the opposite of happy."],
+    ["What is a “neighbour”?", ["A person living near you", "A teacher", "A doctor", "A driver"], 0, "A neighbour lives near you."],
+    ["Choose the correct word: I ___ to bed at 10.", ["go", "eat", "drive", "buy"], 0, "Use go to bed."],
+    ["Choose a place to sleep.", ["bedroom", "kitchen", "garage", "garden"], 0, "A bedroom is for sleeping."]
+  ],
+  travel: [
+    ["Where do planes take off?", ["airport", "station", "hotel", "museum"], 0, "Planes take off from an airport."],
+    ["A ticket for a train is called a ___ .", ["train ticket", "menu", "passport", "map"], 0, "A train ticket allows travel by train."],
+    ["Choose: A place to stay is a ___.", ["hotel", "airport", "bus stop", "port"], 0, "A hotel provides accommodation."],
+    ["Choose the direction: opposite of left.", ["right", "straight", "back", "near"], 0, "Right is the opposite of left."],
+    ["What do you show at border control?", ["passport", "menu", "ticket", "map"], 0, "A passport identifies a traveller."]
+  ],
+  food: [
+    ["Which one is a drink?", ["bread", "water", "cheese", "rice"], 1, "Water is a drink."],
+    ["Choose: I would like a cup of ___.", ["tea", "chair", "book", "shirt"], 0, "Tea is a drink."],
+    ["Which word means a meal in the evening?", ["breakfast", "lunch", "dinner", "snack"], 2, "Dinner is an evening meal."],
+    ["Choose a fruit.", ["apple", "carrot", "bread", "cheese"], 0, "An apple is a fruit."],
+    ["Complete: I'd like the ___, please.", ["menu", "bill", "table", "waiter"], 0, "A menu lists available dishes."]
+  ],
+  work: [
+    ["Who teaches students?", ["doctor", "teacher", "chef", "pilot"], 1, "A teacher teaches students."],
+    ["Who flies a plane?", ["pilot", "nurse", "artist", "farmer"], 0, "A pilot flies a plane."],
+    ["Choose: A person who treats patients.", ["doctor", "driver", "builder", "singer"], 0, "A doctor treats patients."],
+    ["Complete: My job is to design buildings. I am an ___.", ["architect", "actor", "artist", "athlete"], 0, "An architect designs buildings."],
+    ["Choose the opposite of “employee”.", ["employer", "manager", "worker", "colleague"], 0, "An employer hires employees."]
+  ],
+  nature: [
+    ["Which animal can fly?", ["bird", "cat", "dog", "horse"], 0, "A bird can fly."],
+    ["Choose: Water falling from clouds.", ["rain", "wind", "sun", "snow"], 0, "Rain falls from clouds."],
+    ["Which one is a tree?", ["oak", "rose", "grass", "mushroom"], 0, "Oak is a type of tree."],
+    ["Choose: A very large area of salt water.", ["ocean", "river", "lake", "pond"], 0, "An ocean is a large salt-water area."],
+    ["Choose the opposite of “hot”.", ["cold", "warm", "dry", "bright"], 0, "Cold is the opposite of hot."]
+  ],
+  "phrasal-verbs": [
+    ["Choose: “get up” means ___.", ["wake and leave bed", "enter a car", "sit down", "go to sleep"], 0, "Get up means rise from bed."],
+    ["Choose: “look after” means ___.", ["take care of", "search for", "look at", "leave"], 0, "Look after means take care of."],
+    ["Choose: “turn off” means ___.", ["switch off", "switch on", "open", "close"], 0, "Turn off means switch off."],
+    ["Choose: “pick up” means ___.", ["lift or collect", "drop", "write", "sell"], 0, "Pick up means lift or collect."],
+    ["Choose: “put on” means ___.", ["wear", "remove", "buy", "wash"], 0, "Put on means wear clothes."]
+  ],
+  reading: [
+    ["Read: “Sam has a red bike.” What colour is Sam's bike?", ["Red", "Blue", "Green", "Black"], 0, "The text says the bike is red."],
+    ["Read: “Lina works on Monday and Tuesday.” On which days does Lina work?", ["Monday and Tuesday", "Friday and Saturday", "Every day", "Sunday"], 0, "The text names Monday and Tuesday."],
+    ["Read: “The café opens at 8.” When does it open?", ["8 o'clock", "9 o'clock", "Noon", "Night"], 0, "The café opens at 8."],
+    ["Read: “Tom is taller than Ben.” Who is taller?", ["Tom", "Ben", "Both", "Neither"], 0, "The text says Tom is taller."],
+    ["Read: “Nora bought two apples.” How many apples did Nora buy?", ["One", "Two", "Three", "Four"], 1, "The text says two apples."]
+  ],
+  listening: [
+    ["You hear: “The train leaves at 7.” What time is the train?", ["7", "8", "6", "9"], 0, "The train leaves at 7."],
+    ["You hear: “Please meet me at the station.” Where should you meet?", ["At the station", "At the shop", "At home", "At school"], 0, "The speaker says the station."],
+    ["You hear: “It is raining.” What is the weather?", ["Rainy", "Sunny", "Snowy", "Windy"], 0, "It is raining."],
+    ["You hear: “My sister is 12.” How old is the sister?", ["12", "10", "14", "20"], 0, "The sister is 12."],
+    ["You hear: “The café is on the left.” Where is the café?", ["On the left", "On the right", "Across the road", "Behind you"], 0, "The café is on the left."]
+  ],
+  writing: [
+    ["Choose the correct sentence.", ["She likes tea.", "She like tea.", "She liking tea.", "She liked tea now."], 0, "Use likes with she."],
+    ["Choose the correct punctuation.", ["Hello!", "Hello?", "Hello,", "Hello."], 0, "An exclamation mark suits a greeting."],
+    ["Choose the correct capitalisation.", ["My name is Sara.", "my name is Sara.", "My Name Is Sara.", "MY NAME IS SARA."], 0, "Only the first word and name are capitalized."],
+    ["Choose the complete sentence.", ["I am ready.", "I ready.", "Am I ready.", "Ready I."], 0, "A complete sentence needs a subject and verb."],
+    ["Choose the correct order.", ["We are going home.", "Going home we are.", "We going home are.", "Are we going home."], 0, "Subject + verb + complement is the normal order."]
+  ],
+  speaking: [
+    ["Choose a polite greeting.", ["Hello, how are you?", "Give me your name.", "Go away.", "I don't know."], 0, "Hello, how are you? is polite."],
+    ["Choose a polite request.", ["Could you help me?", "Help me!", "You help me.", "Do help."], 0, "Could you... is polite."],
+    ["How do you ask for the time?", ["What time is it?", "Where is the time?", "Who is time?", "When time?"], 0, "What time is it? asks for the time."],
+    ["Choose a polite goodbye.", ["Goodbye!", "Hello!", "Please!", "Sorry!"], 0, "Goodbye is a polite farewell."],
+    ["Choose a natural response to “Thank you”.", ["You're welcome.", "I am a teacher.", "No problem now.", "Good morning."], 0, "You're welcome is a natural response."]
+  ]
+};
+
+function getEnglishDiagnosticQuestions() {
+  return englishDiagnosticQuestions.map(([prompt, sentence, options, correct, category, explanation]) => {
+    const fullPrompt = `${prompt} ${sentence}`;
+    const displayCategory = ["reading", "speaking", "writing", "listening"].includes(category) ? "skills" : category;
+    return makeQ(fullPrompt, fullPrompt, fullPrompt, options, correct, displayCategory, {
+      uz: explanation,
+      en: explanation,
+      ru: explanation
+    });
+  });
+}
+
+function makeEnglishTopicQuestion(topicId, i) {
+  const questions = englishTopicQuestionBank[topicId] || englishTopicQuestionBank.alphabet;
+  const [prompt, options, correct, explanation] = questions[i % questions.length];
+  const category = englishTopicSeed.find((topic) => topic[0] === topicId)?.[1] || "basics";
+  return makeQ(prompt, prompt, prompt, options, correct, category, {
+    uz: explanation,
+    en: explanation,
+    ru: explanation
+  });
+}
+
 function openRegistration(editing = false) {
   $("#name-error").textContent = "";
   $("#student-name").value = editing ? studentName : "";
@@ -488,11 +817,23 @@ function openQuiz(mode, topicId = null) {
   quizMode = mode;
   lastQuizMode = mode;
   lastTopicId = topicId;
-  quizQuestions = mode === "diagnostic" ? getDiagnosticQuestions() : Array.from({ length: 15 }, (_, i) => makeTopicQuestion(topicId, i));
+  quizQuestions = mode === "diagnostic"
+    ? getDiagnosticQuestions()
+    : mode === "english-diagnostic"
+      ? getEnglishDiagnosticQuestions()
+      : mode === "english-topic"
+        ? Array.from({ length: 15 }, (_, i) => makeEnglishTopicQuestion(topicId, i))
+        : Array.from({ length: 15 }, (_, i) => makeTopicQuestion(topicId, i));
   currentQuestion = 0;
   selectedAnswer = null;
   answers = [];
-  $("#quiz-mode-label").textContent = mode === "diagnostic" ? t("quizDiagnostic") : getTopic(topicSeed.find((item) => item[0] === topicId)).name;
+  $("#quiz-mode-label").textContent = mode === "diagnostic"
+    ? t("quizDiagnostic")
+    : mode === "english-diagnostic"
+      ? t("englishDiagnostic")
+      : mode === "english-topic"
+        ? getEnglishTopic(englishTopicSeed.find((item) => item[0] === topicId)).name
+        : getTopic(topicSeed.find((item) => item[0] === topicId)).name;
   $("#quiz-modal").hidden = false;
   document.body.classList.add("modal-open");
   renderQuestion();
@@ -507,7 +848,9 @@ function renderQuestion() {
   $("#progress-fill").style.width = `${percent}%`;
   const title = question.prompt[language] || question.prompt.uz;
   $("#quiz-title").textContent = title;
-  $("#question-category").textContent = categoryLabels[language][question.category] || categoryLabels[language].numbers;
+  $("#question-category").textContent = modeIsEnglish()
+    ? englishCategoryLabels[language][question.category] || englishCategoryLabels[language].basics
+    : categoryLabels[language][question.category] || categoryLabels[language].numbers;
   $("#quiz-hint").textContent = t("selectAnswer");
   $("#next-question").disabled = true;
   $("#next-question").innerHTML = `<span>${currentQuestion === total - 1 ? (language === "en" ? "See results" : language === "ru" ? "Результат" : "Natijani ko‘rish") : t("nextQuestion")}</span><span class="button__arrow">→</span>`;
@@ -550,19 +893,29 @@ function showResults() {
   $("#result-title").textContent = t("resultHello", { name: studentName || (language === "en" ? "learner" : language === "ru" ? "ученик" : "o‘quvchi") });
   $("#result-subtitle").textContent = t("resultSubtitle");
   $("#level-name").textContent = t(`level${level}`);
-  $("#level-description").textContent = t(`level${level}Desc`);
+  $("#level-description").textContent = modeIsEnglish() ? t(`englishLevel${level}Desc`) : t(`level${level}Desc`);
   $("#mistakes-panel").hidden = misses.length === 0;
   $("#mistakes-list").innerHTML = misses.slice(0, 25).map(({ question, answer }, index) => {
     const prompt = question.prompt[language] || question.prompt.uz;
-    return `<article class="mistake-item"><div class="mistake-item__number">${String(index + 1).padStart(2, "0")}</div><div class="mistake-item__body"><strong>${prompt}</strong><div><span class="mistake-wrong">${t("mistakeYourAnswer")}: ${answer === undefined ? t("notAnswered") : question.options[answer]}</span><span class="mistake-right">${t("mistakeCorrect")}: ${question.answer}</span></div></div></article>`;
+    const explanation = question.explanation[language] || question.explanation.en || "";
+    return `<article class="mistake-item"><div class="mistake-item__number">${String(index + 1).padStart(2, "0")}</div><div class="mistake-item__body"><strong>${prompt}</strong><div><span class="mistake-wrong">${t("mistakeYourAnswer")}: ${answer === undefined ? t("notAnswered") : question.options[answer]}</span><span class="mistake-right">${t("mistakeCorrect")}: ${question.answer}</span></div>${explanation ? `<p class="mistake-explanation">${explanation}</p>` : ""}</div></article>`;
   }).join("") || `<p class="no-mistakes">${t("noMistakes")}</p>`;
   if (quizMode === "topic" && lastTopicId) {
     const previousBest = Number(localStorage.getItem(`bilim-topic-${lastTopicId}`) || 0);
     if (correctCount > previousBest) localStorage.setItem(`bilim-topic-${lastTopicId}`, String(correctCount));
     localStorage.setItem(`bilim-topic-done-${lastTopicId}`, "1");
   }
+  if (quizMode === "english-topic" && lastTopicId) {
+    const previousBest = Number(localStorage.getItem(`bilim-english-topic-${lastTopicId}`) || 0);
+    if (correctCount > previousBest) localStorage.setItem(`bilim-english-topic-${lastTopicId}`, String(correctCount));
+    localStorage.setItem(`bilim-english-topic-done-${lastTopicId}`, "1");
+  }
   $("#result-modal").hidden = false;
   document.body.classList.add("modal-open");
+}
+
+function modeIsEnglish() {
+  return quizMode === "english-diagnostic" || quizMode === "english-topic";
 }
 
 function closeQuiz() {
@@ -570,6 +923,7 @@ function closeQuiz() {
   $("#quiz-modal").hidden = true;
   document.body.classList.remove("modal-open");
   renderTopics();
+  renderEnglishTopics();
 }
 
 function showToast(message) {
@@ -631,6 +985,7 @@ $("#theme-toggle").addEventListener("click", () => {
 });
 $("#start-diagnostic").addEventListener("click", () => openQuiz("diagnostic"));
 $("#begin-test").addEventListener("click", () => openQuiz("diagnostic"));
+$("#begin-english-test").addEventListener("click", () => openQuiz("english-diagnostic"));
 $("#topic-filters").addEventListener("click", (event) => {
   const button = event.target.closest("[data-filter]");
   if (!button) return;
@@ -642,6 +997,10 @@ $("#topic-grid").addEventListener("click", (event) => {
   const button = event.target.closest("[data-topic]");
   if (button) openQuiz("topic", button.dataset.topic);
 });
+$("#english-topic-grid").addEventListener("click", (event) => {
+  const button = event.target.closest("[data-english-topic]");
+  if (button) openQuiz("english-topic", button.dataset.englishTopic);
+});
 $("#answer-list").addEventListener("click", (event) => {
   const button = event.target.closest("[data-answer]");
   if (button) selectAnswer(Number(button.dataset.answer));
@@ -652,12 +1011,15 @@ $("#close-result").addEventListener("click", () => {
   $("#result-modal").hidden = true;
   document.body.classList.remove("modal-open");
   renderTopics();
+  renderEnglishTopics();
 });
 $("#close-result-continue").addEventListener("click", () => {
   $("#result-modal").hidden = true;
   document.body.classList.remove("modal-open");
   renderTopics();
+  renderEnglishTopics();
   if (quizMode === "topic") $("#topics").scrollIntoView({ behavior: "smooth" });
+  if (quizMode === "english-topic") $("#english").scrollIntoView({ behavior: "smooth" });
 });
 $("#retry-quiz").addEventListener("click", () => {
   $("#result-modal").hidden = true;
