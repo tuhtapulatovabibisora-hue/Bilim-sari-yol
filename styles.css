@@ -57,6 +57,10 @@ a { color: inherit; text-decoration: none; }
 .main-nav { display: flex; height: 100%; align-items: center; gap: 37px; color: var(--muted); font-size: 13px; font-weight: 600; }
 .main-nav a { position: relative; transition: color .2s; }
 .main-nav a:hover { color: var(--green); }
+.main-nav a.is-active { color: var(--green); font-weight: 800; }
+.page-view[hidden] { display: none; }
+.page-view:not([hidden]) { animation: page-appear .28s ease both; }
+@keyframes page-appear { from { opacity: 0; transform: translateY(8px); } to { opacity: 1; transform: translateY(0); } }
 .header-actions { display: flex; align-items: center; gap: 12px; }
 .language-select { position: relative; }
 .language-select::after { position: absolute; top: 9px; right: 3px; color: var(--muted); content: "⌄"; font-size: 14px; pointer-events: none; }
@@ -172,6 +176,42 @@ h1, h2, h3, p { margin-top: 0; }
 .english-topic-card h3 { margin: 3px 0 5px; font: 800 13px/1.35 var(--heading); letter-spacing: -.25px; }
 .english-topic-card > p { min-height: 31px; margin: 0; color: var(--muted); font-size: 9px; line-height: 1.55; }
 
+.turkish-section { padding: 82px 0 74px; overflow: hidden; background: linear-gradient(145deg, color-mix(in srgb, #f4ead8, var(--surface) 58%), var(--surface)); border-block: 1px solid var(--line); }
+.section-heading--turkish { margin-bottom: 34px; }
+.diagnostic-card--turkish { border-color: var(--line); background: var(--surface); }
+.diagnostic-card--turkish .diagnostic-card__icon { background: #f7ead8; color: #ad7d35; font-size: 11px; letter-spacing: -.4px; transform: rotate(-3deg); }
+.diagnostic-card--turkish .diagnostic-card__decor { right: 170px; color: color-mix(in srgb, #ad7d35, transparent 91%); }
+.turkish-topics-heading { display: flex; align-items: end; justify-content: space-between; gap: 40px; margin: 70px 0 25px; }
+.turkish-topics-heading h2 { margin: 13px 0 0; font: 800 34px/1.22 var(--heading); letter-spacing: -1.7px; }
+.turkish-topics-heading p { max-width: 390px; margin: 0 0 3px; color: var(--muted); font-size: 12px; line-height: 1.8; }
+.turkish-topic-grid { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 13px; }
+.turkish-topic-card { position: relative; display: flex; min-height: 201px; flex-direction: column; overflow: hidden; padding: 18px 17px 14px; border: 1px solid var(--line); border-radius: 12px; background: var(--surface); animation: card-in .35s ease both; animation-delay: var(--card-delay); transition: transform .2s, box-shadow .2s, border-color .2s; }
+.turkish-topic-card::after { position: absolute; right: -22px; bottom: -30px; width: 88px; height: 88px; border: 1px solid color-mix(in srgb, #ad7d35, transparent 87%); border-radius: 50%; content: ""; pointer-events: none; }
+.turkish-topic-card:hover { transform: translateY(-4px); border-color: color-mix(in srgb, #ad7d35, var(--line) 42%); box-shadow: 0 14px 34px rgba(20, 45, 30, .1); }
+.turkish-topic-card--grammar .topic-card__icon { background: #e5edf8; color: #527caf; }
+.turkish-topic-card--vocabulary .topic-card__icon { background: #f7ead8; color: #ad7d35; }
+.turkish-topic-card--skills .topic-card__icon { background: #eee8f6; color: #7a61a3; }
+.turkish-topic-card h3 { margin: 3px 0 5px; font: 800 13px/1.35 var(--heading); letter-spacing: -.25px; }
+.turkish-topic-card > p { min-height: 31px; margin: 0; color: var(--muted); font-size: 9px; line-height: 1.55; }
+
+.russian-section { padding: 82px 0 74px; overflow: hidden; background: linear-gradient(145deg, color-mix(in srgb, #e4edf7, var(--surface) 58%), var(--surface)); border-block: 1px solid var(--line); }
+.section-heading--russian { margin-bottom: 34px; }
+.diagnostic-card--russian { border-color: var(--line); background: var(--surface); }
+.diagnostic-card--russian .diagnostic-card__icon { background: #e4edf7; color: #466c9b; font-size: 17px; font-weight: 800; transform: rotate(3deg); }
+.diagnostic-card--russian .diagnostic-card__decor { right: 170px; color: color-mix(in srgb, #466c9b, transparent 91%); }
+.russian-topics-heading { display: flex; align-items: end; justify-content: space-between; gap: 40px; margin: 70px 0 25px; }
+.russian-topics-heading h2 { margin: 13px 0 0; font: 800 34px/1.22 var(--heading); letter-spacing: -1.7px; }
+.russian-topics-heading p { max-width: 390px; margin: 0 0 3px; color: var(--muted); font-size: 12px; line-height: 1.8; }
+.russian-topic-grid { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 13px; }
+.russian-topic-card { position: relative; display: flex; min-height: 201px; flex-direction: column; overflow: hidden; padding: 18px 17px 14px; border: 1px solid var(--line); border-radius: 12px; background: var(--surface); animation: card-in .35s ease both; animation-delay: var(--card-delay); transition: transform .2s, box-shadow .2s, border-color .2s; }
+.russian-topic-card::after { position: absolute; right: -22px; bottom: -30px; width: 88px; height: 88px; border: 1px solid color-mix(in srgb, #466c9b, transparent 87%); border-radius: 50%; content: ""; pointer-events: none; }
+.russian-topic-card:hover { transform: translateY(-4px); border-color: color-mix(in srgb, #466c9b, var(--line) 42%); box-shadow: 0 14px 34px rgba(20, 45, 70, .1); }
+.russian-topic-card--grammar .topic-card__icon { background: #e5edf8; color: #527caf; }
+.russian-topic-card--vocabulary .topic-card__icon { background: #f7ead8; color: #ad7d35; }
+.russian-topic-card--skills .topic-card__icon { background: #eee8f6; color: #7a61a3; }
+.russian-topic-card h3 { margin: 3px 0 5px; font: 800 13px/1.35 var(--heading); letter-spacing: -.25px; }
+.russian-topic-card > p { min-height: 31px; margin: 0; color: var(--muted); font-size: 9px; line-height: 1.55; }
+
 .topics-section { padding: 82px 0 74px; background: var(--surface-soft); }
 .section-heading--topics { margin-bottom: 25px; }
 .topic-filters { display: flex; flex-wrap: wrap; gap: 8px; margin-bottom: 24px; }
@@ -218,6 +258,14 @@ h1, h2, h3, p { margin-top: 0; }
 .fact-strip--english .fact-item span { color: #b1842d; }
 .fact-strip--english .fact-strip__track { animation-name: marquee-right; }
 @keyframes marquee-right { from { transform: translateX(-50%); } to { transform: translateX(0); } }
+.fact-strip--turkish { border-top: 0; background: #f7ead8; }
+.fact-strip--turkish .fact-strip__label { color: #80602d; }
+.fact-strip--turkish .fact-item span { color: #ad7d35; }
+.fact-strip--turkish .fact-strip__track { animation-name: marquee; animation-duration: 42s; }
+.fact-strip--russian { border-top: 0; background: color-mix(in srgb, #e4edf7, var(--surface) 30%); }
+.fact-strip--russian .fact-strip__label { color: #365b88; }
+.fact-strip--russian .fact-item span { color: #a53d4a; }
+.fact-strip--russian .fact-strip__track { animation-name: marquee-right; animation-duration: 40s; }
 .site-footer { display: flex; min-height: 91px; align-items: center; justify-content: space-between; gap: 20px; }
 .brand--footer .brand__icon { width: 32px; height: 32px; border-radius: 10px; font-size: 19px; }
 .brand--footer .brand__text { font-size: 12px; }
@@ -286,6 +334,8 @@ h1, h2, h3, p { margin-top: 0; }
 .mistakes-panel { margin-top: 17px; text-align: left; }
 .mistakes-panel[hidden] { display: none; }
 .mistakes-panel h3 { margin: 0 0 8px; font: 800 12px var(--heading); }
+.diagnostic-lock-notice { margin: 14px 0 0; padding: 11px 13px; border: 1px solid color-mix(in srgb, var(--green), var(--line) 65%); border-radius: 9px; background: var(--green-pale); color: var(--ink); font-size: 10px; line-height: 1.5; }
+.diagnostic-lock-notice[hidden] { display: none; }
 #mistakes-list { display: grid; max-height: 176px; gap: 7px; overflow: auto; padding-right: 4px; }
 .mistake-item { display: flex; gap: 10px; padding: 9px 10px; border: 1px solid var(--line); border-radius: 8px; background: var(--surface); }
 .mistake-item__number { color: var(--muted); font: 700 9px var(--heading); }
@@ -304,12 +354,18 @@ h1, h2, h3, p { margin-top: 0; }
 @media (max-width: 900px) {
   .section-wrap { width: min(100% - 48px, 760px); }
   .site-header { padding-inline: 24px; }
+  .menu-toggle { display: flex; }
+  .main-nav { position: absolute; top: 77px; right: 24px; display: none; height: auto; flex-direction: column; align-items: stretch; gap: 0; padding: 8px 18px 15px; border: 1px solid var(--line); border-radius: 12px; background: var(--page); box-shadow: var(--shadow); }
+  .main-nav.is-open { display: flex; }
+  .main-nav a { padding: 10px 4px; }
   .hero { min-height: 475px; grid-template-columns: 1.05fr .95fr; }
   .hero h1 { font-size: clamp(36px, 5vw, 47px); letter-spacing: -2.5px; }
   .hero-art { transform: scale(.88); }
   .floating-note { right: -12px; }
   .topic-grid { grid-template-columns: repeat(3, minmax(0, 1fr)); }
   .english-topic-grid { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+  .turkish-topic-grid { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+  .russian-topic-grid { grid-template-columns: repeat(3, minmax(0, 1fr)); }
   .fact-strip__label { padding-left: 24px; }
 }
 @media (max-width: 650px) {
@@ -375,6 +431,22 @@ h1, h2, h3, p { margin-top: 0; }
   .english-topic-card { min-height: 190px; padding: 13px 12px 11px; }
   .english-topic-card h3 { font-size: 11px; }
   .english-topic-card > p { font-size: 8px; }
+  .turkish-section { padding: 62px 0 58px; }
+  .turkish-topics-heading { align-items: flex-start; flex-direction: column; gap: 11px; margin: 48px 0 20px; }
+  .turkish-topics-heading h2 { font-size: 27px; letter-spacing: -1.1px; }
+  .turkish-topics-heading p { max-width: 100%; font-size: 11px; }
+  .turkish-topic-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 9px; }
+  .turkish-topic-card { min-height: 190px; padding: 13px 12px 11px; }
+  .turkish-topic-card h3 { font-size: 11px; }
+  .turkish-topic-card > p { font-size: 8px; }
+  .russian-section { padding: 62px 0 58px; }
+  .russian-topics-heading { align-items: flex-start; flex-direction: column; gap: 11px; margin: 48px 0 20px; }
+  .russian-topics-heading h2 { font-size: 27px; letter-spacing: -1.1px; }
+  .russian-topics-heading p { max-width: 100%; font-size: 11px; }
+  .russian-topic-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 9px; }
+  .russian-topic-card { min-height: 190px; padding: 13px 12px 11px; }
+  .russian-topic-card h3 { font-size: 11px; }
+  .russian-topic-card > p { font-size: 8px; }
   .topics-section { padding: 60px 0 53px; }
   .section-heading--topics { gap: 12px; }
   .topic-filters { gap: 6px; margin-bottom: 17px; }

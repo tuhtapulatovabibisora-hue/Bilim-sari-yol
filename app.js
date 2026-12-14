@@ -1,27 +1,30 @@
 const translations = {
   uz: {
-    navHome: "Bosh sahifa", navMath: "Matematika", navEnglish: "Ingliz tili", navTopics: "Mavzular", navAbout: "Biz haqimizda",
+    navHome: "Bosh sahifa", navMath: "Matematika", navEnglish: "Ingliz tili", navTurkish: "Turk tili", navTopics: "Mavzular", navAbout: "Biz haqimizda",
     heroEyebrow: "BILIM SAYOHATINGIZ BU YERDA BOSHLANADI", heroTitle: "Bilimingizni sinang,<br><em>salohiyatingizni</em> kashf eting.",
     heroDescription: "Qiziqarli testlar, turli fanlar va aniq natijalar — bilim yo‘lida har bir qadamingizni sezilarli qilamiz.",
     heroButton: "Darajamni aniqlash", exploreTopics: "Mavzularni ko‘rish", heroProofStrong: "Bilimni kashf eting",
     heroProofText: "Har kuni kichik qadam — katta natija", alwaysLearning: "O‘rganish davom etmoqda",
-    challengeQuestions: "ta sinov savoli", heroResultLabel: "Natija", heroResultTitle: "Bilimingiz <span>oshmoqda!</span>",
+    challengeQuestions: "ta mashq savoli", heroResultLabel: "Natija", heroResultTitle: "Bilimingiz <span>oshmoqda!</span>",
     yourPace: "Sizning sur’atingiz", yourPath: "Sizga mos o‘rganish yo‘li",
     statTopics: "muhim mavzu", statQuestions: "mashq savollari", statLanguages: "qulay til",
     statNote: "Har bir savol — yangi imkoniyat", diagnosticEyebrow: "BIRINCHI QADAM",
-    diagnosticTitle: "Matematika darajangiz<br>qanday ekan?", diagnosticDescription: "Turli qiyinlikdagi 25 ta savolga javob bering. Natijangiz va o‘rganishingiz kerak bo‘lgan mavzularni bilib oling.",
+    diagnosticTitle: "Matematika darajangiz<br>qanday ekan?", diagnosticDescription: "Turli qiyinlikdagi 30 ta savolga javob bering. Natijangiz va o‘rganishingiz kerak bo‘lgan mavzularni bilib oling.",
     diagnosticCardKicker: "BILIMINGIZNI KASHF ETING", diagnosticCardTitle: "Darajani aniqlash testi",
-    diagnosticCardText: "25 ta savol <span>·</span> Taxminan 10 daqiqa <span>·</span> Bepul", beginTest: "Testni boshlash",
+    diagnosticCardText: "30 ta savol <span>·</span> Taxminan 12 daqiqa <span>·</span> Bepul", beginTest: "Testni boshlash",
     topicsEyebrow: "O‘RGANISHNI DAVOM ETTIRING", topicsTitle: "Qaysi mavzuni<br>kashf etamiz?",
     topicsDescription: "Qiziqqan mavzuingizni tanlang va 15 ta savoldan iborat mashqni boshlang. Har bir to‘g‘ri javob sizni oldinga yetaklaydi.",
     topicsCount: "20 ta mavzu — cheksiz imkoniyat", quote: "Bilim — hech qachon tugamaydigan yo‘l. Har bir savol sizni o‘z salohiyatingizga bir qadam yaqinlashtiradi.",
     quoteAuthor: "Bilim sari yo‘l falsafasi", factLabel: "BILASIZMI?", footerText: "Bilim sari yo‘l — har bir javob yangi imkoniyat.",
     footerRights: "Barcha huquqlar himoyalangan", welcomeEyebrow: "SIZNING SAYOHATINGIZ BOSHLANADI",
     welcomeTitle: "Xush kelibsiz!", welcomeText: "Boshlash uchun ismingizni kiriting. Siz uchun shaxsiy o‘rganish yo‘lini tayyorlaymiz.",
-    nameLabel: "Ismingiz", namePlaceholder: "Masalan, Bibisora", enterButton: "Boshlash", privacyNote: "Ro‘yxatdan o‘tish tez va bepul",
+    nameLabel: "Ismingiz", namePlaceholder: "Masalan: Bibisora", enterButton: "Boshlash", privacyNote: "Ro‘yxatdan o‘tish tez va bepul",
     nextQuestion: "Keyingi savol", selectAnswer: "Javobni tanlang", answerSelected: "Javob tanlandi",
     question: "Savol", of: "/", resultEyebrow: "SIZNING NATIJANGIZ", correctAnswers: "to‘g‘ri javob",
     yourLevel: "Sizning darajangiz", reviewMistakes: "Xatolarni ko‘rib chiqish", tryAgain: "Yana bir urinish",
+    revealAnswers: "Javoblarni ko‘rish",
+    diagnosticLockedNotice: "Javoblarni ko‘rdingiz. Bu 30 savolli testni endi qayta topshira olmaysiz.",
+    diagnosticLockedToast: "Bu 30 savolli testda javoblarni ko‘rgansiz, shu sabab uni qayta topshira olmaysiz.",
     continueLearning: "O‘rganishni davom ettirish", noMistakes: "Ajoyib! Xato javob yo‘q.",
     level1: "Boshlang‘ich", level2: "Rivojlanayotgan", level3: "Yaxshi", level4: "Ilg‘or", level5: "Ekspert",
     level1Desc: "Asoslardan boshlang — har bir mashq sizni oldinga olib boradi.",
@@ -38,9 +41,9 @@ const translations = {
     categoryNumbers: "Sonlar va arifmetika", categoryAlgebra: "Algebra", categoryGeometry: "Geometriya",
     categoryMore: "Mantiq va tahlil", minutes: "daqiqa",
     englishEyebrow: "IKKINCHI QADAM", englishTitle: "Ingliz tili darajangizni<br>aniqlang.",
-    englishDescription: "20 ta turli qiyinlikdagi savol bilan English bilimlaringizni sinang. Natija, daraja va xatolaringiz bo‘yicha tushuntirish olin.",
+    englishDescription: "30 ta turli qiyinlikdagi savol bilan English bilimlaringizni sinang. Natija, daraja va xatolaringiz bo‘yicha tushuntirish oling.",
     englishDiagnosticKicker: "ENGLISH LEVEL TEST", englishDiagnosticTitle: "Ingliz tili darajasini aniqlash",
-    englishDiagnosticText: "20 ta savol <span>·</span> Taxminan 8 daqiqa <span>·</span> Bepul", beginEnglishTest: "Testni boshlash",
+    englishDiagnosticText: "30 ta savol <span>·</span> Taxminan 12 daqiqa <span>·</span> Bepul", beginEnglishTest: "Testni boshlash",
     englishTopicsEyebrow: "O‘RGANISHNI DAVOM ETTIRING", englishTopicsTitle: "Qaysi mavzuni<br>kashf etamiz?",
     englishTopicsDescription: "Har bir mavzuda 15 ta interaktiv savol — grammatika, so‘z boyligi, tinglab tushunish va nutq ko‘nikmalari.",
     englishTopicsCount: "20 ta mavzu · 300 ta savol", englishFactLabel: "ENGLISH FACTS",
@@ -48,21 +51,46 @@ const translations = {
     englishLevel2Desc: "Oddiy kundalik mavzularda mustahkamlaning va grammatika asoslarini takrorlang.",
     englishLevel3Desc: "Kundalik muloqotga tayyor bo‘lasiz. Murakkabroq matnlar bilan mashq qiling.",
     englishLevel4Desc: "Kuchli English darajasi! Murakkab grammatik tuzilma va so‘zlarni qo‘llay olasiz.",
-    englishLevel5Desc: "Ajoyib! Englishni erkin, aniq va ishonchli ravishda ishlatasiz."
+    englishLevel5Desc: "Ajoyib! Englishni erkin, aniq va ishonchli ravishda ishlatasiz.",
+    turkishEyebrow: "UCHINCHI QADAM", turkishTitle: "Turk tili darajangizni<br>aniqlang.",
+    turkishDescription: "30 ta turli qiyinlikdagi savol bilan Turk tili bilimlaringizni sinang. Natija, daraja va har bir xato uchun tushuntirish oling.",
+    turkishDiagnosticKicker: "TURKISH LEVEL TEST", turkishDiagnosticTitle: "Turk tili darajasini aniqlash",
+    turkishDiagnosticText: "30 ta savol <span>·</span> Taxminan 12 daqiqa <span>·</span> Bepul", beginTurkishTest: "Testni boshlash",
+    turkishTopicsEyebrow: "O‘RGANISHNI DAVOM ETTIRING", turkishTopicsTitle: "Qaysi mavzuni<br>kashf etamiz?",
+    turkishTopicsDescription: "Har bir mavzuda 15 ta interaktiv savol — grammatika, so‘z boyligi, talaffuz, o‘qish va nutq ko‘nikmalari.",
+    turkishTopicsCount: "20 ta mavzu · 300 ta savol", turkishFactLabel: "TÜRKÇE FACTS",
+    turkishDiagnostic: "Turk tili darajasini aniqlash", turkishLevel1Desc: "Oddiy salomlashuv va kundalik so‘zlar bilan boshlang.",
+    turkishLevel2Desc: "Asosiy grammatika va kundalik jumlalarni mustahkamlang.",
+    turkishLevel3Desc: "Kundalik muloqotga tayyor bo‘lasiz. Matn va so‘z boyligini kengaytiring.",
+    turkishLevel4Desc: "Kuchli Turk tili darajasi! Murakkab grammatik tuzilmani qo‘llay olasiz.",
+    turkishLevel5Desc: "Ajoyib! Turk tilida erkin, aniq va ishonchli muloqot qilasiz.",
+    navRussian: "Rus tili", russianEyebrow: "TO‘RTINCHI QADAM", russianTitle: "Rus tili darajangizni<br>aniqlang.",
+    russianDescription: "30 ta turli qiyinlikdagi savol bilan rus tili bilimlaringizni sinang. Natijangizni, darajangizni va har bir xatongiz izohini ko‘ring.",
+    russianDiagnosticKicker: "RUSSIAN LEVEL TEST", russianDiagnosticTitle: "Rus tili darajasini aniqlash",
+    russianDiagnosticText: "30 ta savol <span>·</span> Taxminan 12 daqiqa <span>·</span> Bepul", beginRussianTest: "Testni boshlash",
+    russianTopicsEyebrow: "O‘RGANISHNI DAVOM ETTIRING", russianTopicsTitle: "Qaysi mavzuni<br>kashf etamiz?",
+    russianTopicsDescription: "Grammatika, imlo, so‘z boyligi va o‘qish bo‘yicha muhim mavzular. Har bir kartada 15 ta rus tilidagi mashq savoli bor.",
+    russianTopicsCount: "20 ta mavzu · 300 ta savol", russianFactLabel: "RUS TILI HAQIDA",
+    russianDiagnostic: "Rus tili darajasini aniqlash",
+    russianLevel1Desc: "Rus alifbosi va sodda so‘zlardan boshlang.",
+    russianLevel2Desc: "Asosiy grammatika qoidalari va kundalik so‘zlarni mustahkamlang.",
+    russianLevel3Desc: "Yaxshi natija! Kelishik, fe’l zamonlari va imloni mashq qiling.",
+    russianLevel4Desc: "Kuchli bilim! Murakkab grammatik shakllarni ishonch bilan qo‘llaysiz.",
+    russianLevel5Desc: "Ajoyib! Rus tili grammatikasi, imlosi va so‘z boyligini puxta egallagansiz."
   },
   en: {
-    navHome: "Home", navMath: "Mathematics", navEnglish: "English", navTopics: "Topics", navAbout: "About",
+    navHome: "Home", navMath: "Mathematics", navEnglish: "English", navTurkish: "Turkish", navTopics: "Topics", navAbout: "About",
     heroEyebrow: "YOUR LEARNING JOURNEY STARTS HERE", heroTitle: "Test your knowledge,<br><em>discover your potential.</em>",
     heroDescription: "Engaging tests, diverse subjects, and clear results — every step moves your knowledge forward.",
     heroButton: "Find my level", exploreTopics: "Explore topics", heroProofStrong: "Discover what you know",
     heroProofText: "Small steps every day lead to big results", alwaysLearning: "Learning in progress",
-    challengeQuestions: "challenge questions", heroResultLabel: "Result", heroResultTitle: "Your knowledge <span>grows!</span>",
+    challengeQuestions: "practice questions", heroResultLabel: "Result", heroResultTitle: "Your knowledge <span>grows!</span>",
     yourPace: "At your own pace", yourPath: "A path made for you",
     statTopics: "key topics", statQuestions: "practice questions", statLanguages: "languages",
     statNote: "Every question is a new opportunity", diagnosticEyebrow: "YOUR FIRST STEP",
-    diagnosticTitle: "What's your math<br>level?", diagnosticDescription: "Answer 25 questions of varying difficulty. Discover your result and what to learn next.",
+    diagnosticTitle: "What's your math<br>level?", diagnosticDescription: "Answer 30 questions of varying difficulty. Discover your result and what to learn next.",
     diagnosticCardKicker: "DISCOVER YOUR KNOWLEDGE", diagnosticCardTitle: "Math level assessment",
-    diagnosticCardText: "25 questions <span>·</span> About 10 minutes <span>·</span> Free", beginTest: "Start the test",
+    diagnosticCardText: "30 questions <span>·</span> About 12 minutes <span>·</span> Free", beginTest: "Start the test",
     topicsEyebrow: "KEEP LEARNING", topicsTitle: "What will you<br>explore today?",
     topicsDescription: "Choose a topic you like and start a 15-question practice. Every correct answer takes you a step further.",
     topicsCount: "20 topics — endless possibilities", quote: "Knowledge is a journey without an end. Every question brings you closer to your potential.",
@@ -73,6 +101,9 @@ const translations = {
     nextQuestion: "Next question", selectAnswer: "Choose an answer", answerSelected: "Answer selected",
     question: "Question", of: "of", resultEyebrow: "YOUR RESULTS", correctAnswers: "correct answers",
     yourLevel: "Your level", reviewMistakes: "Review your mistakes", tryAgain: "Try again",
+    revealAnswers: "View answers",
+    diagnosticLockedNotice: "You have viewed the answers. You cannot retake this 30-question test.",
+    diagnosticLockedToast: "You have viewed the answers for this 30-question test, so you cannot retake it.",
     continueLearning: "Continue learning", noMistakes: "Brilliant! No incorrect answers.",
     level1: "Getting started", level2: "Developing", level3: "Proficient", level4: "Advanced", level5: "Expert",
     level1Desc: "Start with the basics — every practice takes you a step forward.",
@@ -89,9 +120,9 @@ const translations = {
     categoryNumbers: "Numbers & arithmetic", categoryAlgebra: "Algebra", categoryGeometry: "Geometry",
     categoryMore: "Logic & analysis", minutes: "min",
     englishEyebrow: "YOUR SECOND STEP", englishTitle: "Discover your<br>English level.",
-    englishDescription: "Test your English with 20 questions of varying difficulty. See your level, result, and clear feedback for every mistake.",
+    englishDescription: "Test your English with 30 questions of varying difficulty. See your level, result, and clear feedback for every mistake.",
     englishDiagnosticKicker: "ENGLISH LEVEL TEST", englishDiagnosticTitle: "English level assessment",
-    englishDiagnosticText: "20 questions <span>·</span> About 8 minutes <span>·</span> Free", beginEnglishTest: "Start the test",
+    englishDiagnosticText: "30 questions <span>·</span> About 12 minutes <span>·</span> Free", beginEnglishTest: "Start the test",
     englishTopicsEyebrow: "KEEP LEARNING", englishTopicsTitle: "Which topic will<br>you explore?",
     englishTopicsDescription: "15 interactive questions in every topic — grammar, vocabulary, reading, listening, and speaking skills.",
     englishTopicsCount: "20 topics · 300 questions", englishFactLabel: "ENGLISH FACTS",
@@ -99,21 +130,46 @@ const translations = {
     englishLevel2Desc: "Build confidence with everyday topics and review core grammar.",
     englishLevel3Desc: "You are ready for everyday conversations. Practice longer texts and richer vocabulary.",
     englishLevel4Desc: "Strong English skills! You can use advanced grammar and vocabulary confidently.",
-    englishLevel5Desc: "Outstanding! You communicate in English clearly, accurately, and confidently."
+    englishLevel5Desc: "Outstanding! You communicate in English clearly, accurately, and confidently.",
+    turkishEyebrow: "YOUR THIRD STEP", turkishTitle: "Discover your<br>Turkish level.",
+    turkishDescription: "Test your Turkish with 30 questions of varying difficulty. See your level and receive clear feedback for every mistake.",
+    turkishDiagnosticKicker: "TURKISH LEVEL TEST", turkishDiagnosticTitle: "Turkish level assessment",
+    turkishDiagnosticText: "30 questions <span>·</span> About 12 minutes <span>·</span> Free", beginTurkishTest: "Start the test",
+    turkishTopicsEyebrow: "KEEP LEARNING", turkishTopicsTitle: "Which topic will<br>you explore?",
+    turkishTopicsDescription: "15 interactive questions in every topic — grammar, vocabulary, pronunciation, reading, and speaking.",
+    turkishTopicsCount: "20 topics · 300 questions", turkishFactLabel: "TÜRKÇE FACTS",
+    turkishDiagnostic: "Turkish level assessment", turkishLevel1Desc: "Start with simple greetings and everyday words.",
+    turkishLevel2Desc: "Strengthen basic grammar and everyday sentences.",
+    turkishLevel3Desc: "You are ready for everyday conversation. Expand texts and vocabulary.",
+    turkishLevel4Desc: "Strong Turkish skills! You can use advanced grammar confidently.",
+    turkishLevel5Desc: "Outstanding! You communicate in Turkish fluently, clearly, and confidently.",
+    navRussian: "Russian", russianEyebrow: "YOUR FOURTH STEP", russianTitle: "Discover your<br>Russian level.",
+    russianDescription: "Test your Russian with 30 questions of varying difficulty. See your level, score, and an explanation for every mistake.",
+    russianDiagnosticKicker: "RUSSIAN LEVEL TEST", russianDiagnosticTitle: "Russian level assessment",
+    russianDiagnosticText: "30 questions <span>·</span> About 12 minutes <span>·</span> Free", beginRussianTest: "Start the test",
+    russianTopicsEyebrow: "KEEP LEARNING", russianTopicsTitle: "Which topic will<br>you explore?",
+    russianTopicsDescription: "Explore key grammar, spelling, vocabulary, and reading topics. Every card contains 15 Russian practice questions.",
+    russianTopicsCount: "20 topics · 300 questions", russianFactLabel: "RUSSIAN LANGUAGE FACTS",
+    russianDiagnostic: "Russian level assessment",
+    russianLevel1Desc: "Start with the Russian alphabet and everyday words.",
+    russianLevel2Desc: "Strengthen core grammar rules and everyday vocabulary.",
+    russianLevel3Desc: "Good progress! Practise cases, verb tenses, and spelling.",
+    russianLevel4Desc: "Strong skills! You confidently use advanced grammar forms.",
+    russianLevel5Desc: "Excellent! You have a strong command of Russian grammar, spelling, and vocabulary."
   },
   ru: {
-    navHome: "Главная", navMath: "Математика", navEnglish: "Английский", navTopics: "Темы", navAbout: "О нас",
+    navHome: "Главная", navMath: "Математика", navEnglish: "Английский", navTurkish: "Турецкий", navTopics: "Темы", navAbout: "О нас",
     heroEyebrow: "ВАШ ПУТЬ К ЗНАНИЯМ НАЧИНАЕТСЯ ЗДЕСЬ", heroTitle: "Проверьте знания,<br><em>откройте свой потенциал.</em>",
     heroDescription: "Интересные тесты, разные предметы и понятные результаты — каждый шаг развивает ваши знания.",
     heroButton: "Определить уровень", exploreTopics: "Посмотреть темы", heroProofStrong: "Откройте свои знания",
     heroProofText: "Маленький шаг каждый день — большой результат", alwaysLearning: "Обучение продолжается",
-    challengeQuestions: "вопросов испытания", heroResultLabel: "Результат", heroResultTitle: "Ваши знания <span>растут!</span>",
+    challengeQuestions: "вопросов для практики", heroResultLabel: "Результат", heroResultTitle: "Ваши знания <span>растут!</span>",
     yourPace: "В вашем темпе", yourPath: "Ваш личный путь обучения",
     statTopics: "важных тем", statQuestions: "вопросов для практики", statLanguages: "языка",
     statNote: "Каждый вопрос — новая возможность", diagnosticEyebrow: "ВАШ ПЕРВЫЙ ШАГ",
-    diagnosticTitle: "Каков ваш уровень<br>математики?", diagnosticDescription: "Ответьте на 25 вопросов разной сложности. Узнайте свой результат и какие темы изучать дальше.",
+    diagnosticTitle: "Каков ваш уровень<br>математики?", diagnosticDescription: "Ответьте на 30 вопросов разной сложности. Узнайте свой результат и какие темы изучать дальше.",
     diagnosticCardKicker: "ОТКРОЙТЕ СВОИ ЗНАНИЯ", diagnosticCardTitle: "Тест на уровень математики",
-    diagnosticCardText: "25 вопросов <span>·</span> Около 10 минут <span>·</span> Бесплатно", beginTest: "Начать тест",
+    diagnosticCardText: "30 вопросов <span>·</span> Около 12 минут <span>·</span> Бесплатно", beginTest: "Начать тест",
     topicsEyebrow: "ПРОДОЛЖАЙТЕ УЧИТЬСЯ", topicsTitle: "Какую тему<br>изучим сегодня?",
     topicsDescription: "Выберите интересующую тему и начните практику из 15 вопросов. Каждый правильный ответ приближает вас к цели.",
     topicsCount: "20 тем — безграничные возможности", quote: "Знания — это путь без конца. Каждый вопрос приближает вас к вашему потенциалу.",
@@ -124,6 +180,9 @@ const translations = {
     nextQuestion: "Следующий вопрос", selectAnswer: "Выберите ответ", answerSelected: "Ответ выбран",
     question: "Вопрос", of: "из", resultEyebrow: "ВАШ РЕЗУЛЬТАТ", correctAnswers: "правильных ответов",
     yourLevel: "Ваш уровень", reviewMistakes: "Разбор ошибок", tryAgain: "Попробовать ещё раз",
+    revealAnswers: "Посмотреть ответы",
+    diagnosticLockedNotice: "Вы посмотрели ответы. Повторно пройти этот тест из 30 вопросов нельзя.",
+    diagnosticLockedToast: "Вы уже посмотрели ответы в этом тесте из 30 вопросов, поэтому пройти его повторно нельзя.",
     continueLearning: "Продолжить обучение", noMistakes: "Прекрасно! Ошибок нет.",
     level1: "Начальный", level2: "Развивающийся", level3: "Хороший", level4: "Продвинутый", level5: "Эксперт",
     level1Desc: "Начните с основ — каждая тренировка приближает вас к цели.",
@@ -140,9 +199,9 @@ const translations = {
     categoryNumbers: "Числа и арифметика", categoryAlgebra: "Алгебра", categoryGeometry: "Геометрия",
     categoryMore: "Логика и анализ", minutes: "мин",
     englishEyebrow: "ВАШ ВТОРОЙ ШАГ", englishTitle: "Узнайте свой<br>уровень английского.",
-    englishDescription: "Проверьте английский на 20 вопросах разной сложности. Узнайте уровень, результат и разбор каждой ошибки.",
+    englishDescription: "Проверьте английский на 30 вопросах разной сложности. Узнайте уровень, результат и разбор каждой ошибки.",
     englishDiagnosticKicker: "ENGLISH LEVEL TEST", englishDiagnosticTitle: "Тест на уровень английского",
-    englishDiagnosticText: "20 вопросов <span>·</span> Около 8 минут <span>·</span> Бесплатно", beginEnglishTest: "Начать тест",
+    englishDiagnosticText: "30 вопросов <span>·</span> Около 12 минут <span>·</span> Бесплатно", beginEnglishTest: "Начать тест",
     englishTopicsEyebrow: "ПРОДОЛЖАЙТЕ УЧИТЬСЯ", englishTopicsTitle: "Какую тему<br>изучим сегодня?",
     englishTopicsDescription: "По 15 интерактивных вопросов в каждой теме — грамматика, слова, чтение, аудирование и речь.",
     englishTopicsCount: "20 тем · 300 вопросов", englishFactLabel: "ENGLISH FACTS",
@@ -150,7 +209,32 @@ const translations = {
     englishLevel2Desc: "Укрепите знания в повседневных темах и повторите основную грамматику.",
     englishLevel3Desc: "Вы готовы к обычному общению. Практикуйте длинные тексты и более богатый словарный запас.",
     englishLevel4Desc: "Сильный уровень! Вы уверенно используете сложную грамматику и лексику.",
-    englishLevel5Desc: "Прекрасно! Вы свободно и точно общаетесь на английском."
+    englishLevel5Desc: "Прекрасно! Вы свободно и точно общаетесь на английском.",
+    turkishEyebrow: "ВАШ ТРЕТИЙ ШАГ", turkishTitle: "Узнайте свой<br>уровень турецкого.",
+    turkishDescription: "Проверьте турецкий на 30 вопросах разной сложности. Узнайте уровень и получите разбор каждой ошибки.",
+    turkishDiagnosticKicker: "TURKISH LEVEL TEST", turkishDiagnosticTitle: "Тест на уровень турецкого",
+    turkishDiagnosticText: "30 вопросов <span>·</span> Около 12 минут <span>·</span> Бесплатно", beginTurkishTest: "Начать тест",
+    turkishTopicsEyebrow: "ПРОДОЛЖАЙТЕ УЧИТЬСЯ", turkishTopicsTitle: "Какую тему<br>изучим сегодня?",
+    turkishTopicsDescription: "По 15 интерактивных вопросов в каждой теме — грамматика, слова, произношение, чтение и речь.",
+    turkishTopicsCount: "20 тем · 300 вопросов", turkishFactLabel: "TÜRKÇE FACTS",
+    turkishDiagnostic: "Тест на уровень турецкого", turkishLevel1Desc: "Начните с простых приветствий и повседневных слов.",
+    turkishLevel2Desc: "Укрепите базовую грамматику и повседневные фразы.",
+    turkishLevel3Desc: "Вы готовы к обычному общению. Расширяйте текст и словарный запас.",
+    turkishLevel4Desc: "Сильный уровень! Вы уверенно используете сложную грамматику.",
+    turkishLevel5Desc: "Прекрасно! Вы свободно, ясно и уверенно общаетесь на турецком.",
+    navRussian: "Русский язык", russianEyebrow: "ВАШ ЧЕТВЁРТЫЙ ШАГ", russianTitle: "Узнайте свой<br>уровень русского.",
+    russianDescription: "Проверьте русский язык с помощью 30 вопросов разной сложности. Узнайте результат, уровень и разбор каждой ошибки.",
+    russianDiagnosticKicker: "ТЕСТ ПО РУССКОМУ ЯЗЫКУ", russianDiagnosticTitle: "Тест на уровень русского языка",
+    russianDiagnosticText: "30 вопросов <span>·</span> Около 12 минут <span>·</span> Бесплатно", beginRussianTest: "Начать тест",
+    russianTopicsEyebrow: "ПРОДОЛЖАЙТЕ УЧИТЬСЯ", russianTopicsTitle: "Какую тему<br>изучим сегодня?",
+    russianTopicsDescription: "Изучайте важные темы грамматики, орфографии, словарного запаса и чтения. В каждой карточке — 15 вопросов на русском языке.",
+    russianTopicsCount: "20 тем · 300 вопросов", russianFactLabel: "ИНТЕРЕСНОЕ О РУССКОМ",
+    russianDiagnostic: "Тест на уровень русского языка",
+    russianLevel1Desc: "Начните с русского алфавита и простых слов.",
+    russianLevel2Desc: "Закрепите основные правила грамматики и повседневную лексику.",
+    russianLevel3Desc: "Хороший результат! Практикуйте падежи, времена глаголов и орфографию.",
+    russianLevel4Desc: "Отличные знания! Вы уверенно используете сложные грамматические формы.",
+    russianLevel5Desc: "Прекрасно! Вы отлично владеете русской грамматикой, орфографией и лексикой."
   }
 };
 
@@ -200,6 +284,52 @@ const englishTopicSeed = [
   ["speaking", "skills", "Og‘zaki nutq", "Speaking", "Говорение", "●)", "Skills"]
 ];
 
+const turkishTopicSeed = [
+  ["alphabet", "basics", "Alifbo", "Alphabet", "Алфавит", "A–Z", "Basics"],
+  ["greetings", "basics", "Salomlashish", "Greetings", "Приветствия", "Merhaba", "Basics"],
+  ["pronouns", "grammar", "Olmoshlar", "Pronouns", "Местоимения", "ben", "Grammar"],
+  ["noun-suffixes", "grammar", "Ot qo‘shimchalari", "Noun suffixes", "Суффиксы имён", "-ler", "Grammar"],
+  ["present-tense", "grammar", "Kundalik zamon", "Present tense", "Настоящее время", "-yor", "Grammar"],
+  ["past-tense", "grammar", "O‘tgan zamon", "Past tense", "Прошедшее время", "-di", "Grammar"],
+  ["future-tense", "grammar", "Kelasi zamon", "Future tense", "Будущее время", "-ecek", "Grammar"],
+  ["possessive", "grammar", "Egalik", "Possessive forms", "Притяжательные формы", "-im", "Grammar"],
+  ["cases", "grammar", "Kelishiklar", "Cases", "Падежи", "-de", "Grammar"],
+  ["questions", "grammar", "Savol shakllari", "Questions", "Вопросительные формы", "mi?", "Grammar"],
+  ["negation", "grammar", "Inkor", "Negation", "Отрицание", "-ma", "Grammar"],
+  ["comparisons", "grammar", "Qiyoslash", "Comparisons", "Сравнения", "daha", "Grammar"],
+  ["numbers", "vocabulary", "Sonlar", "Numbers", "Числа", "123", "Vocabulary"],
+  ["family", "vocabulary", "Oila", "Family", "Семья", "aile", "Vocabulary"],
+  ["food", "vocabulary", "Ovqat", "Food", "Еда", "yemek", "Vocabulary"],
+  ["time", "vocabulary", "Vaqt", "Time", "Время", "saat", "Vocabulary"],
+  ["weather", "vocabulary", "Ob-havo", "Weather", "Погода", "hava", "Vocabulary"],
+  ["reading", "skills", "O‘qish", "Reading", "Чтение", "A…", "Skills"],
+  ["listening", "skills", "Tinglash", "Listening", "Аудирование", "♪", "Skills"],
+  ["speaking", "skills", "Nutq", "Speaking", "Говорение", "●)", "Skills"]
+];
+
+const russianTopicSeed = [
+  ["alphabet", "basics", "Rus alifbosi", "Russian alphabet", "Русский алфавит", "А–Я", "Basics"],
+  ["stress", "basics", "Urg‘u", "Word stress", "Ударение", "удáр", "Basics"],
+  ["nouns", "grammar", "Otlar", "Nouns", "Имена существительные", "стол", "Grammar"],
+  ["gender", "grammar", "Otlarning jinsi", "Noun gender", "Род имён существительных", "он / она", "Grammar"],
+  ["plural", "grammar", "Birlik va ko‘plik", "Singular & plural", "Единственное и множественное число", "ы / и", "Grammar"],
+  ["cases", "grammar", "Kelishiklar", "Cases", "Падежи", "6", "Grammar"],
+  ["adjectives", "grammar", "Sifatlar", "Adjectives", "Имена прилагательные", "красивый", "Grammar"],
+  ["pronouns", "grammar", "Olmoshlar", "Pronouns", "Местоимения", "я / ты", "Grammar"],
+  ["present-tense", "grammar", "Hozirgi zamon", "Present tense", "Настоящее время", "читаю", "Grammar"],
+  ["past-tense", "grammar", "O‘tgan zamon", "Past tense", "Прошедшее время", "читал", "Grammar"],
+  ["future-tense", "grammar", "Kelasi zamon", "Future tense", "Будущее время", "буду", "Grammar"],
+  ["verb-aspect", "grammar", "Fe’l turi va aspekti", "Verb aspect", "Вид глагола", "делать / сделать", "Grammar"],
+  ["conjugation", "grammar", "Fe’l tuslanishi", "Verb conjugation", "Спряжение глаголов", "я читаю", "Grammar"],
+  ["reflexive", "grammar", "O‘zlik fe’llari", "Reflexive verbs", "Возвратные глаголы", "-ся", "Grammar"],
+  ["motion-verbs", "grammar", "Harakat fe’llari", "Verbs of motion", "Глаголы движения", "идти / ходить", "Grammar"],
+  ["prepositions", "grammar", "Predloglar", "Prepositions", "Предлоги", "в / на", "Grammar"],
+  ["vocabulary", "vocabulary", "Kundalik so‘zlar", "Everyday vocabulary", "Повседневные слова", "слово", "Vocabulary"],
+  ["reading", "skills", "O‘qib tushunish", "Reading comprehension", "Чтение с пониманием", "А…", "Skills"],
+  ["spelling", "skills", "Imlo qoidalari", "Spelling", "Правописание", "жи–ши", "Skills"],
+  ["punctuation", "skills", "Tinish belgilari", "Punctuation", "Пунктуация", "?!", "Skills"]
+];
+
 const englishTopicDescriptions = {
   alphabet: ["Harflar, tartib va talaffuz.", "Letters, order, and pronunciation.", "Буквы, порядок и произношение."],
   pronouns: ["Shaxs va egalik olmoshlari.", "Personal and possessive pronouns.", "Личные и притяжательные местоимения."],
@@ -221,6 +351,63 @@ const englishTopicDescriptions = {
   listening: ["Qisqa audio vaziyatlarni tushuning.", "Understand short audio situations.", "Понимайте короткие аудио-ситуации."],
   writing: ["Jumlalar va qisqa matn yozing.", "Write sentences and short texts.", "Пишите предложения и короткие тексты."],
   speaking: ["Oddiy savol-javob va nutq.", "Simple questions and spoken responses.", "Простые вопросы и устные ответы."]
+};
+
+const turkishTopicDescriptions = {
+  alphabet: ["Turk alifbosi va talaffuz.", "Turkish alphabet and pronunciation.", "Турецкий алфавит и произношение."],
+  greetings: ["Salomlashish va xayrlashish.", "Greetings and farewells.", "Приветствия и прощания."],
+  pronouns: ["Shaxs va ko‘rsatish olmoshlari.", "Personal and demonstrative pronouns.", "Личные и указательные местоимения."],
+  "noun-suffixes": ["Ko‘plik va ot qo‘shimchalari.", "Plural and noun suffixes.", "Множественное число и суффиксы имён."],
+  "present-tense": ["Kundalik harakatlar va odatlar.", "Daily actions and habits.", "Повседневные действия и привычки."],
+  "past-tense": ["O‘tgan voqealarni hikoya qilish.", "Talking about past events.", "Разговор о прошлых событиях."],
+  "future-tense": ["Reja va kelajakni ifodalash.", "Plans and future actions.", "Планы и будущие действия."],
+  possessive: ["Narsaning kimga tegishli ekanini ayting.", "Show ownership with possessive forms.", "Выражайте принадлежность."],
+  cases: ["Joy, yo‘nalish va kelishiklar.", "Location, direction, and cases.", "Место, направление и падежи."],
+  questions: ["Savol so‘zlari va -mi qo‘shimchasi.", "Question words and -mi.", "Вопросительные слова и -mi."],
+  negation: ["Fe’l va jumlalarni inkor qilish.", "Make verbs and sentences negative.", "Отрицание глаголов и предложений."],
+  comparisons: ["Narsalarni taqqoslash.", "Compare people and objects.", "Сравнение людей и предметов."],
+  numbers: ["Sonlar, narx va miqdor.", "Numbers, prices, and quantities.", "Числа, цены и количества."],
+  family: ["Oila a’zolari va munosabatlar.", "Family members and relationships.", "Члены семьи и отношения."],
+  food: ["Taom, ichimlik va buyurtma.", "Food, drinks, and ordering.", "Еда, напитки и заказ."],
+  city: ["Shahar joylari va yo‘l.", "City places and directions.", "Городские места и направления."],
+  travel: ["Safar, transport va aeroport.", "Travel, transport, and airport.", "Путешествие, транспорт и аэропорт."],
+  time: ["Soat, kun va vaqt ifodalari.", "Clock, days, and time expressions.", "Часы, дни и выражения времени."],
+  weather: ["Ob-havo va mavsumlar.", "Weather and seasons.", "Погода и времена года."],
+  body: ["Tana qismlari va sog‘liq.", "Body parts and health.", "Части тела и здоровье."],
+  colors: ["Ranglar va tavsif.", "Colors and descriptions.", "Цвета и описания."],
+  "daily-life": ["Kun tartibi va odatlar.", "Daily routines and habits.", "Распорядок дня и привычки."],
+  reading: ["Qisqa matnlarni tushunish.", "Understand short texts.", "Понимание коротких текстов."],
+  listening: ["Kundalik nutqni tushunish.", "Understand everyday speech.", "Понимание повседневной речи."],
+  speaking: ["Oddiy savol-javob va muloqot.", "Simple questions and conversation.", "Простые вопросы и разговор."]
+};
+
+const russianTopicDescriptions = {
+  alphabet: ["Kirill alifbosi, harflar tartibi va yozilishi.", "Cyrillic letters, their order, and spelling.", "Кириллица, порядок букв и их написание."],
+  sounds: ["Unli-undosh tovushlar va jarangli-jarangsiz juftlar.", "Vowels, consonants, and voiced/unvoiced pairs.", "Гласные, согласные и звонкие/глухие пары."],
+  syllables: ["So‘zlarni bo‘g‘inlarga ajratish va bo‘g‘in soni.", "Divide words into syllables and count them.", "Деление слов на слоги и их подсчёт."],
+  stress: ["So‘z urg‘usi va urg‘uli bo‘g‘in.", "Word stress and stressed syllables.", "Ударение в словах и ударные слоги."],
+  nouns: ["Otlarning ma’nosi, shakli va gapdagi vazifasi.", "Noun meaning, forms, and sentence roles.", "Значение, формы и роль существительных."],
+  gender: ["Erkak, ayol va o‘rta jinsdagi otlar.", "Masculine, feminine, and neuter nouns.", "Мужской, женский и средний род."],
+  plural: ["Otlarning birlik va ko‘plik shakllari.", "Singular and plural noun forms.", "Единственное и множественное число."],
+  cases: ["Olti kelishik va ularning so‘roqlari.", "The six cases and their questions.", "Шесть падежей и вопросы к ним."],
+  adjectives: ["Sifatlarning ot bilan moslashuvi.", "How adjectives agree with nouns.", "Согласование прилагательных с существительными."],
+  pronouns: ["Shaxs, egalik va ko‘rsatish olmoshlari.", "Personal, possessive, and demonstrative pronouns.", "Личные, притяжательные и указательные местоимения."],
+  "present-tense": ["Hozirgi zamon fe’llari va tuslanishi.", "Present-tense verbs and their forms.", "Глаголы настоящего времени и их формы."],
+  "past-tense": ["O‘tgan zamon va fe’lning jins-son shakllari.", "Past tense and gender/number agreement.", "Прошедшее время и согласование по роду и числу."],
+  "future-tense": ["Kelasi zamonning sodda va qo‘shma shakllari.", "Simple and compound future forms.", "Простое и составное будущее время."],
+  "verb-aspect": ["Tugallangan va tugallanmagan fe’l turi.", "Perfective and imperfective verb aspect.", "Совершенный и несовершенный вид глагола."],
+  conjugation: ["Fe’llarning shaxs va son bo‘yicha tuslanishi.", "Verb conjugation by person and number.", "Спряжение глаголов по лицам и числам."],
+  reflexive: ["-ся va -сь bilan tugaydigan fe’llar.", "Verbs ending in -ся and -сь.", "Глаголы с окончаниями -ся и -сь."],
+  "motion-verbs": ["Bir yo‘nalishli va takroriy harakat fe’llari.", "One-way and repeated verbs of motion.", "Глаголы однонаправленного и повторяющегося движения."],
+  prepositions: ["Joy, yo‘nalish va vaqt predloglari.", "Prepositions of place, direction, and time.", "Предлоги места, направления и времени."],
+  numerals: ["Miqdor va tartib sonlarining qo‘llanishi.", "Cardinal and ordinal numerals in context.", "Количественные и порядковые числительные."],
+  adverbs: ["Harakatning usuli, vaqti va o‘rnini bildiruvchi ravishlar.", "Adverbs of manner, time, and place.", "Наречия образа действия, времени и места."],
+  vocabulary: ["Kundalik vaziyatlarda kerakli ruscha so‘zlar.", "Useful Russian words for everyday situations.", "Полезные русские слова на каждый день."],
+  reading: ["Qisqa matnni o‘qib, savollarga javob bering.", "Read short passages and answer questions.", "Читайте короткие тексты и отвечайте на вопросы."],
+  synonyms: ["Ma’nosi yaqin so‘zlarni topish.", "Find words with similar meanings.", "Подбор слов с близким значением."],
+  antonyms: ["Qarama-qarshi ma’noli so‘zlarni aniqlash.", "Identify words with opposite meanings.", "Определение слов с противоположным значением."],
+  spelling: ["ЖИ–ШИ, ЧА–ЩА va boshqa imlo qoidalari.", "ЖИ–ШИ, ЧА–ЩА, and other spelling rules.", "Правила ЖИ–ШИ, ЧА–ЩА и другие."],
+  punctuation: ["Vergul, nuqta va tire ishlatilishi.", "Using commas, periods, and dashes.", "Употребление запятых, точек и тире."]
 };
 
 const topicDescriptions = {
@@ -258,6 +445,18 @@ const englishCategoryLabels = {
   ru: { basics: "Основы", grammar: "Грамматика", vocabulary: "Словарь", skills: "Навыки" }
 };
 
+const turkishCategoryLabels = {
+  uz: { basics: "Asoslar", grammar: "Grammatika", vocabulary: "So‘z boyligi", skills: "Ko‘nikmalar" },
+  en: { basics: "Basics", grammar: "Grammar", vocabulary: "Vocabulary", skills: "Skills" },
+  ru: { basics: "Основы", grammar: "Грамматика", vocabulary: "Словарь", skills: "Навыки" }
+};
+
+const russianCategoryLabels = {
+  uz: { basics: "Asoslar", grammar: "Grammatika", vocabulary: "So‘z boyligi", skills: "Imlo va nutq" },
+  en: { basics: "Foundations", grammar: "Grammar", vocabulary: "Vocabulary", skills: "Writing & reading" },
+  ru: { basics: "Основы", grammar: "Грамматика", vocabulary: "Словарный запас", skills: "Правописание и речь" }
+};
+
 const diagnosticQuestions = [
   ["7 + 8 = ?", "7 + 8 = ?", "7 + 8 = ?", ["13", "14", "15", "16"], 2, "numbers"],
   ["36 ÷ 6 = ?", "36 ÷ 6 = ?", "36 ÷ 6 = ?", ["5", "6", "7", "8"], 1, "numbers"],
@@ -283,7 +482,12 @@ const diagnosticQuestions = [
   ["Bir xil imkoniyatli 4 tomondan bittasi tanlanadi. Bitta aniq tomon chiqish ehtimoli?", "A fair four-sided die is rolled. Probability of one specific side?", "Чему равна вероятность выпадения одной стороны честного кубика с 4 гранями?", ["1/2", "1/3", "1/4", "1/8"], 2, "more"],
   ["4, 6, 8 sonlarining o‘rta arifmetigi?", "What is the mean of 4, 6, and 8?", "Среднее арифметическое чисел 4, 6 и 8?", ["5", "6", "7", "18"], 1, "more"],
   ["x + y = 10, x = 4 bo‘lsa, y = ?", "If x + y = 10 and x = 4, find y.", "Если x + y = 10 и x = 4, чему равен y?", ["4", "5", "6", "14"], 2, "algebra"],
-  ["Mashina 2 soatda 120 km yurdi. Tezligi qancha?", "A car travels 120 km in 2 hours. What is its speed?", "Автомобиль проехал 120 км за 2 часа. Какова его скорость?", ["40 km/h", "50 km/h", "60 km/h", "80 km/h"], 2, "more"]
+  ["Mashina 2 soatda 120 km yurdi. Tezligi qancha?", "A car travels 120 km in 2 hours. What is its speed?", "Автомобиль проехал 120 км за 2 часа. Какова его скорость?", ["40 km/h", "50 km/h", "60 km/h", "80 km/h"], 2, "more"],
+  ["250 ning 30 foizi nechaga teng?", "What is 30% of 250?", "Сколько составляет 30% от 250?", ["50", "65", "75", "80"], 2, "numbers"],
+  ["Katetlari 6 va 8 bo‘lgan to‘g‘ri burchakli uchburchak gipotenuzasi?", "What is the hypotenuse of a right triangle with legs 6 and 8?", "Чему равна гипотенуза прямоугольного треугольника с катетами 6 и 8?", ["9", "10", "12", "14"], 1, "geometry"],
+  ["3(x − 2) = 15 bo‘lsa, x = ?", "Solve: 3(x − 2) = 15.", "Решите: 3(x − 2) = 15.", ["5", "7", "9", "11"], 1, "algebra"],
+  ["Xaltada 2 ta qizil va 3 ta ko‘k shar bor. Qizil shar olish ehtimoli?", "A bag has 2 red and 3 blue balls. What is the probability of drawing a red ball?", "В мешке 2 красных и 3 синих шара. Какова вероятность достать красный?", ["2/3", "2/5", "3/5", "1/5"], 1, "more"],
+  ["Ketma-ketlikni davom ettiring: 3, 6, 12, 24, …", "Continue the sequence: 3, 6, 12, 24, …", "Продолжите ряд: 3, 6, 12, 24, …", ["30", "36", "42", "48"], 3, "more"]
 ];
 
 const englishDiagnosticQuestions = [
@@ -306,7 +510,83 @@ const englishDiagnosticQuestions = [
   ["Choose the correct phrase.", "I would like to ___ a table.", ["book", "cook", "drive", "build"], 0, "vocabulary", "You book a table at a restaurant."],
   ["Complete the sentence.", "If it rains, we ___ at home.", ["stay", "stayed", "will stay", "staying"], 2, "grammar", "Use “will stay” in the main clause of this conditional."],
   ["Choose the correct word.", "The opposite of “cheap” is ___.", ["expensive", "easy", "small", "light"], 0, "vocabulary", "Expensive is the opposite of cheap."],
-  ["Choose the most natural sentence.", "Which sentence is correct?", ["There are two chairs in the room.", "There is two chairs in the room.", "There are two chair in the room.", "There two chairs is in the room."], 0, "writing", "Use “there are” with a plural noun."]
+  ["Choose the most natural sentence.", "Which sentence is correct?", ["There are two chairs in the room.", "There is two chairs in the room.", "There are two chair in the room.", "There two chairs is in the room."], 0, "writing", "Use “there are” with a plural noun."],
+  ["Complete the second conditional.", "If I ___ more time, I would learn another language.", ["have", "had", "will have", "am having"], 1, "grammar", "Use the past simple in the if-clause of the second conditional."],
+  ["Choose the correct tense.", "By the time we arrived, the film ___.", ["starts", "has started", "had started", "was starting"], 2, "grammar", "Use the past perfect for an action completed before another past action."],
+  ["Choose the correct verb.", "Neither the teacher nor the students ___ ready.", ["was", "is", "were", "be"], 2, "grammar", "With neither…nor, the verb agrees with the nearer subject, students."],
+  ["Complete the sentence.", "Despite ___ tired, she finished the project.", ["be", "being", "was", "been"], 1, "grammar", "Despite is followed by a noun or gerund, so use being."],
+  ["Choose the correct passive form.", "They built this bridge in 1990.", ["This bridge built in 1990.", "This bridge was built in 1990.", "This bridge is building in 1990.", "This bridge has build in 1990."], 1, "grammar", "The past simple passive is was/were + past participle."],
+  ["Choose the correct preposition.", "She has lived in Tashkent ___ 2018.", ["for", "since", "during", "from"], 1, "grammar", "Use since with the starting point of a period."],
+  ["Complete the polite request.", "Would you mind ___ the window?", ["open", "to open", "opening", "opened"], 2, "grammar", "Would you mind is followed by a gerund."],
+  ["Choose the correct verb.", "Each of the answers ___ correct.", ["are", "is", "were", "have"], 1, "grammar", "Each is singular and takes a singular verb."],
+  ["Complete the sentence.", "Not only ___ late, but he had also forgotten his notes.", ["he was", "was he", "he is", "is he"], 1, "grammar", "Not only at the beginning requires subject-auxiliary inversion."],
+  ["What does “put off” mean?", "They put off the meeting until Friday.", ["cancel permanently", "postpone", "organize", "attend"], 1, "vocabulary", "Put off means to postpone something."]
+];
+
+const turkishDiagnosticQuestions = [
+  ["Merhaba!", "Bu so‘z qanday ma’noni beradi?", ["Xayr", "Salom", "Rahmat", "Kechirasiz"], 1, "basics", "Merhaba — salomlashish so‘zi.", "Merhaba means hello.", "Merhaba означает «здравствуйте»."],
+  ["“Ben” so‘zi nimani anglatadi?", "", ["Sen", "Men", "U", "Biz"], 1, "grammar", "Ben — “men” olmoshi.", "Ben means I.", "Ben означает «я»."],
+  ["“Ev” so‘zining ko‘pligi?", "", ["Evler", "Evlerim", "Evde", "Evden"], 0, "grammar", "Ev + ler = evler.", "Ev + ler = evler.", "Ev + ler = evler."],
+  ["“Kitap” so‘zi qanday tarjima qilinadi?", "", ["Daftar", "Qalam", "Kitob", "Stol"], 2, "vocabulary", "Kitap — kitob.", "Kitap means book.", "Kitap означает «книга»."],
+  ["Bugün hava ___ .", "Bo‘sh joyga mos so‘zni tanlang.", ["güzel", "kitap", "okul", "masa"], 0, "vocabulary", "Güzel — yaxshi yoki chiroyli.", "Güzel means beautiful or nice.", "Güzel означает «хороший/красивый»."],
+  ["Ben okula ___ .", "To‘g‘ri fe’l shaklini tanlang.", ["gidiyorum", "gidiyorsun", "gidiyor", "gidiyorlar"], 0, "grammar", "Gidiyorum — men boryapman.", "Gidiyorum means I am going.", "Gidiyorum означает «я иду»."],
+  ["Dün sinemaya ___ .", "O‘tgan zamonni tanlang.", ["gidiyorum", "gittim", "gideceğim", "gidiyor"], 1, "grammar", "Gittim — men bordim.", "Gittim means I went.", "Gittim означает «я ходил»."],
+  ["Yarın arkadaşım ___ gelecek.", "Kelasi zamonni tanlang.", ["geliyor", "geldi", "gelecek", "gelmiyor"], 2, "grammar", "Gelecek — keladi.", "Gelecek means will come.", "Gelecek означает «придёт»."],
+  ["Bu benim ___ .", "Egalik shaklini tanlang.", ["kitabım", "kitap", "kitaplar", "kitapta"], 0, "grammar", "Kitabım — mening kitobim.", "Kitabım means my book.", "Kitabım означает «моя книга»."],
+  ["Okul ___ ?", "Qayerda so‘rogi uchun mos qo‘shimchani tanlang.", ["nerede", "kim", "ne", "kaç"], 0, "grammar", "Nerede — qayerda?", "Nerede means where?", "Nerede означает «где?»."],
+  ["Sen Türkçe ___ ?", "Savol qo‘shimchasini tanlang.", ["mi", "de", "ler", "dan"], 0, "grammar", "Mi — savol qo‘shimchasi.", "Mi creates a yes/no question.", "Mi образует общий вопрос."],
+  ["Ben kahve ___ .", "Inkor shaklini tanlang.", ["içmiyorum", "içiyorum", "içti", "içecek"], 0, "grammar", "İçmiyorum — ichmayman.", "İçmiyorum means I do not drink.", "İçmiyorum означает «я не пью»."],
+  ["Ali, Ayşe’den ___ .", "Qiyoslash shaklini tanlang.", ["uzun", "daha uzun", "uzundur", "uzunlar"], 1, "grammar", "Daha uzun — uzunroq.", "Daha uzun means taller.", "Daha uzun означает «выше»."],
+  ["Bir elma kaç ___ ?", "Narx so‘rog‘i uchun mos so‘z.", ["lira", "kitap", "saat", "ev"], 0, "vocabulary", "Lira — pul birligi.", "Lira is the currency.", "Лира — денежная единица."],
+  ["Anneme ___ .", "Oila a’zosi uchun mos so‘z.", ["anne", "baba", "kardeş", "dayı"], 0, "vocabulary", "Anne — ona.", "Anne means mother.", "Anne означает «мама»."],
+  ["Sabah kahvaltıda ___ yerim.", "Mos ovqat so‘zini tanlang.", ["ekmek", "kalem", "masa", "araba"], 0, "vocabulary", "Ekmek — non.", "Ekmek means bread.", "Ekmek означает «хлеб»."],
+  ["Otobüs durağı ___ ?", "Yo‘nalish uchun mos so‘z.", ["nerede", "kim", "ne zaman", "kaç"], 0, "vocabulary", "Nerede — qayerda?", "Nerede asks where.", "Nerede спрашивает «где?»."],
+  ["Saat kaç?", "Vaqtni so‘rash uchun to‘g‘ri jumla.", ["Saat kaç?", "Nerede?", "Kim?", "Ne?"], 0, "vocabulary", "Saat kaç? — soat nechchi?", "Saat kaç means what time is it?", "Saat kaç означает «который час?»."],
+  ["Bugün hava ___ .", "Ob-havo so‘zini tanlang.", ["yağmur", "kitap", "okul", "masa"], 0, "vocabulary", "Yağmur — yomg‘ir.", "Yağmur means rain.", "Yağmur означает «дождь»."],
+  ["Saçım ___ .", "Tana qismi uchun mos so‘z.", ["kahverengi", "büyük", "hızlı", "yakın"], 0, "vocabulary", "Saç — soch.", "Saç means hair.", "Saç означает «волосы»."],
+  ["Elma ___ bir meyvedir.", "Rang uchun mos so‘z.", ["kırmızı", "sıcak", "hızlı", "yukarı"], 0, "vocabulary", "Kırmızı — qizil.", "Kırmızı means red.", "Kırmızı означает «красный»."],
+  ["Her sabah saat yedide ___ .", "Kundalik odat uchun mos fe’l.", ["uyanın", "uyandım", "uyanırım", "uyanacak"], 2, "vocabulary", "Uyanırım — uyg‘onaman.", "Uyanırım means I wake up.", "Uyanırım означает «я просыпаюсь»."],
+  ["Ali’nin kitabı masada.", "Bu jumlada kitob qayerda?", ["Masada", "Çantada", "Okulda", "Evde"], 0, "reading", "Masada — stolda.", "Masada means on the table.", "Masada означает «на столе»."],
+  ["“Bilet nerede?” deb eshitdingiz. Bu savol nimani so‘raydi?", "", ["Qayerda", "Kim", "Ne zaman", "Qanday"], 0, "listening", "Nerede — qayerda?", "Nerede asks where.", "Nerede спрашивает «где?»."],
+  ["Bir restoranda ne deyebilirsiniz?", "", ["Bir masa rica ederim.", "Hoşça kal.", "İyi geceler.", "Günaydın."], 0, "speaking", "Bir masa rica ederim — stol so‘rayman.", "This politely requests a table.", "Это вежливый запрос стола."],
+  ["Türkiye'nin başkenti neresidir?", "", ["İstanbul", "Ankara", "İzmir", "Bursa"], 1, "vocabulary", "Türkiye'nin başkenti Ankara'dır.", "The capital of Türkiye is Ankara.", "Столица Турции — Анкара."],
+  ["Ben dün bir kitap ___ .", "Geçmiş zamana uygun fiili seçin.", ["okuyorum", "okudum", "okuyacağım", "okurum"], 1, "grammar", "Okudum — “o‘qidim”, o‘tgan zamon shakli.", "Okudum means “I read” in the past.", "Okudum — форма прошедшего времени «я прочитал»."],
+  ["Çocuklar parkta ___ .", "Cümleyi doğru fiil biçimiyle tamamlayın.", ["oynuyor", "oynuyorlar", "oynadım", "oynayacak"], 1, "grammar", "Çocuklar ko‘plik bo‘lgani uchun oynuyorlar ishlatiladi.", "Oynuyorlar agrees with the plural subject çocuklar.", "Oynuyorlar согласуется с подлежащим во множественном числе."],
+  ["Masada ___ var.", "Bo‘sh joyga mos so‘zni tanlang.", ["bir kitap", "kitaplarım", "kitabı", "kitaptan"], 0, "grammar", "Bir kitap — “bitta kitob”, gapning mazmuniga mos.", "Bir kitap means “a book” and completes the sentence.", "Bir kitap означает «одна книга» и подходит по смыслу."],
+  ["“Yavaş” kelimesinin zıt anlamı nedir?", "", ["hızlı", "kolay", "küçük", "uzak"], 0, "vocabulary", "Yavaş — sekin, hızlı — tez; ular qarama-qarshi ma’noli.", "Hızlı (fast) is the opposite of yavaş (slow).", "Hızlı («быстрый») — антоним слова yavaş («медленный»)."]
+];
+
+const russianDiagnosticQuestions = [
+  ["Какая буква стоит после «Ж»?", ["З", "Ё", "И", "Щ"], 0, "basics", "«З» стоит после «Ж» в русском алфавите.", "The letter З follows Ж in the Russian alphabet.", "«З» стоит после «Ж» в русском алфавите."],
+  ["Какой знак не обозначает отдельного звука?", ["ь", "м", "а", "р"], 0, "basics", "Мягкий знак ь не обозначает отдельного звука.", "The soft sign ь has no sound of its own.", "Мягкий знак ь не обозначает отдельного звука."],
+  ["Сколько слогов в слове «молоко»?", ["3", "2", "4", "1"], 0, "basics", "В слове «мо-ло-ко» три гласные и три слога.", "«Молоко» has three vowel sounds and three syllables.", "В слове «мо-ло-ко» три гласные и три слога."],
+  ["В каком слове ударение падает на последний слог?", ["окно́", "го́род", "кни́га", "ма́ма"], 0, "basics", "Правильно: окнО́; ударение падает на последний слог.", "Окно́ is stressed on the final syllable.", "Правильно: окно́; ударение падает на последний слог."],
+  ["Какого рода слово «карандаш»?", ["Мужского", "Женского", "Среднего", "Общего"], 0, "grammar", "Слово «карандаш» — существительное мужского рода.", "Карандаш is a masculine noun.", "Слово «карандаш» — существительное мужского рода."],
+  ["Выберите правильную форму множественного числа: один стол — много…", ["столов", "столы", "стола", "столам"], 0, "grammar", "После «много» используется родительный падеж множественного числа: столов.", "After много, use the genitive plural: столов.", "После «много» используется родительный падеж множественного числа: столов."],
+  ["В каком падеже выделенное слово: «Я иду к маме»?", ["Дательный", "Родительный", "Творительный", "Предложный"], 0, "grammar", "Предлог «к» требует дательного падежа: к кому? к маме.", "The preposition к takes the dative: к кому? к маме.", "Предлог «к» требует дательного падежа: к кому? к маме."],
+  ["Выберите творительный падеж: «Я пишу…»", ["карандашом", "карандаша", "карандашу", "о карандаше"], 0, "grammar", "Глагол «писать» здесь сочетается с творительным падежом: карандашом.", "Here писать takes the instrumental: карандашом.", "Глагол «писать» здесь сочетается с творительным падежом: карандашом."],
+  ["Выберите правильное согласование: ___ красивые.", ["дома", "дом", "домом", "дому"], 0, "grammar", "«Дома» — множественное число, поэтому прилагательное «красивые».", "Дома is plural, so the matching adjective is красивые.", "«Дома» — множественное число, поэтому прилагательное «красивые»."],
+  ["Какое местоимение обозначает говорящего?", ["я", "ты", "он", "они"], 0, "grammar", "Местоимение «я» обозначает говорящего.", "Я is the pronoun for the speaker.", "Местоимение «я» обозначает говорящего."],
+  ["Выберите правильную форму: «Он ___ книгу каждый день».", ["читает", "читаю", "читаешь", "читаем"], 0, "grammar", "С местоимением «он» используется форма «читает».", "The third-person singular form is читает.", "С местоимением «он» используется форма «читает»."],
+  ["Выберите верную форму прошедшего времени: «Дети ___ письмо».", ["писали", "писал", "писала", "писало"], 0, "grammar", "С существительным «дети» во множественном числе используется «писали».", "Дети is plural, so use писали.", "С существительным «дети» во множественном числе используется «писали»."],
+  ["Дополните: «Завтра я ___ читать новую книгу».", ["буду", "был", "есть", "будет"], 0, "grammar", "Составное будущее: буду + инфинитив читать.", "The compound future is буду + the infinitive читать.", "Составное будущее: буду + инфинитив читать."],
+  ["Какой глагол обозначает завершённое действие?", ["прочитать", "читать", "читая", "читающий"], 0, "grammar", "«Прочитать» — совершенный вид: действие представлено как завершённое.", "Прочитать is perfective: the action is viewed as completed.", "«Прочитать» — совершенный вид: действие представлено как завершённое."],
+  ["Выберите правильную форму: «Маша хорошо ___».", ["учится", "учить", "учат", "учился"], 0, "grammar", "Подлежащее «Маша» требует форму «учится».", "The subject Маша takes the form учится.", "Подлежащее «Маша» требует форму «учится»."],
+  ["Какой глагол обозначает движение пешком в одном направлении сейчас?", ["идти", "ходить", "ездить", "летать"], 0, "grammar", "«Идти» обозначает движение пешком в одном направлении сейчас.", "Идти describes walking in one direction now.", "«Идти» обозначает движение пешком в одном направлении сейчас."],
+  ["Выберите правильный вариант: «Я учусь ___ школе».", ["в", "к", "из", "над"], 0, "grammar", "Для места, где происходит действие, используется «в школе».", "Use в школе to say where the action takes place.", "Для места, где происходит действие, используется «в школе»."],
+  ["Выберите верное сочетание: ___ книги.", ["две", "два", "двое", "двойка"], 0, "grammar", "С существительным женского рода «книга» используется числительное «две».", "The feminine noun книга takes the numeral две.", "С существительным женского рода «книга» используется числительное «две»."],
+  ["Какое слово является наречием?", ["быстро", "быстрый", "скорость", "ускорить"], 0, "grammar", "«Быстро» — наречие, отвечает на вопрос «как?».", "Быстро is an adverb answering “how?”.", "«Быстро» — наречие, отвечает на вопрос «как?»."],
+  ["Выберите слово со значением «место, где учатся дети».", ["школа", "вокзал", "аптека", "театр"], 0, "vocabulary", "В школе дети учатся.", "A школа is a place where children study.", "В школе дети учатся."],
+  ["Выберите синоним к слову «смелый».", ["храбрый", "робкий", "тихий", "слабый"], 0, "vocabulary", "«Храбрый» и «смелый» близки по значению.", "Храбрый is a synonym of смелый.", "«Храбрый» и «смелый» близки по значению."],
+  ["Выберите антоним к слову «высокий».", ["низкий", "длинный", "широкий", "крупный"], 0, "vocabulary", "Антоним слова «высокий» — «низкий».", "The antonym of высокий is низкий.", "Антоним слова «высокий» — «низкий»."],
+  ["В каком слове правильно написано сочетание ЖИ–ШИ?", ["жизнь", "жыраф", "шырокий", "жыли"], 0, "skills", "В сочетаниях ЖИ–ШИ пишется буква И: жизнь.", "ЖИ–ШИ is spelled with И: жизнь.", "В сочетаниях ЖИ–ШИ пишется буква И: жизнь."],
+  ["Где нужна запятая?", ["Я знаю, что ты придёшь.", "Я, знаю что ты придёшь.", "Я знаю что, ты придёшь.", "Я знаю что ты, придёшь."], 0, "skills", "Запятая ставится перед придаточной частью с союзом «что».", "A comma goes before the subordinate clause introduced by что.", "Запятая ставится перед придаточной частью с союзом «что»."],
+  ["Прочитайте: «После уроков Маша пошла в библиотеку». Куда пошла Маша?", ["В библиотеку", "Домой", "В магазин", "В школу"], 0, "skills", "В предложении сказано, что Маша пошла в библиотеку.", "The sentence says Masha went to the library.", "В предложении сказано, что Маша пошла в библиотеку."],
+  ["Какой падеж требуется после предлога «без»?", ["Именительный", "Родительный", "Дательный", "Творительный"], 1, "grammar", "Предлог «без» требует родительного падежа: без кого? без друга.", "The preposition без takes the genitive case.", "Предлог «без» требует родительного падежа."],
+  ["Выберите правильное написание сочетания ЧА–ЩА.", ["чаща", "чяша", "щаща", "чашаа"], 0, "skills", "В сочетаниях ЧА–ЩА пишется буква А: чаща.", "ЧА–ЩА is spelled with А: чаща.", "В сочетаниях ЧА–ЩА пишется буква А: чаща."],
+  ["Какого рода слово «время»?", ["Мужского", "Женского", "Среднего", "Общего"], 2, "grammar", "Слово «время» относится к среднему роду.", "Время is a neuter noun.", "Слово «время» относится к среднему роду."],
+  ["Выберите правильную форму: «Мы гордимся…»", ["наша школа", "нашей школой", "нашей школе", "нашу школу"], 1, "grammar", "Глагол «гордиться» требует творительного падежа: гордимся школой.", "Гордиться takes the instrumental case: школой.", "Глагол «гордиться» требует творительного падежа: школой."],
+  ["Где правильно поставлена запятая?", ["Когда закончился дождь, дети вышли гулять.", "Когда, закончился дождь дети вышли гулять.", "Когда закончился, дождь дети вышли гулять.", "Когда закончился дождь дети, вышли гулять."], 0, "skills", "Запятая отделяет придаточную часть времени от главной.", "A comma separates the subordinate time clause from the main clause.", "Запятая отделяет придаточную часть времени от главной."]
 ];
 
 const facts = {
@@ -330,6 +610,30 @@ const facts = {
     "Цифры числа пи (π) бесконечны и не повторяются.",
     "На шахматной доске 64 клетки.",
     "Любое число, умноженное на ноль, равно нулю."
+  ]
+};
+
+const turkishFacts = {
+  uz: [
+    "Turk alifbosida 29 ta harf bor.",
+    "Turk tilida so‘z oxiriga qo‘shimchalar ulanadi.",
+    "Turk tilida “ç”, “ş”, “ğ”, “ı”, “ö” va “ü” harflari ishlatiladi.",
+    "Turkcha “merhaba” salomlashish so‘zi.",
+    "Turk tili dunyo bo‘yicha ko‘plab odamlar tomonidan gapiriladi."
+  ],
+  en: [
+    "The Turkish alphabet has 29 letters.",
+    "Turkish adds suffixes to the ends of words.",
+    "Turkish uses the letters ç, ş, ğ, ı, ö, and ü.",
+    "Merhaba means hello in Turkish.",
+    "Turkish is spoken by millions of people worldwide."
+  ],
+  ru: [
+    "Турецкий алфавит содержит 29 букв.",
+    "В турецком языке суффиксы добавляются к концу слова.",
+    "В турецком используются буквы ç, ş, ğ, ı, ö и ü.",
+    "Merhaba по-турецки означает «здравствуйте».",
+    "На турецком говорят миллионы людей по всему миру."
   ]
 };
 
@@ -357,6 +661,30 @@ const englishFacts = {
   ]
 };
 
+const russianFacts = {
+  uz: [
+    "Rus alifbosida 33 ta harf bor, ulardan 10 tasi unli.",
+    "Ё harfi alifboda Е harfidan keyin keladi.",
+    "Rus tilida otlar erkak, ayol yoki o‘rta jinsga mansub bo‘ladi.",
+    "Rus tilida otlarning 6 ta kelishigi mavjud.",
+    "«З» harfi rus alifbosida 9-o‘rinda turadi."
+  ],
+  en: [
+    "The Russian alphabet has 33 letters, including 10 vowels.",
+    "The letter Ё comes after Е in the Russian alphabet.",
+    "Russian nouns have masculine, feminine, or neuter gender.",
+    "Russian has six grammatical cases for nouns.",
+    "З is the ninth letter of the Russian alphabet."
+  ],
+  ru: [
+    "В русском алфавите 33 буквы, в том числе 10 гласных.",
+    "Буква Ё стоит в алфавите после буквы Е.",
+    "Существительные в русском языке бывают мужского, женского и среднего рода.",
+    "В русском языке шесть падежей.",
+    "Буква «З» занимает девятое место в русском алфавите."
+  ]
+};
+
 const $ = (selector, root = document) => root.querySelector(selector);
 const $$ = (selector, root = document) => [...root.querySelectorAll(selector)];
 let language = localStorage.getItem("bilim-language") || "uz";
@@ -369,7 +697,9 @@ let selectedAnswer = null;
 let answers = [];
 let lastQuizMode = "diagnostic";
 let lastTopicId = null;
+let quizHasMistakes = false;
 let toastTimer;
+const diagnosticLockKey = (mode) => `bilim-diagnostic-answers-viewed-${mode}`;
 
 function t(key, vars = {}) {
   let value = translations[language][key] || translations.uz[key] || key;
@@ -387,8 +717,12 @@ function applyLanguage() {
   renderFilters();
   renderTopics();
   renderEnglishTopics();
+  renderTurkishTopics();
+  renderRussianTopics();
   renderFacts();
   renderEnglishFacts();
+  renderTurkishFacts();
+  renderRussianFacts();
   if (!$("#quiz-modal").hidden && quizQuestions.length) renderQuestion();
 }
 
@@ -437,6 +771,42 @@ function renderEnglishTopics() {
   }).join("");
 }
 
+function getTurkishTopic(topic) {
+  const index = language === "uz" ? 2 : language === "en" ? 3 : 4;
+  return { id: topic[0], category: topic[1], name: topic[index], icon: topic[5], group: topic[6] };
+}
+
+function renderTurkishTopics() {
+  $("#turkish-topic-grid").innerHTML = turkishTopicSeed.map((entry, index) => {
+    const topic = getTurkishTopic(entry);
+    const description = turkishTopicDescriptions[topic.id][language === "uz" ? 0 : language === "en" ? 1 : 2];
+    const complete = localStorage.getItem(`bilim-turkish-topic-done-${topic.id}`) === "1";
+    return `<article class="turkish-topic-card turkish-topic-card--${topic.category}" style="--card-delay:${index * 45}ms">
+      <div class="topic-card__top"><span class="topic-card__icon">${topic.icon}</span><span class="topic-card__number">${String(index + 1).padStart(2, "0")}</span></div>
+      <span class="topic-card__category">${turkishCategoryLabels[language][topic.category]}</span><h3>${topic.name}</h3>
+      <p>${description}</p><div class="topic-card__bottom"><span>${complete ? `<span class="topic-done">✓ ${t("topicDone")}</span>` : `15 ${t("topicProgress")}`}</span><button type="button" class="topic-start" data-turkish-topic="${topic.id}" aria-label="${t("startTopic")} ${topic.name}">${complete ? "↻" : "↗"}</button></div>
+    </article>`;
+  }).join("");
+}
+
+function getRussianTopic(topic) {
+  const index = language === "uz" ? 2 : language === "en" ? 3 : 4;
+  return { id: topic[0], category: topic[1], name: topic[index], icon: topic[5] };
+}
+
+function renderRussianTopics() {
+  $("#russian-topic-grid").innerHTML = russianTopicSeed.map((entry, index) => {
+    const topic = getRussianTopic(entry);
+    const description = russianTopicDescriptions[topic.id][language === "uz" ? 0 : language === "en" ? 1 : 2];
+    const complete = localStorage.getItem(`bilim-russian-topic-done-${topic.id}`) === "1";
+    return `<article class="russian-topic-card russian-topic-card--${topic.category}" style="--card-delay:${index * 35}ms">
+      <div class="topic-card__top"><span class="topic-card__icon">${topic.icon}</span><span class="topic-card__number">${String(index + 1).padStart(2, "0")}</span></div>
+      <span class="topic-card__category">${russianCategoryLabels[language][topic.category]}</span><h3>${topic.name}</h3>
+      <p>${description}</p><div class="topic-card__bottom"><span>${complete ? `<span class="topic-done">✓ ${t("topicDone")}</span>` : `15 ${t("topicProgress")}`}</span><button type="button" class="topic-start" data-russian-topic="${topic.id}" aria-label="${t("startTopic")} ${topic.name}">${complete ? "↻" : "↗"}</button></div>
+    </article>`;
+  }).join("");
+}
+
 function renderFacts() {
   const factsForLanguage = facts[language];
   const items = [...factsForLanguage, ...factsForLanguage];
@@ -446,6 +816,16 @@ function renderFacts() {
 function renderEnglishFacts() {
   const items = [...englishFacts.en, ...englishFacts.en];
   $("#english-fact-track").innerHTML = items.map((fact) => `<span class="fact-item"><span>✦</span>${fact}</span>`).join("");
+}
+
+function renderTurkishFacts() {
+  const items = [...turkishFacts.en, ...turkishFacts.en];
+  $("#turkish-fact-track").innerHTML = items.map((fact) => `<span class="fact-item"><span>✦</span>${fact}</span>`).join("");
+}
+
+function renderRussianFacts() {
+  const items = [...russianFacts[language], ...russianFacts[language]];
+  $("#russian-fact-track").innerHTML = items.map((fact) => `<span class="fact-item"><span>✦</span>${fact}</span>`).join("");
 }
 
 function makeQ(uz, en, ru, options, correct, category, explanation) {
@@ -480,6 +860,7 @@ function getDiagnosticQuestions() {
 function makeTopicQuestion(topicId, i) {
   const n = i + 1;
   const variant = i % 5;
+  if (i >= 5) return makeExtendedTopicQuestion(topicId, i);
   const choose = (uz, en, ru, options, correct, category) => makeQ(uz, en, ru, options, correct, category);
   const opts = (answer, ...others) => [answer, ...others].map(String);
   switch (topicId) {
@@ -640,6 +1021,95 @@ function makeTopicQuestion(topicId, i) {
   return makeQ("12 + 8 = ?", "12 + 8 = ?", "12 + 8 = ?", ["20", "18", "22", "16"], 0, "numbers");
 }
 
+const topicExtensionTemplates = {
+  numbers: [
+    ["{topic} mavzusida eng qulay hisoblash usuli?", "Which method is most useful in {topic}?", "Какой метод наиболее полезен в теме {topic}?"],
+    ["{topic} uchun javobni oldindan baholash nima beradi?", "What does estimating help with in {topic}?", "Что даёт прикидка в теме {topic}?"],
+    ["{topic} bo‘yicha natijani tekshirishning eng yaxshi usuli?", "What is the best way to check a result in {topic}?", "Как лучше проверить результат в теме {topic}?"],
+    ["{topic} masalasida birliklarni to‘g‘ri qo‘llash nimani ta'minlaydi?", "Why use units correctly in {topic}?", "Почему важно правильно использовать единицы в теме {topic}?"],
+    ["{topic} bo‘yicha xato javobni aniqlash uchun nima qilinadi?", "How can you identify an incorrect answer in {topic}?", "Как определить неверный ответ в теме {topic}?"],
+    ["{topic} misolida javobning mantiqiyligini tekshiring.", "Check whether the answer is reasonable in {topic}.", "Проверьте, правдоподобен ли ответ в теме {topic}?"],
+    ["{topic} masalasini qismlarga bo‘lish nimaga yordam beradi?", "How does breaking {topic} into steps help?", "Как разбиение темы {topic} на шаги помогает?"],
+    ["{topic} bo‘yicha eng oddiy yechimni tanlang.", "Choose the simplest solution for {topic}.", "Выберите самое простое решение для темы {topic}."],
+    ["{topic} savolida kerakli ma'lumotni ajratib oling.", "Identify the needed information in a {topic} question.", "Выделите нужные данные в вопросе по теме {topic}."],
+    ["{topic} natijasini boshqa usul bilan tekshiring.", "Verify a {topic} result with another method.", "Проверьте результат темы {topic} другим способом."]
+  ],
+  algebra: [
+    ["{topic} masalasida noma'lumni qanday belgilaysiz?", "How do you represent the unknown in {topic}?", "Как обозначить неизвестное в теме {topic}?"],
+    ["{topic} bo‘yicha tenglikni saqlash uchun nima qilinadi?", "What keeps an equation balanced in {topic}?", "Что сохраняет равенство в теме {topic}?"],
+    ["{topic} ifodasini soddalashtirishdan maqsad nima?", "Why simplify an expression in {topic}?", "Зачем упрощать выражение в теме {topic}?"],
+    ["{topic} yechimida qarama-qarshi amalni qachon qo‘llasiz?", "When do you use an inverse operation in {topic}?", "Когда применяется обратное действие в теме {topic}?"],
+    ["{topic} natijasini tekshirish uchun nima qilinadi?", "How do you check a solution in {topic}?", "Как проверить решение в теме {topic}?"],
+    ["{topic} masalasida o‘zgaruvchini ajratish nima beradi?", "What does isolating the variable achieve in {topic}?", "Что даёт выражение переменной в теме {topic}?"],
+    ["{topic} bo‘yicha shartlarni to‘g‘ri yozish qanchalik muhim?", "Why write the conditions correctly in {topic}?", "Почему важно правильно записать условия в теме {topic}?"],
+    ["{topic} yechimining ildizini qanday tasdiqlaysiz?", "How do you confirm a solution in {topic}?", "Как подтвердить решение в теме {topic}?"],
+    ["{topic} formulasi qanday tartibda qo‘llanadi?", "In what order is a formula used in {topic}?", "В каком порядке используется формула в теме {topic}?"],
+    ["{topic} masalasida javobni qisqa va aniq yozing.", "Write the answer clearly for a {topic} problem.", "Запишите ответ кратко и точно для темы {topic}."]
+  ],
+  geometry: [
+    ["{topic} masalasida qaysi o‘lchov kerak?", "Which measurement is needed in {topic}?", "Какое измерение нужно в теме {topic}?"],
+    ["{topic} uchun to‘g‘ri formulani qanday tanlaysiz?", "How do you choose the right formula for {topic}?", "Как выбрать правильную формулу для темы {topic}?"],
+    ["{topic} chizmasida birliklarni qanday belgilaysiz?", "How do you label units in a {topic} diagram?", "Как обозначить единицы на чертеже по теме {topic}?"],
+    ["{topic} yechimida shaklning xossasi qachon yordam beradi?", "When does a shape property help in {topic}?", "Когда свойства фигуры помогают в теме {topic}?"],
+    ["{topic} natijasini chizmada tekshirish mumkinmi?", "Can a {topic} result be checked on a diagram?", "Можно ли проверить результат темы {topic} на чертеже?"],
+    ["{topic} bo‘yicha perimetri va yuzani farqlang.", "Distinguish perimeter from area in {topic}.", "Различайте периметр и площадь в теме {topic}."],
+    ["{topic} masalasida berilgan ma'lumotlarni belgilang.", "Mark the given information in a {topic} problem.", "Отметьте данные в задаче по теме {topic}."],
+    ["{topic} uchun taxminiy javobni oldin toping.", "Estimate the answer before solving {topic}.", "Оцените ответ до решения темы {topic}."],
+    ["{topic} yechimida burchaklar yoki tomonlar qaysi biri ishlatiladi?", "Which is used in {topic}: angles or sides?", "Что используется в теме {topic}: углы или стороны?"],
+    ["{topic} natijasini qaysi birlikda yozasiz?", "Which unit should a {topic} result use?", "В каких единицах записать ответ по теме {topic}?"]
+  ],
+  more: [
+    ["{topic} bo‘yicha ma'lumotni qanday tartiblaysiz?", "How do you organise information in {topic}?", "Как упорядочить данные в теме {topic}?"],
+    ["{topic} savolida barcha imkoniyatlarni ko‘rib chiqdingizmi?", "Did you consider every outcome in {topic}?", "Учли ли вы все исходы в теме {topic}?"],
+    ["{topic} masalasida qanday mantiqiy xulosa chiqarsiz?", "What logical conclusion fits {topic}?", "Какой логический вывод подходит для темы {topic}?"],
+    ["{topic} uchun ma'lumotni jadvalga joylashtiring.", "Arrange the information for {topic} in a table.", "Представьте данные темы {topic} в таблице."],
+    ["{topic} bo‘yicha taxmin va aniq javobni farqlang.", "Distinguish an estimate from an exact answer in {topic}.", "Различайте оценку и точный ответ в теме {topic}."],
+    ["{topic} masalasida eng muhim shart qaysi?", "Which condition matters most in {topic}?", "Какое условие наиболее важно в теме {topic}?"],
+    ["{topic} natijasini qanday tushuntirasiz?", "How would you explain a {topic} result?", "Как объяснить результат темы {topic}?"],
+    ["{topic} bo‘yicha bir nechta yechim bormi?", "Could there be more than one solution in {topic}?", "Может ли в теме {topic} быть несколько решений?"],
+    ["{topic} savolida noto‘g‘ri farazni aniqlang.", "Identify a false assumption in {topic}.", "Найдите неверное предположение в теме {topic}."],
+    ["{topic} masalasini real hayot misoli bilan izohlang.", "Explain a {topic} problem with a real-life example.", "Объясните задачу по теме {topic} на реальном примере."]
+  ]
+};
+
+function makeExtendedTopicQuestion(topicId, i) {
+  const topic = topicSeed.find((entry) => entry[0] === topicId);
+  const group = topic?.[6] || "numbers";
+  const templates = topicExtensionTemplates[group];
+  const template = templates[(i - 5) % templates.length];
+  const names = { uz: topic?.[2], en: topic?.[3], ru: topic?.[4] };
+  const prompt = {
+    uz: template[0].replace("{topic}", names.uz),
+    en: template[1].replace("{topic}", names.en),
+    ru: template[2].replace("{topic}", names.ru)
+  };
+  const optionSet = [
+    ["Qadamlarni tartib bilan bajaring", "Work step by step", "Работайте по шагам"],
+    ["Javobni taxmin qilib yozing", "Guess the answer", "Угадайте ответ"],
+    ["Berilganlarni e'tiborsiz qoldiring", "Ignore the given information", "Игнорируйте данные"],
+    ["Faqat oxirgi sonni ko‘ring", "Look only at the final number", "Смотрите только на последнее число"]
+  ];
+  const offset = (i - 5) % optionSet.length;
+  const options = [...optionSet.slice(offset), ...optionSet.slice(0, offset)];
+  const correctIndex = (optionSet.length - offset) % optionSet.length;
+  const question = makeQ(prompt.uz, prompt.en, prompt.ru, options.map((option) => option[0]), correctIndex, group, {
+    uz: "Tartibli yechim xato ehtimolini kamaytiradi.",
+    en: "A step-by-step solution reduces mistakes.",
+    ru: "Пошаговое решение уменьшает вероятность ошибок."
+  });
+  question.optionsByLanguage = {
+    uz: options.map((option) => option[0]),
+    en: options.map((option) => option[1]),
+    ru: options.map((option) => option[2])
+  };
+  question.answerByLanguage = {
+    uz: optionSet[0][0],
+    en: optionSet[0][1],
+    ru: optionSet[0][2]
+  };
+  return question;
+}
+
 const englishTopicQuestionBank = {
   alphabet: [
     ["Which letter comes after B?", ["A", "C", "D", "E"], 1, "C comes after B."],
@@ -797,12 +1267,523 @@ function getEnglishDiagnosticQuestions() {
 
 function makeEnglishTopicQuestion(topicId, i) {
   const questions = englishTopicQuestionBank[topicId] || englishTopicQuestionBank.alphabet;
+  if (i >= questions.length) return makeExtendedEnglishTopicQuestion(topicId, i);
   const [prompt, options, correct, explanation] = questions[i % questions.length];
   const category = englishTopicSeed.find((topic) => topic[0] === topicId)?.[1] || "basics";
   return makeQ(prompt, prompt, prompt, options, correct, category, {
     uz: explanation,
     en: explanation,
     ru: explanation
+  });
+}
+
+const englishExtensionTemplates = {
+  basics: [
+    ["Which letter group is in alphabetical order?", ["A, B, C", "C, A, B", "B, D, A", "Z, Y, X"], 0],
+    ["Which word has the same first letter as {topic}?", ["apple", "book", "cat", "dog"], 0],
+    ["Choose the word with the correct capital letter.", ["English", "english", "ENGLISH", "eNgLiSh"], 0],
+    ["Which pair contains one vowel and one consonant?", ["A and B", "C and D", "E and F", "O and P"], 0],
+    ["Choose the letter that comes between K and M.", ["L", "J", "N", "O"], 0],
+    ["Which word is alphabetically first?", ["ant", "bird", "cat", "dog"], 0],
+    ["Choose the correctly spelled alphabet word.", ["alphabet", "alfabet", "alphabet", "alphebet"], 0],
+    ["Which letter is a vowel?", ["U", "Q", "X", "Z"], 0],
+    ["Choose the last letter in “English”.", ["h", "s", "g", "l"], 0],
+    ["Which set has letters in reverse order?", ["Z, Y, X", "A, B, C", "B, C, D", "M, N, O"], 0]
+  ],
+  grammar: [
+    ["Complete the sentence about {topic}: I ___ ready.", ["am", "is", "are", "be"], 0],
+    ["Choose the correct form in {topic}: She ___ here.", ["is", "are", "am", "be"], 0],
+    ["Complete with a correct {topic} form: We ___ learning.", ["are", "is", "am", "be"], 0],
+    ["Choose the sentence that uses {topic} correctly.", ["This is the correct form.", "This are the correct form.", "This am the correct form.", "This be the correct form."], 0],
+    ["Which question uses {topic} correctly?", ["Is this correct?", "Are this correct?", "Am this correct?", "Be this correct?"], 0],
+    ["Choose the negative form for {topic}.", ["It isn't difficult.", "It don't difficult.", "It not difficult.", "It aren't difficult."], 0],
+    ["Complete: They ___ interested in {topic}.", ["are", "is", "am", "be"], 0],
+    ["Choose the correct short answer for {topic}.", ["Yes, it is.", "Yes, it are.", "Yes, it am.", "Yes, it be."], 0],
+    ["Which word completes the {topic} sentence: This ___ useful.", ["is", "are", "am", "be"], 0],
+    ["Choose the clearest {topic} sentence.", ["I understand this topic.", "I understands this topic.", "I understanding this topic.", "I understood this topic now."], 0]
+  ],
+  vocabulary: [
+    ["Which word is most closely related to {topic}?", ["useful", "difficult", "unknown", "wrong"], 0],
+    ["Choose the best word to describe {topic}.", ["important", "unusual", "empty", "silent"], 0],
+    ["Which word is an antonym of “easy”?", ["difficult", "simple", "clear", "light"], 0],
+    ["Choose a synonym for “helpful”.", ["useful", "harmful", "boring", "quiet"], 0],
+    ["Which word best completes: This {topic} is ___.", ["interesting", "sleeping", "under", "because"], 0],
+    ["Choose the word that names a person.", ["teacher", "table", "today", "tall"], 0],
+    ["Choose the word that names a place.", ["library", "quickly", "happy", "after"], 0],
+    ["Choose the word that names an action.", ["learn", "green", "small", "often"], 0],
+    ["Which word is a noun?", ["book", "run", "bright", "slowly"], 0],
+    ["Choose the word with the closest meaning to “clear”.", ["easy to understand", "hard to see", "very loud", "very old"], 0]
+  ],
+  skills: [
+    ["Which response best shows understanding of {topic}?", ["I understand the main idea.", "I don't know any words.", "I will not read it.", "This is not a question."], 0],
+    ["Choose the best first step for {topic}.", ["Read or listen carefully.", "Guess immediately.", "Skip every detail.", "Answer before reading."], 0],
+    ["Which detail is most useful in a {topic} task?", ["A key word in the text", "An unrelated colour", "A random letter", "A missing page"], 0],
+    ["Choose the clearest answer for {topic}.", ["It is clear and complete.", "It is unclear.", "It has no answer.", "It is unfinished."], 0],
+    ["What should you check after a {topic} response?", ["Meaning and accuracy", "Only the first letter", "The page colour", "The number of pages"], 0],
+    ["Which sentence is easiest to understand?", ["I can explain my answer.", "I answer can explain.", "Can explain answer I.", "My answer explaining."], 0],
+    ["Choose the best way to organise a {topic} answer.", ["Start with the main point.", "Start with an unrelated fact.", "Use no complete sentences.", "Leave out the question."], 0],
+    ["Which phrase shows active listening?", ["I understand your point.", "I am not listening.", "Please repeat nothing.", "I already forgot."], 0],
+    ["Choose the most polite {topic} response.", ["Could you explain that again?", "Explain it now!", "I don't care.", "Say it faster."], 0],
+    ["Which answer gives a reason?", ["Because it matches the information.", "Maybe.", "I think so.", "Yes."], 0]
+  ]
+};
+
+function makeExtendedEnglishTopicQuestion(topicId, i) {
+  const topic = englishTopicSeed.find((entry) => entry[0] === topicId);
+  const category = topic?.[1] || "basics";
+  const templates = englishExtensionTemplates[category];
+  const [promptTemplate, options, correct] = templates[(i - 5) % templates.length];
+  const topicName = topic?.[3] || topicId;
+  const objectives = [
+    "Apply it",
+    "Identify the correct form",
+    "Use it in context",
+    "Choose the best response",
+    "Complete the idea",
+    "Recognize the meaning",
+    "Check the structure",
+    "Select the accurate option",
+    "Explain the choice",
+    "Use it confidently"
+  ];
+  const objective = objectives[(i - 5) % objectives.length];
+  const prompt = `${objective}: ${promptTemplate.replace("{topic}", topicName)}`;
+  return makeQ(prompt, prompt, prompt, options, correct, category, {
+    uz: "Savolning asosiy ma’nosi va aniq javobini tanlang.",
+    en: "Choose the answer that matches the meaning of the question.",
+    ru: "Выберите ответ, соответствующий смыслу вопроса."
+  });
+}
+
+const turkishTopicTemplates = {
+  basics: [
+    ["{topic} mavzusidagi ilk so‘z qaysi?", ["Merhaba", "Hoşça kal", "Günaydın", "İyi geceler"], 0],
+    ["Turkcha “salom” qaysi?", ["Merhaba", "Teşekkürler", "Lütfen", "Evet"], 0],
+    ["“Günaydın” qachon aytiladi?", ["Ertalab", "Kecha", "Tushda", "Yoqotishda"], 0],
+    ["“Hoşça kal” nimani anglatadi?", ["Xayr", "Salom", "Rahmat", "Kechirasiz"], 0],
+    ["“Teşekkür ederim” nimani anglatadi?", ["Rahmat", "Kechirasiz", "Salom", "Yoq"], 0],
+    ["“Evet”ning qarama-qarshisi?", ["Hayır", "Tamam", "Lütfen", "Merhaba"], 0],
+    ["“Lütfen” qanday ma’noda?", ["Iltimos", "Rahmat", "Xayr", "Salom"], 0],
+    ["“Adın ne?” nimani so‘raydi?", ["Isming nima?", "Qayerdasiz?", "Qancha?", "Nima?"], 0],
+    ["“Benim adım Ayşe” nimani bildiradi?", ["Mening ismim Ayşe", "U Ayşe", "Ayşe qayerda?", "Ayşe yaxshi"], 0],
+    ["“Nasılsınız?” qachon ishlatiladi?", ["Hol so‘rash uchun", "Xayrlashish uchun", "Hisoblash uchun", "Yo‘l ko‘rsatish uchun"], 0],
+    ["“İyi” so‘zi qanday ma’noda?", ["Yaxshi", "Yomon", "Katta", "Kichik"], 0],
+    ["“Peki” so‘zi nimani bildiradi?", ["Yaxshi, bo‘ladi", "Yo‘q", "Kechirasiz", "Rahmat"], 0],
+    ["“Tanıştığımıza memnun oldum” nimani bildiradi?", ["Tanishganimdan xursandman", "Xayr", "Rahmat", "Iltimos"], 0],
+    ["“Görüşürüz” nimani anglatadi?", ["Ko‘rishguncha", "Salom", "Rahmat", "Kechirasiz"], 0],
+    ["“Rica ederim” qachon aytiladi?", ["Marhamatga javoban", "Salomlashganda", "Yotoqda", "Ovqat pishirganda"], 0]
+  ],
+  grammar: [
+    ["{topic}: “Ben ___ ” jumlasini tugating.", ["öğrenciyim", "öğrenci", "öğrencisin", "öğrenciler"], 0],
+    ["{topic}: “Sen öğretmen ___ ” qaysi qo‘shimcha?", ["misin", "miyim", "miyiz", "midir"], 0],
+    ["{topic}: “Onlar okulda ___ ” to‘g‘ri fe’l?", ["çalışıyorlar", "çalışıyorum", "çalışıyorsun", "çalışıyor"], 0],
+    ["{topic}: “Dün kitap ___ ” qaysi shakl?", ["okudum", "okuyorum", "okuyacağım", "okur"], 0],
+    ["{topic}: “Yarın sinemaya ___ ” qaysi shakl?", ["gideceğim", "gidiyorum", "gittim", "gidiyor"], 0],
+    ["{topic}: “Bu benim ___ ” qaysi so‘z?", ["evim", "ev", "evler", "evde"], 0],
+    ["{topic}: “Okul ___ ” joy kelishigi?", ["da", "den", "i", "ler"], 0],
+    ["{topic}: “Bu kitap ___ ?” savol qo‘shimchasi?", ["mı", "mi", "mu", "mü"], 0],
+    ["{topic}: “Ben kahve ___ ” inkor shakli?", ["içmem", "içtim", "içiyorum", "içeceğim"], 0],
+    ["{topic}: “Ali Ayşe’den ___ ” qiyoslash?", ["uzun", "daha uzun", "uzundur", "uzunlar"], 1],
+    ["{topic}: “Bu ev ___ ” egaliq shakli?", ["bizim", "benim", "senin", "onun"], 0],
+    ["{topic}: “Kitaplar ___ ” ko‘plik qo‘shimchasi?", ["lar", "ler", "de", "den"], 0],
+    ["{topic}: “Okula ___ ” yo‘nalish kelishigi?", ["ya", "da", "dan", "ler"], 0],
+    ["{topic}: “Bunu ___ ” egaliq olmoshi?", ["onun", "benim", "bizim", "senin"], 0],
+    ["{topic}: “Ondan daha ___ ” qiyoslash?", ["büyük", "büyüktür", "büyüktürler", "büyükler"], 0]
+  ],
+  vocabulary: [
+    ["{topic}: “kitap” so‘zi nimani anglatadi?", ["Kitob", "Qalam", "Stol", "Uy"], 0],
+    ["{topic}: “ev” so‘zi nimani anglatadi?", ["Uy", "Maktab", "Bozor", "Bog‘"], 0],
+    ["{topic}: “su” so‘zi nimani anglatadi?", ["Suv", "Choy", "Non", "Sharbat"], 0],
+    ["{topic}: “anne” so‘zi nimani anglatadi?", ["Ona", "Ota", "O‘g‘il", "Qiz"], 0],
+    ["{topic}: “baba” so‘zi nimani anglatadi?", ["Ota", "Ona", "Opa", "Uka"], 0],
+    ["{topic}: “ekmek” so‘zi nimani anglatadi?", ["Non", "Olma", "Sut", "Tuz"], 0],
+    ["{topic}: “şehir” so‘zi nimani anglatadi?", ["Shahar", "Qishloq", "Daryo", "Tog‘"], 0],
+    ["{topic}: “saat” so‘zi nimani anglatadi?", ["Soat", "Kun", "Hafta", "Oy"], 0],
+    ["{topic}: “yağmur” so‘zi nimani anglatadi?", ["Yomg‘ir", "Quyosh", "Qor", "Shamol"], 0],
+    ["{topic}: “kırmızı” so‘zi nimani anglatadi?", ["Qizil", "Ko‘k", "Yashil", "Sariq"], 0],
+    ["{topic}: “göz” so‘zi nimani anglatadi?", ["Ko‘z", "Qo‘l", "Oyog‘", "Burun"], 0],
+    ["{topic}: “araba” so‘zi nimani anglatadi?", ["Mashina", "Poyezd", "Samolyot", "Velosiped"], 0],
+    ["{topic}: “para” so‘zi nimani anglatadi?", ["Pul", "Vaqt", "Ovqat", "Uy"], 0],
+    ["{topic}: “hava” so‘zi nimani anglatadi?", ["Ob-havo", "Suv", "Yer", "Olov"], 0],
+    ["{topic}: “gün” so‘zi nimani anglatadi?", ["Kun", "Kecha", "Hafta", "Yil"], 0]
+  ],
+  skills: [
+    ["{topic}: Matnni tushunish uchun birinchi qadam?", ["Asosiy so‘zlarni topish", "Faqat oxirgi jumlani o‘qish", "Hech narsa qilmaslik", "Savolni o‘tkazib yuborish"], 0],
+    ["{topic}: Tinglashdan oldin nima qilish kerak?", ["Savolni o‘qish", "Eshitmaslik", "Faqat birinchi so‘zni eshitish", "Javobni taxmin qilish"], 0],
+    ["{topic}: Nutqni aniq qilish uchun nima kerak?", ["To‘g‘ri talaffuz", "Tez gapirish", "So‘zlarni aralashtirish", "Javobsiz qolish"], 0],
+    ["{topic}: Qisqa matndagi asosiy fikrni qanday topasiz?", ["Takrorlangan so‘z va fikrni izlash", "Faqat raqamlarni izlash", "Barcha so‘zlarni unutish", "Boshqa mavzuga o‘tish"], 0],
+    ["{topic}: Savolga javob berishdan oldin?", ["Matnni qayta tekshirish", "Darhol taxmin qilish", "Javobni ko‘chirish", "Hech narsa qilmaslik"], 0],
+    ["{topic}: Notanish so‘zni tushunish uchun?", ["Kontekstga qarash", "So‘zni tashlab ketish", "Javobni o‘zgartirish", "Eshitmaslik"], 0],
+    ["{topic}: Tinglagan fikrni eslab qolish uchun?", ["Kalit so‘zlarni yozish", "Hammasini unutish", "Faqat oxirgi so‘zni eslash", "Ko‘zni yumish"], 0],
+    ["{topic}: Nutqda xato bo‘lsa?", ["Xatosni tuzatib davom etish", "Gapirishni to‘xtatish", "Javobni yashirish", "Boshqa mavzuga o‘tish"], 0],
+    ["{topic}: O‘qish tezligini qanday oshirasiz?", ["Muntazam mashq qilish", "Faqat bir marta o‘qish", "So‘zlarni o‘tkazib yuborish", "O‘qimaslik"], 0],
+    ["{topic}: Tinglab tushunishni qanday rivojlantirasiz?", ["Qisqa audiolarni takrorlash", "Faqat yozma matn o‘qish", "Tinglamaslik", "Javobni taxmin qilish"], 0],
+    ["{topic}: Nutqda aniq bo‘lish uchun?", ["Qisqa va to‘liq jumlalardan foydalanish", "Jumlalarni buzish", "Faqat so‘z aytish", "Javob bermaslik"], 0],
+    ["{topic}: Matnning sarlavhasi nima beradi?", ["Asosiy mavzuni anglatadi", "Barcha javobni beradi", "Xato yaratadi", "Hech narsa bermaydi"], 0],
+    ["{topic}: Tinglashda so‘zni tushunmasangiz?", ["Qayta tinglash", "Darhol qochish", "Javobni o‘zgartirish", "Eshitmaslik"], 0],
+    ["{topic}: O‘qiganingizni tekshirish uchun?", ["Savollarga javob berish", "Faqat sarlavhani o‘qish", "Matnni yopish", "Boshqa tilda o‘qish"], 0],
+    ["{topic}: Nutqni rivojlantirishning eng yaxshi usuli?", ["Kundalik mashq", "Faqat tinglash", "Faqat yozish", "Hech narsa qilmaslik"], 0]
+  ]
+};
+
+function getTurkishDiagnosticQuestions() {
+  return turkishDiagnosticQuestions.map(([prompt, sentence, options, correct, category, uz, en, ru]) => {
+    const fullPrompt = `${prompt} ${sentence}`.trim();
+    return makeQ(fullPrompt, fullPrompt, fullPrompt, options, correct, category, { uz, en, ru });
+  });
+}
+
+function getRussianDiagnosticQuestions() {
+  return russianDiagnosticQuestions.map(([prompt, options, correct, category, uz, en, ru]) =>
+    makeQ(prompt, prompt, prompt, options, correct, category, { uz, en, ru })
+  );
+}
+
+function makeRussianQuestion(prompt, options, correctIndex, category, index, explanation) {
+  const shift = index % options.length;
+  const rotatedOptions = [...options.slice(shift), ...options.slice(0, shift)];
+  const rotatedCorrectIndex = (correctIndex - shift + options.length) % options.length;
+  return makeQ(prompt, prompt, prompt, rotatedOptions, rotatedCorrectIndex, category, explanation);
+}
+
+function makeRussianTopicQuestion(topicId, index) {
+  const vowels = "аеёиоуыэюя";
+  const russianAlphabet = "АБВГДЕЁЖЗИЙКЛМНОПРСТУФХЦЧШЩЪЫЬЭЮЯ";
+  const take = (items) => items[index % items.length];
+  const make = (prompt, options, correct, category) => {
+    const answer = options[correct];
+    return makeRussianQuestion(prompt, options, correct, category, index, {
+      uz: `To‘g‘ri javob: ${answer}.`,
+      en: `The correct answer is ${answer}.`,
+      ru: `Правильный ответ: ${answer}.`
+    });
+  };
+
+  switch (topicId) {
+    case "alphabet": {
+      const position = (index * 2) % (russianAlphabet.length - 1);
+      const letter = russianAlphabet[position];
+      const next = russianAlphabet[position + 1];
+      const distractors = [1, 2, 3].map((step) => russianAlphabet[(position + step + 1) % russianAlphabet.length]);
+      return make(`Какая буква стоит после «${letter}»?`, [next, ...distractors], 0, "basics");
+    }
+    case "sounds": {
+      const words = ["мама", "река", "окно", "берёза", "машина", "собака", "книга", "молоко", "яблоко", "улица", "ученик", "солнце", "дорога", "тетрадь", "погода"];
+      const word = take(words);
+      const count = [...word.toLowerCase()].filter((letter) => vowels.includes(letter)).length;
+      return make(`Сколько гласных букв в слове «${word}»?`, [String(count), String(count + 1), String(Math.max(1, count - 1)), String(count + 2)], 0, "basics");
+    }
+    case "syllables": {
+      const words = ["мама", "река", "окно", "берёза", "машина", "собака", "книга", "молоко", "яблоко", "улица", "ученик", "солнце", "дорога", "тетрадь", "погода"];
+      const word = take(words);
+      const count = [...word.toLowerCase()].filter((letter) => vowels.includes(letter)).length;
+      return make(`Сколько слогов в слове «${word}»?`, [String(count), String(count + 1), String(Math.max(1, count - 1)), String(count + 2)], 0, "basics");
+    }
+    case "stress": {
+      const examples = [
+        ["звонИт", "звОнит"], ["тОрты", "тортЫ"], ["каталОг", "катАлог"], ["красИвее", "красивЕе"], ["срЕдства", "средствА"],
+        ["щавЕль", "щАвель"], ["тУфля", "туфлЯ"], ["договОр", "дОговор"], ["облегчИть", "облЕгчить"], ["началА", "нАчала"],
+        ["понялА", "пОняла"], ["квартАл", "квАртал"], ["свЁкла", "свеклА"], ["экспЕрт", "Эксперт"], ["досУг", "дОсуг"]
+      ];
+      const [right, wrong] = take(examples);
+      const options = [right, wrong, examples[(index + 3) % examples.length][0], examples[(index + 7) % examples.length][1]];
+      return make(`Выберите слово с нормативным ударением:`, options, 0, "basics");
+    }
+    case "nouns": {
+      const nouns = ["учитель", "красота", "молоко", "дружба", "город", "тишина", "здание", "радость", "солнце", "путешествие", "свобода", "решение", "музыка", "внимание", "площадь"];
+      const noun = take(nouns);
+      return make(`Какое слово является существительным?`, [noun, "читать", "быстрый", "вчера"], 0, "grammar");
+    }
+    case "gender": {
+      const nouns = [["карандаш", 0], ["тетрадь", 1], ["окно", 2], ["словарь", 0], ["неделя", 1], ["море", 2], ["учитель", 0], ["площадь", 1], ["здание", 2], ["музей", 0], ["деревня", 1], ["солнце", 2], ["день", 0], ["ночь", 1], ["письмо", 2]];
+        const genders = ["мужской", "женский", "средний"];
+      const [word, answer] = take(nouns);
+      return make(`Какого рода слово «${word}»?`, [genders[answer], ...genders.filter((_, option) => option !== answer)], 0, "grammar");
+    }
+    case "plural": {
+      const forms = [["стол", "столы"], ["книга", "книги"], ["окно", "окна"], ["друг", "друзья"], ["дерево", "деревья"], ["человек", "люди"], ["день", "дни"], ["учитель", "учителя"], ["город", "города"], ["море", "моря"], ["письмо", "письма"], ["ребёнок", "дети"], ["яблоко", "яблоки"], ["музей", "музеи"], ["врач", "врачи"]];
+      const [word, answer] = take(forms);
+      const alternatives = forms.filter((item) => item[1] !== answer).map((item) => item[1]);
+      const distractors = [0, 1, 2].map((offset) => alternatives[(index + offset) % alternatives.length]);
+      return make(`Выберите форму множественного числа слова «${word}»:`, [answer, ...distractors], 0, "grammar");
+    }
+    case "cases": {
+      const samples = [
+        ["нет ___ (книга)", "книги", ["книгу", "книгой", "книге"]], ["иду к ___ (врач)", "врачу", ["врачом", "врача", "враче"]],
+        ["горжусь ___ (сын)", "сыном", ["сына", "сыну", "сыне"]], ["думаю о ___ (море)", "море", ["моря", "морем", "морю"]],
+        ["вижу ___ (собака)", "собаку", ["собаки", "собакой", "собаке"]], ["живу в ___ (город)", "городе", ["города", "городом", "городу"]],
+        ["подарок для ___ (друг)", "друга", ["другу", "другом", "друге"]], ["подошёл к ___ (дверь)", "двери", ["дверью", "дверь", "дверей"]],
+        ["говорю с ___ (сестра)", "сестрой", ["сестру", "сестре", "сестры"]], ["пишу ___ (ручка)", "ручкой", ["ручку", "ручке", "ручки"]],
+        ["иду по ___ (улица)", "улице", ["улицу", "улицей", "улицы"]], ["нет ___ (время)", "времени", ["временем", "время", "времена"]],
+        ["любуюсь ___ (природа)", "природой", ["природу", "природе", "природы"]], ["помогаю ___ (брат)", "брату", ["брата", "братом", "брате"]],
+        ["рассказываю о ___ (путешествие)", "путешествии", ["путешествием", "путешествие", "путешествия"]]
+      ];
+      const [sentence, answer, wrong] = take(samples);
+      return make(`Вставьте форму в нужном падеже: «${sentence}».`, [answer, ...wrong], 0, "grammar");
+    }
+    case "adjectives": {
+      const samples = [
+        ["___ дом", "новый", ["новая", "новое", "новые"]], ["___ книга", "интересная", ["интересный", "интересное", "интересные"]],
+        ["___ море", "синее", ["синий", "синяя", "синие"]], ["___ деревья", "высокие", ["высокий", "высокая", "высокое"]],
+        ["___ ученик", "умный", ["умная", "умное", "умные"]], ["___ улица", "широкая", ["широкий", "широкое", "широкие"]],
+        ["___ письмо", "длинное", ["длинный", "длинная", "длинные"]], ["___ друзья", "добрые", ["добрый", "добрая", "доброе"]],
+        ["___ музей", "старый", ["старая", "старое", "старые"]], ["___ задача", "трудная", ["трудный", "трудное", "трудные"]],
+        ["___ окно", "открытое", ["открытый", "открытая", "открытые"]], ["___ цветы", "красивые", ["красивый", "красивая", "красивое"]],
+        ["___ день", "солнечный", ["солнечная", "солнечное", "солнечные"]], ["___ ночь", "тихая", ["тихий", "тихое", "тихие"]],
+        ["___ место", "свободное", ["свободный", "свободная", "свободные"]]
+      ];
+      const [phrase, answer, wrong] = take(samples);
+      return make(`Выберите правильное окончание прилагательного: ${phrase}.`, [answer, ...wrong], 0, "grammar");
+    }
+    case "pronouns": {
+      const samples = [
+        ["___ читаю книгу.", "Я", ["Ты", "Он", "Они"]], ["___ говоришь по-русски.", "Ты", ["Я", "Она", "Мы"]],
+        ["___ работает врачом.", "Он", ["Я", "Ты", "Они"]], ["___ учится в школе. (девочка)", "Она", ["Он", "Оно", "Они"]],
+        ["___ живём в городе.", "Мы", ["Я", "Ты", "Он"]], ["___ изучаете русский язык.", "Вы", ["Я", "Он", "Они"]],
+        ["___ играют во дворе.", "Они", ["Она", "Он", "Я"]], ["Это ___ книга. (моя)", "моя", ["мой", "моё", "мои"]],
+        ["Это ___ дом. (мой)", "мой", ["моя", "моё", "мои"]], ["Я вижу ___. (ты)", "тебя", ["ты", "тебе", "тобой"]],
+        ["___ зовут Анна. (её)", "Её", ["Его", "Их", "Ему"]], ["Мы говорим с ___. (они)", "ними", ["они", "их", "им"]],
+        ["___ окно открыто. (это)", "Это", ["Эти", "Эта", "Этот"]], ["___ друзья приехали. (эти)", "Эти", ["Эта", "Это", "Этот"]],
+        ["У ___ есть вопрос. (я)", "меня", ["мне", "мной", "я"]]
+      ];
+      const [sentence, answer, wrong] = take(samples);
+      return make(`Вставьте подходящее местоимение: ${sentence}`, [answer, ...wrong], 0, "grammar");
+    }
+    case "present-tense":
+    case "conjugation": {
+      const samples = [
+        ["Я ___ книгу.", "читаю", ["читает", "читаешь", "читаем"]], ["Ты ___ письмо.", "пишешь", ["пишу", "пишет", "пишут"]],
+        ["Он ___ в школе.", "учится", ["учусь", "учишься", "учатся"]], ["Она ___ музыку.", "слушает", ["слушаю", "слушаешь", "слушаем"]],
+        ["Мы ___ домой.", "идём", ["идёт", "идёшь", "иду"]], ["Вы ___ по-русски.", "говорите", ["говорю", "говорит", "говорят"]],
+        ["Они ___ газету.", "читают", ["читаю", "читает", "читаешь"]], ["Я ___ письмо.", "пишу", ["пишет", "пишешь", "пишут"]],
+        ["Ты ___ чай.", "пьёшь", ["пью", "пьёт", "пьют"]], ["Он ___ в Москве.", "живёт", ["живу", "живёшь", "живём"]],
+        ["Мы ___ задачу.", "решаем", ["решаю", "решает", "решают"]], ["Вы ___ быстро.", "работаете", ["работаю", "работает", "работают"]],
+        ["Она ___ в университет.", "идёт", ["иду", "идёшь", "идут"]], ["Они ___ фильм.", "смотрят", ["смотрю", "смотришь", "смотрит"]],
+        ["Я ___ русский язык.", "изучаю", ["изучает", "изучаешь", "изучают"]]
+      ];
+      const [sentence, answer, wrong] = take(samples);
+      return make(`Выберите правильную форму глагола: ${sentence}`, [answer, ...wrong], 0, "grammar");
+    }
+    case "past-tense": {
+      const samples = [
+        ["Вчера он ___ домой.", "пришёл", ["пришла", "пришло", "пришли"]], ["Вчера она ___ книгу.", "прочитала", ["прочитал", "прочитало", "прочитали"]],
+        ["Дети ___ во дворе.", "играли", ["играл", "играла", "играло"]], ["Я (м.) ___ письмо.", "написал", ["написала", "написало", "написали"]],
+        ["Мама ___ ужин.", "приготовила", ["приготовил", "приготовило", "приготовили"]], ["Окно ___ открыто.", "было", ["был", "была", "были"]],
+        ["Мы ___ музей.", "посетили", ["посетил", "посетила", "посетило"]], ["Папа ___ газету.", "читал", ["читала", "читало", "читали"]],
+        ["Девочки ___ песню.", "пели", ["пел", "пела", "пело"]], ["Брат ___ домой.", "вернулся", ["вернулась", "вернулось", "вернулись"]],
+        ["Сестра ___ рано.", "проснулась", ["проснулся", "проснулось", "проснулись"]], ["Письма ___ вчера.", "пришли", ["пришёл", "пришла", "пришло"]],
+        ["Студент ___ ответ.", "знал", ["знала", "знало", "знали"]], ["Ученица ___ задачу.", "решила", ["решил", "решило", "решили"]],
+        ["Друзья ___ нас.", "встретили", ["встретил", "встретила", "встретило"]]
+      ];
+      const [sentence, answer, wrong] = take(samples);
+      return make(`Вставьте глагол в прошедшем времени: ${sentence}`, [answer, ...wrong], 0, "grammar");
+    }
+    case "future-tense": {
+      const samples = [
+        ["Завтра я ___ читать.", "буду", ["был", "есть", "будет"]], ["Он ___ письмо.", "напишет", ["написал", "пишет", "писали"]],
+        ["Мы ___ музей.", "посетим", ["посетили", "посещаем", "посетит"]], ["Она ___ домой.", "придёт", ["пришла", "приходят", "приду"]],
+        ["Они ___ задачу.", "решат", ["решил", "решаем", "решит"]], ["Ты ___ книгу.", "прочитаешь", ["прочитал", "читаю", "прочитает"]],
+        ["Я ___ работать.", "буду", ["был", "будет", "есть"]], ["Дети ___ играть.", "будут", ["будет", "были", "есть"]],
+        ["Вы ___ говорить.", "будете", ["буду", "будет", "были"]], ["Мы ___ письмо.", "напишем", ["написал", "написала", "напишет"]],
+        ["Завтра мама ___ ужин.", "приготовит", ["приготовила", "готовим", "приготовлю"]], ["Он ___ в Москве.", "будет жить", ["жил", "живёт", "жить"]],
+        ["Я ___ тебе вечером.", "позвоню", ["позвонил", "звонит", "звонили"]], ["Они ___ на поезде.", "поедут", ["ездили", "едет", "поеду"]],
+        ["Ты ___ русский язык.", "выучишь", ["выучил", "учит", "выучат"]]
+      ];
+      const [sentence, answer, wrong] = take(samples);
+      return make(`Выберите форму будущего времени: ${sentence}`, [answer, ...wrong], 0, "grammar");
+    }
+    case "verb-aspect": {
+      const samples = [
+        ["Какой глагол обозначает завершённое действие?", "прочитать", ["читать", "читая", "читающий"]],
+        ["Какой глагол обозначает процесс?", "писать", ["написать", "записать", "переписать"]],
+        ["Выберите совершенный вид глагола «делать».", "сделать", ["делать", "делаю", "делая"]],
+        ["Выберите несовершенный вид глагола «решить».", "решать", ["решить", "решённый", "решив"]],
+        ["Какой глагол отвечает на вопрос «что сделать?»", "купить", ["покупать", "покупает", "покупая"]],
+        ["Какой глагол отвечает на вопрос «что делать?»", "учить", ["выучить", "изучить", "научить"]],
+        ["Выберите совершенный вид: «смотреть».", "посмотреть", ["смотреть", "смотрю", "смотря"]],
+        ["Выберите несовершенный вид: «поговорить».", "говорить", ["поговорить", "сказать", "рассказать"]],
+        ["Какой глагол показывает результат: «писать»?", "написать", ["писать", "пишу", "писал"]],
+        ["Какой глагол показывает длительность: «прочитать»?", "читать", ["прочитать", "прочёл", "прочитав"]],
+        ["Выберите совершенный вид: «открывать».", "открыть", ["открывать", "открывает", "открывая"]],
+        ["Выберите несовершенный вид: «построить».", "строить", ["построить", "построил", "построив"]],
+        ["Какой вид у глагола «найти»?", "совершенный", ["несовершенный", "настоящий", "возвратный"]],
+        ["Какой вид у глагола «искать»?", "несовершенный", ["совершенный", "будущий", "возвратный"]],
+        ["Выберите пару глаголов разного вида.", "учить — выучить", ["читать — читать", "иду — идёшь", "дом — дома"]]
+      ];
+      const [prompt, answer, wrong] = take(samples);
+      return make(prompt, [answer, ...wrong], 0, "grammar");
+    }
+    case "reflexive": {
+      const samples = [
+        ["Маша каждое утро ___.", "умывается", ["умывает", "умываешься", "умываюсь"]], ["Я ___ в университете.", "учусь", ["учит", "учится", "учатся"]],
+        ["Дети ___ спортом.", "занимаются", ["занимается", "занимаешься", "занимаюсь"]], ["Брат ___ спортом.", "занимается", ["занимаю", "занимаешься", "занимаются"]],
+        ["Ты ___ перед уроком.", "готовишься", ["готовится", "готовлюсь", "готовятся"]], ["Мы ___ с друзьями.", "встречаемся", ["встречается", "встречаешься", "встречаюсь"]],
+        ["Какой глагол возвратный?", "улыбаться", ["улыбать", "улыбка", "улыбчивый"]], ["В каком слове нужен постфикс -ся?", "он учится", ["я учит", "ты учу", "мы учит"]],
+        ["Она ___ и выходит из дома.", "одевается", ["одевают", "одеваешься", "одеваю"]], ["Малыш ___.", "смеётся", ["смеют", "смеёшь", "смею"]],
+        ["Вы ___ в семь утра.", "просыпаетесь", ["просыпается", "просыпаемся", "просыпаюсь"]], ["Они часто ___ по телефону.", "созваниваются", ["созваниваюсь", "созваниваешься", "созванивается"]],
+        ["Какой постфикс у глагола «встречаться»?", "-ся", ["-л", "-ть", "-ет"]], ["Какой глагол означает действие на себя?", "одеваться", ["одевать ребёнка", "одежда", "одетый"]],
+        ["Мы ___ и идём домой.", "прощаемся", ["прощается", "прощаюсь", "прощаетесь"]]
+      ];
+      const [sentence, answer, wrong] = take(samples);
+      return make(`Выберите верную форму возвратного глагола: ${sentence}`, [answer, ...wrong], 0, "grammar");
+    }
+    case "motion-verbs": {
+      const samples = [
+        ["Сейчас я ___ в школу пешком.", "иду", ["хожу", "езжу", "летаю"]], ["Каждое утро он ___ на работу на автобусе.", "ездит", ["едет", "идёт", "ходит"]],
+        ["Смотри, поезд ___ к станции.", "едет", ["ездит", "ходит", "летает"]], ["По воскресеньям мы ___ в парк.", "ходим", ["идём", "едем", "летим"]],
+        ["Самолёт ___ в Самарканд.", "летит", ["летает", "идёт", "ездит"]], ["Птицы осенью ___ на юг.", "улетают", ["уходят пешком", "ездят", "приходят"]],
+        ["Сейчас она ___ домой пешком.", "идёт", ["ходит", "ездит", "летает"]], ["Я часто ___ в библиотеку.", "хожу", ["иду", "еду", "лечу"]],
+        ["Завтра мы ___ в Бухару на поезде.", "поедем", ["пойдём", "походим", "полетим"]], ["Туристы уже ___ к музею.", "идут", ["ходят", "ездят", "летают"]],
+        ["Он каждое лето ___ к морю на машине.", "ездит", ["едет", "идёт", "летит"]], ["Дети быстро ___ к остановке.", "бегут", ["бегают", "едут", "ездят"]],
+        ["Когда поезд уже в движении, он ___ по маршруту.", "едет", ["ездит", "идёт пешком", "ходит"]], ["Она часто ___ из комнаты в комнату.", "ходит", ["идёт", "едет", "летит"]],
+        ["Корабль ___ по реке.", "плывёт", ["плавает", "идёт пешком", "летит"]]
+      ];
+      const [sentence, answer, wrong] = take(samples);
+      return make(`Выберите подходящий глагол движения: ${sentence}`, [answer, ...wrong], 0, "grammar");
+    }
+    case "prepositions": {
+      const samples = [
+        ["Я живу ___ Москве.", "в", ["на", "к", "под"]], ["Книга лежит ___ столе.", "на", ["в", "к", "из"]],
+        ["Мы идём ___ школу.", "в", ["на", "у", "над"]], ["Он вернулся ___ работы.", "с", ["к", "на", "под"]],
+        ["Кошка спряталась ___ столом.", "под", ["из", "к", "о"]], ["Она подошла ___ окну.", "к", ["от", "из", "о"]],
+        ["Урок начинается ___ девять часов.", "в", ["на", "из", "под"]], ["Письмо лежит ___ конверте.", "в", ["на", "к", "от"]],
+        ["Мы говорили ___ погоде.", "о", ["к", "из", "под"]], ["Магазин находится ___ остановки.", "около", ["из", "к", "над"]],
+        ["Он приехал ___ Ташкента.", "из", ["в", "на", "под"]], ["Я поставил чашку ___ стол.", "на", ["в", "о", "из"]],
+        ["Дети гуляют ___ парке.", "в", ["на", "к", "от"]], ["Она сидит ___ подругой.", "с", ["из", "к", "над"]],
+        ["Мы встретимся ___ понедельник.", "в", ["из", "под", "около"]]
+      ];
+      const [sentence, answer, wrong] = take(samples);
+      return make(`Вставьте подходящий предлог: ${sentence}`, [answer, ...wrong], 0, "grammar");
+    }
+    case "numerals": {
+      const samples = [
+        ["___ книга", "одна", ["один", "одно", "одни"]], ["___ стола", "два", ["две", "двое", "второй"]],
+        ["___ тетради", "три", ["трое", "третья", "тройка"]], ["___ окна", "четыре", ["четверо", "четвёртая", "четырём"]],
+        ["___ яблок", "пять", ["пятый", "пятеро", "пятая"]], ["___ ученицы", "две", ["два", "двое", "второй"]],
+        ["___ мальчика", "два", ["две", "двое", "вторые"]], ["___ письмо", "одно", ["один", "одна", "одни"]],
+        ["___ друзей", "трое", ["три", "третьи", "треть"]], ["___ книг", "семь", ["седьмой", "семеро", "седьмая"]],
+        ["___ урок", "первый", ["один", "первая", "первые"]], ["___ место", "второе", ["второй", "вторая", "два"]],
+        ["___ страница", "пятая", ["пятый", "пятое", "пять"]], ["___ день", "третий", ["третья", "третье", "три"]],
+        ["___ учеников пришли вовремя.", "шесть", ["шестой", "шестеро", "шестая"]]
+      ];
+      const [phrase, answer, wrong] = take(samples);
+      return make(`Выберите правильное числительное: ${phrase}.`, [answer, ...wrong], 0, "vocabulary");
+    }
+    case "adverbs": {
+      const samples = [
+        ["Он говорит ___.", "громко", ["громкий", "громкость", "громче"]],
+        ["Она пишет ___.", "аккуратно", ["аккуратная", "аккуратность", "аккуратнее"]],
+        ["Мы приехали ___.", "вчера", ["вчерашний", "вечер", "быстрый"]],
+        ["Книга лежит ___.", "здесь", ["место", "этот", "лежать"]],
+        ["Брат бегает ___.", "быстро", ["быстрый", "скорость", "быстрее"]],
+        ["Ученики отвечали ___.", "правильно", ["правильный", "правило", "правее"]],
+        ["Скоро поезд ___ приедет.", "уже", ["быстрый", "ранний", "приезд"]],
+        ["Положи тетрадь ___.", "туда", ["тот", "далёкий", "направление"]],
+        ["Дети играли ___.", "весело", ["весёлый", "веселье", "веселее"]],
+        ["Он проснулся ___.", "рано", ["ранний", "раньше", "утро"]],
+        ["Она читает ___.", "тихо", ["тихий", "тишина", "тише"]],
+        ["Мы встретимся ___.", "завтра", ["завтрашний", "день", "будущий"]],
+        ["Мальчик отвечал ___.", "уверенно", ["уверенный", "уверенность", "уверен"]],
+        ["Собака ждала ___.", "долго", ["долгий", "длина", "длиннее"]],
+        ["Он посмотрел ___.", "внимательно", ["внимательный", "внимание", "внимательнее"]]
+      ];
+      const [sentence, answer, wrong] = take(samples);
+      return make(`Выберите наречие, подходящее по смыслу: ${sentence}`, [answer, ...wrong], 0, "grammar");
+    }
+    case "vocabulary": {
+      const samples = [
+        ["«Книга» — это…", "book", ["window", "street", "friend"]], ["«Школа» — это…", "school", ["station", "market", "garden"]],
+        ["«Вода» — это…", "water", ["bread", "milk", "tea"]], ["«Друг» — это…", "friend", ["teacher", "brother", "guest"]],
+        ["«Город» — это…", "city", ["village", "river", "forest"]], ["«Семья» — это…", "family", ["holiday", "lesson", "weather"]],
+        ["«Солнце» — это…", "sun", ["moon", "star", "cloud"]], ["«Улица» — это…", "street", ["room", "roof", "door"]],
+        ["«Время» — это…", "time", ["place", "voice", "colour"]], ["«Еда» — это…", "food", ["clothes", "furniture", "music"]],
+        ["«Работа» — это…", "work", ["rest", "journey", "question"]], ["«Окно» — это…", "window", ["wall", "floor", "ceiling"]],
+        ["«Погода» — это…", "weather", ["season", "nature", "climate"]], ["«Встреча» — это…", "meeting", ["message", "answer", "story"]],
+        ["«Путешествие» — это…", "journey", ["exercise", "breakfast", "neighbour"]]
+      ];
+      const [prompt, answer, wrong] = take(samples);
+      return make(prompt, [answer, ...wrong], 0, "vocabulary");
+    }
+    case "synonyms": {
+      const pairs = [["смелый", "храбрый", ["робкий", "слабый", "тихий"]], ["красивый", "прекрасный", ["уродливый", "грубый", "узкий"]], ["быстрый", "скорый", ["медленный", "тяжёлый", "поздний"]], ["радостный", "весёлый", ["грустный", "строгий", "хмурый"]], ["большой", "огромный", ["маленький", "узкий", "короткий"]], ["умный", "сообразительный", ["глупый", "ленивый", "шумный"]], ["говорить", "разговаривать", ["молчать", "слушать", "читать"]], ["дом", "жилище", ["улица", "работа", "площадь"]], ["друг", "товарищ", ["враг", "сосед", "ученик"]], ["смотреть", "глядеть", ["слушать", "бежать", "думать"]], ["холодный", "студёный", ["жаркий", "тёплый", "сухой"]], ["трудный", "сложный", ["лёгкий", "ясный", "мягкий"]], ["начало", "старт", ["конец", "перерыв", "пауза"]], ["путь", "дорога", ["стена", "погода", "задача"]], ["ошибка", "промах", ["успех", "победа", "правило"]]];
+      const [word, answer, wrong] = take(pairs);
+      return make(`Выберите синоним к слову «${word}»:`, [answer, ...wrong], 0, "vocabulary");
+    }
+    case "antonyms": {
+      const pairs = [["большой", "маленький"], ["высокий", "низкий"], ["добрый", "злой"], ["быстрый", "медленный"], ["светлый", "тёмный"], ["далеко", "близко"], ["сильный", "слабый"], ["горячий", "холодный"], ["начало", "конец"], ["день", "ночь"], ["громкий", "тихий"], ["широкий", "узкий"], ["радость", "печаль"], ["трудный", "лёгкий"], ["старый", "молодой"]];
+      const [word, answer] = take(pairs);
+      const alternatives = pairs.filter((pair) => pair[1] !== answer).map((pair) => pair[1]);
+      const distractors = [0, 1, 2].map((offset) => alternatives[(index + offset) % alternatives.length]);
+      return make(`Выберите антоним к слову «${word}»:`, [answer, ...distractors], 0, "vocabulary");
+    }
+    case "spelling": {
+      const examples = [
+        ["жизнь", "жызнь", "жызн"], ["машина", "машына", "машена"], ["чудо", "чюдо", "чуда"], ["щука", "щюка", "щока"],
+        ["чаща", "чяща", "чаша"], ["задача", "задачя", "задачаь"], ["роща", "рощя", "рощь"], ["ночной", "ночьной", "ношной"],
+        ["счастье", "щастье", "счасте"], ["чувство", "чуство", "чювство"], ["конечно", "конешно", "канечно"], ["здесь", "здес", "здесьь"],
+        ["пожалуйста", "пожалуста", "пожалуйсто"], ["участвовать", "учавствовать", "участвувать"], ["искусство", "искуство", "искустство"]
+      ];
+      const [correct, wrong1, wrong2] = take(examples);
+      const distractor = examples[(index + 5) % examples.length][0];
+      return make(`Выберите слово, написанное правильно:`, [correct, wrong1, wrong2, distractor], 0, "skills");
+    }
+    case "punctuation": {
+      const examples = [
+        ["Я знаю, что ты придёшь.", ["Я знаю что ты придёшь.", "Я, знаю что ты придёшь.", "Я знаю что, ты придёшь."]],
+        ["Когда наступила весна, птицы вернулись.", ["Когда наступила весна птицы вернулись.", "Когда, наступила весна птицы вернулись.", "Когда наступила, весна птицы вернулись."]],
+        ["Мама, прочитай мне сказку.", ["Мама прочитай мне сказку.", "Мама прочитай, мне сказку.", "Мама, прочитай, мне, сказку."]],
+        ["Утром я позавтракал и пошёл в школу.", ["Утром, я позавтракал и пошёл в школу.", "Утром я позавтракал, и пошёл в школу.", "Утром я, позавтракал и пошёл в школу."]],
+        ["На столе лежали книги, тетради и карандаши.", ["На столе лежали книги тетради и карандаши.", "На столе, лежали книги тетради и карандаши.", "На столе лежали, книги, тетради и карандаши."]],
+        ["Солнце село, и стало прохладно.", ["Солнце село и стало прохладно.", "Солнце, село и стало прохладно.", "Солнце село и, стало прохладно."]],
+        ["Я хотел пойти гулять, но начался дождь.", ["Я хотел пойти гулять но начался дождь.", "Я хотел, пойти гулять но начался дождь.", "Я хотел пойти, гулять но начался дождь."]],
+        ["Учитель сказал: «Откройте тетради».", ["Учитель сказал «Откройте тетради».", "Учитель, сказал: «Откройте тетради».", "Учитель сказал: «Откройте тетради»"]],
+        ["Как красиво вокруг!", ["Как красиво вокруг.", "Как красиво, вокруг!", "Как, красиво вокруг!"]],
+        ["Где находится библиотека?", ["Где находится библиотека.", "Где, находится библиотека?", "Где находится, библиотека?"]],
+        ["Мы купили яблоки, груши и сливы.", ["Мы купили яблоки груши и сливы.", "Мы, купили яблоки, груши и сливы.", "Мы купили, яблоки груши и сливы."]],
+        ["Если будет тепло, мы поедем за город.", ["Если будет тепло мы поедем за город.", "Если, будет тепло мы поедем за город.", "Если будет тепло, мы, поедем за город."]],
+        ["Мой брат, студент университета, живёт в Самарканде.", ["Мой брат студент университета живёт в Самарканде.", "Мой брат, студент университета живёт в Самарканде.", "Мой брат студент, университета, живёт в Самарканде."]],
+        ["Ребята, будьте внимательны!", ["Ребята будьте внимательны!", "Ребята, будьте внимательны.", "Ребята будьте, внимательны!"]],
+        ["Он спросил: «Ты готов?»", ["Он спросил «Ты готов?»", "Он спросил: «Ты готов».", "Он, спросил: «Ты готов?»"]]
+      ];
+      const [correct, wrong] = take(examples);
+      return make(`Выберите предложение с правильной пунктуацией:`, [correct, ...wrong], 0, "skills");
+    }
+    case "reading": {
+      const passages = [
+        ["Утром Лена полила цветы и пошла в школу.", "Что Лена сделала утром?", "Полила цветы", ["Купила хлеб", "Поехала на вокзал", "Читала вечером"]],
+        ["В субботу семья поехала за город и устроила пикник у реки.", "Где семья устроила пикник?", "У реки", ["В школе", "В театре", "На вокзале"]],
+        ["После уроков Тимур зашёл в библиотеку, чтобы взять книгу.", "Зачем Тимур зашёл в библиотеку?", "Чтобы взять книгу", ["Чтобы купить продукты", "Чтобы встретить поезд", "Чтобы пообедать"]],
+        ["Поезд отправляется в восемь часов утра.", "Во сколько отправляется поезд?", "В восемь утра", ["В семь вечера", "В девять утра", "В полдень"]],
+        ["На столе стояли чашка чая и тарелка с яблоками.", "Что стояло на столе?", "Чашка чая и яблоки", ["Книга и тетрадь", "Суп и хлеб", "Цветы и письмо"]],
+        ["Осенью листья пожелтели, и птицы улетели на юг.", "Когда птицы улетели на юг?", "Осенью", ["Весной", "Летом", "Зимой"]],
+        ["Малика изучает русский язык три раза в неделю.", "Как часто Малика изучает русский язык?", "Три раза в неделю", ["Каждый день", "Раз в месяц", "По выходным"]],
+        ["В воскресенье музей закрыт, поэтому гости пришли в понедельник.", "Почему гости пришли в понедельник?", "В воскресенье музей был закрыт", ["В понедельник музей закрыт", "Они потеряли билет", "Они опоздали на поезд"]],
+        ["Дедушка посадил яблоню возле дома.", "Что посадил дедушка?", "Яблоню", ["Берёзу", "Розы", "Огурцы"]],
+        ["Зимой дети катались на коньках на замёрзшем озере.", "Где дети катались на коньках?", "На озере", ["В парке", "Во дворе школы", "На стадионе"]],
+        ["Айша купила тетрадь, ручку и карандаш для урока.", "Для чего Айша купила школьные принадлежности?", "Для урока", ["Для поездки", "Для пикника", "Для подарка"]],
+        ["Вечером дождь закончился, и на небе появилась радуга.", "Что появилось после дождя?", "Радуга", ["Снег", "Туман", "Звёзды"]],
+        ["Сосед помог перенести тяжёлую коробку на третий этаж.", "Что сделал сосед?", "Помог перенести коробку", ["Починил велосипед", "Приготовил обед", "Купил мебель"]],
+        ["Утром автобус пришёл вовремя, и пассажиры быстро сели.", "Когда пришёл автобус?", "Утром", ["Ночью", "Вечером", "Днём"]],
+        ["В классе стало тихо, когда учитель начал читать рассказ.", "Что сделал учитель?", "Начал читать рассказ", ["Открыл окно", "Решил задачу", "Написал письмо"]]
+      ];
+      const [text, question, answer, wrong] = take(passages);
+      return make(`Прочитайте: «${text}» ${question}`, [answer, ...wrong], 0, "skills");
+    }
+  }
+  return make("Выберите правильный вариант.", ["правильно", "правильная", "правильный", "правильное"], 0, "grammar");
+}
+
+function makeTurkishTopicQuestion(topicId, i) {
+  const topic = turkishTopicSeed.find((entry) => entry[0] === topicId);
+  const category = topic?.[1] || "basics";
+  const topicName = topic?.[3] || topicId;
+  const templates = turkishTopicTemplates[category];
+  const [promptTemplate, options, correct] = templates[i % templates.length];
+  const prompt = promptTemplate.replace("{topic}", topicName);
+  return makeQ(prompt, prompt, prompt, options, correct, category, {
+    uz: "Turkcha savolning to‘g‘ri variantini tanlang.",
+    en: "Choose the correct Turkish answer.",
+    ru: "Выберите правильный турецкий ответ."
   });
 }
 
@@ -814,6 +1795,10 @@ function openRegistration(editing = false) {
 }
 
 function openQuiz(mode, topicId = null) {
+  if (isDiagnosticMode(mode) && localStorage.getItem(diagnosticLockKey(mode)) === "1") {
+    showToast(t("diagnosticLockedToast"));
+    return;
+  }
   quizMode = mode;
   lastQuizMode = mode;
   lastTopicId = topicId;
@@ -821,8 +1806,16 @@ function openQuiz(mode, topicId = null) {
     ? getDiagnosticQuestions()
     : mode === "english-diagnostic"
       ? getEnglishDiagnosticQuestions()
+      : mode === "turkish-diagnostic"
+        ? getTurkishDiagnosticQuestions()
+        : mode === "russian-diagnostic"
+          ? getRussianDiagnosticQuestions()
       : mode === "english-topic"
         ? Array.from({ length: 15 }, (_, i) => makeEnglishTopicQuestion(topicId, i))
+        : mode === "turkish-topic"
+          ? Array.from({ length: 15 }, (_, i) => makeTurkishTopicQuestion(topicId, i))
+            : mode === "russian-topic"
+              ? Array.from({ length: 15 }, (_, i) => makeRussianTopicQuestion(topicId, i))
         : Array.from({ length: 15 }, (_, i) => makeTopicQuestion(topicId, i));
   currentQuestion = 0;
   selectedAnswer = null;
@@ -831,8 +1824,16 @@ function openQuiz(mode, topicId = null) {
     ? t("quizDiagnostic")
     : mode === "english-diagnostic"
       ? t("englishDiagnostic")
+      : mode === "turkish-diagnostic"
+        ? t("turkishDiagnostic")
+        : mode === "russian-diagnostic"
+          ? t("russianDiagnostic")
       : mode === "english-topic"
         ? getEnglishTopic(englishTopicSeed.find((item) => item[0] === topicId)).name
+        : mode === "turkish-topic"
+          ? getTurkishTopic(turkishTopicSeed.find((item) => item[0] === topicId)).name
+          : mode === "russian-topic"
+            ? getRussianTopic(russianTopicSeed.find((item) => item[0] === topicId)).name
         : getTopic(topicSeed.find((item) => item[0] === topicId)).name;
   $("#quiz-modal").hidden = false;
   document.body.classList.add("modal-open");
@@ -843,6 +1844,7 @@ function renderQuestion() {
   const question = quizQuestions[currentQuestion];
   const total = quizQuestions.length;
   const percent = Math.round(((currentQuestion + 1) / total) * 100);
+  const answerOptions = question.optionsByLanguage?.[language] || question.options;
   $("#question-count").textContent = `${t("question")} ${currentQuestion + 1} ${t("of")} ${total}`;
   $("#question-percent").textContent = `${percent}%`;
   $("#progress-fill").style.width = `${percent}%`;
@@ -850,11 +1852,15 @@ function renderQuestion() {
   $("#quiz-title").textContent = title;
   $("#question-category").textContent = modeIsEnglish()
     ? englishCategoryLabels[language][question.category] || englishCategoryLabels[language].basics
-    : categoryLabels[language][question.category] || categoryLabels[language].numbers;
+    : modeIsTurkish()
+      ? turkishCategoryLabels[language][question.category] || turkishCategoryLabels[language].basics
+      : modeIsRussian()
+        ? russianCategoryLabels[language][question.category] || russianCategoryLabels[language].grammar
+      : categoryLabels[language][question.category] || categoryLabels[language].numbers;
   $("#quiz-hint").textContent = t("selectAnswer");
   $("#next-question").disabled = true;
   $("#next-question").innerHTML = `<span>${currentQuestion === total - 1 ? (language === "en" ? "See results" : language === "ru" ? "Результат" : "Natijani ko‘rish") : t("nextQuestion")}</span><span class="button__arrow">→</span>`;
-  $("#answer-list").innerHTML = question.options.map((option, index) =>
+  $("#answer-list").innerHTML = answerOptions.map((option, index) =>
     `<button type="button" class="answer-option" data-answer="${index}" aria-pressed="false"><span class="answer-option__letter">${String.fromCharCode(65 + index)}</span><span>${option}</span><span class="answer-option__check">✓</span></button>`
   ).join("");
 }
@@ -883,22 +1889,35 @@ function advanceQuestion() {
 }
 
 function showResults() {
-  const correctCount = quizQuestions.reduce((sum, question, index) => sum + (question.options[answers[index]] === question.answer ? 1 : 0), 0);
+  const getAnswerOptions = (question) => question.optionsByLanguage?.[language] || question.options;
+  const getCorrectAnswer = (question) => question.answerByLanguage?.[language] || question.answer;
+  const correctCount = quizQuestions.reduce((sum, question, index) => sum + (getAnswerOptions(question)[answers[index]] === getCorrectAnswer(question) ? 1 : 0), 0);
   const ratio = correctCount / quizQuestions.length;
   const level = ratio < 0.2 ? 1 : ratio < 0.4 ? 2 : ratio < 0.64 ? 3 : ratio < 0.84 ? 4 : 5;
-  const misses = quizQuestions.map((question, index) => ({ question, answer: answers[index] })).filter(({ question, answer }) => question.options[answer] !== question.answer);
+  const misses = quizQuestions.map((question, index) => ({ question, answer: answers[index] })).filter(({ question, answer }) => getAnswerOptions(question)[answer] !== getCorrectAnswer(question));
+  quizHasMistakes = misses.length > 0;
+  const isDiagnostic = isDiagnosticMode();
+  $("#diagnostic-lock-notice").hidden = true;
+  $("#reveal-answers").hidden = !isDiagnostic;
+  $("#retry-quiz").hidden = false;
   $("#score-number").textContent = correctCount;
   $("#score-total").textContent = quizQuestions.length;
   $("#result-badge").textContent = `${correctCount}/${quizQuestions.length}`;
   $("#result-title").textContent = t("resultHello", { name: studentName || (language === "en" ? "learner" : language === "ru" ? "ученик" : "o‘quvchi") });
   $("#result-subtitle").textContent = t("resultSubtitle");
   $("#level-name").textContent = t(`level${level}`);
-  $("#level-description").textContent = modeIsEnglish() ? t(`englishLevel${level}Desc`) : t(`level${level}Desc`);
-  $("#mistakes-panel").hidden = misses.length === 0;
-  $("#mistakes-list").innerHTML = misses.slice(0, 25).map(({ question, answer }, index) => {
+  $("#level-description").textContent = modeIsEnglish()
+    ? t(`englishLevel${level}Desc`)
+    : modeIsTurkish()
+      ? t(`turkishLevel${level}Desc`)
+      : modeIsRussian()
+        ? t(`russianLevel${level}Desc`)
+      : t(`level${level}Desc`);
+  $("#mistakes-panel").hidden = isDiagnostic || misses.length === 0;
+  $("#mistakes-list").innerHTML = misses.map(({ question, answer }, index) => {
     const prompt = question.prompt[language] || question.prompt.uz;
     const explanation = question.explanation[language] || question.explanation.en || "";
-    return `<article class="mistake-item"><div class="mistake-item__number">${String(index + 1).padStart(2, "0")}</div><div class="mistake-item__body"><strong>${prompt}</strong><div><span class="mistake-wrong">${t("mistakeYourAnswer")}: ${answer === undefined ? t("notAnswered") : question.options[answer]}</span><span class="mistake-right">${t("mistakeCorrect")}: ${question.answer}</span></div>${explanation ? `<p class="mistake-explanation">${explanation}</p>` : ""}</div></article>`;
+    return `<article class="mistake-item"><div class="mistake-item__number">${String(index + 1).padStart(2, "0")}</div><div class="mistake-item__body"><strong>${prompt}</strong><div><span class="mistake-wrong">${t("mistakeYourAnswer")}: ${answer === undefined ? t("notAnswered") : getAnswerOptions(question)[answer]}</span><span class="mistake-right">${t("mistakeCorrect")}: ${getCorrectAnswer(question)}</span></div>${explanation ? `<p class="mistake-explanation">${explanation}</p>` : ""}</div></article>`;
   }).join("") || `<p class="no-mistakes">${t("noMistakes")}</p>`;
   if (quizMode === "topic" && lastTopicId) {
     const previousBest = Number(localStorage.getItem(`bilim-topic-${lastTopicId}`) || 0);
@@ -910,6 +1929,16 @@ function showResults() {
     if (correctCount > previousBest) localStorage.setItem(`bilim-english-topic-${lastTopicId}`, String(correctCount));
     localStorage.setItem(`bilim-english-topic-done-${lastTopicId}`, "1");
   }
+  if (quizMode === "turkish-topic" && lastTopicId) {
+    const previousBest = Number(localStorage.getItem(`bilim-turkish-topic-${lastTopicId}`) || 0);
+    if (correctCount > previousBest) localStorage.setItem(`bilim-turkish-topic-${lastTopicId}`, String(correctCount));
+    localStorage.setItem(`bilim-turkish-topic-done-${lastTopicId}`, "1");
+  }
+  if (quizMode === "russian-topic" && lastTopicId) {
+    const previousBest = Number(localStorage.getItem(`bilim-russian-topic-${lastTopicId}`) || 0);
+    if (correctCount > previousBest) localStorage.setItem(`bilim-russian-topic-${lastTopicId}`, String(correctCount));
+    localStorage.setItem(`bilim-russian-topic-done-${lastTopicId}`, "1");
+  }
   $("#result-modal").hidden = false;
   document.body.classList.add("modal-open");
 }
@@ -918,12 +1947,26 @@ function modeIsEnglish() {
   return quizMode === "english-diagnostic" || quizMode === "english-topic";
 }
 
+function isDiagnosticMode(mode = quizMode) {
+  return mode === "diagnostic" || mode === "english-diagnostic" || mode === "turkish-diagnostic" || mode === "russian-diagnostic";
+}
+
+function modeIsTurkish() {
+  return quizMode === "turkish-diagnostic" || quizMode === "turkish-topic";
+}
+
+function modeIsRussian() {
+  return quizMode === "russian-diagnostic" || quizMode === "russian-topic";
+}
+
 function closeQuiz() {
   if (!confirm(t("exitConfirm"))) return;
   $("#quiz-modal").hidden = true;
   document.body.classList.remove("modal-open");
   renderTopics();
   renderEnglishTopics();
+  renderTurkishTopics();
+  renderRussianTopics();
 }
 
 function showToast(message) {
@@ -934,9 +1977,35 @@ function showToast(message) {
   toastTimer = window.setTimeout(() => toast.classList.remove("is-visible"), 2600);
 }
 
+function getPageFromHash() {
+  const hash = window.location.hash.slice(1);
+  if (["home", "math", "english", "turkish", "russian", "about"].includes(hash)) return hash;
+  if (hash === "topics" || hash === "diagnostic") return "math";
+  return "home";
+}
+
+function navigateToPage(page, { updateHistory = false, scroll = true } = {}) {
+  const validPages = ["home", "math", "english", "turkish", "russian", "about"];
+  const targetPage = validPages.includes(page) ? page : "home";
+  $$(".page-view").forEach((view) => {
+    view.hidden = view.dataset.pageView !== targetPage;
+  });
+  $$(".main-nav [data-page-link]").forEach((link) => {
+    const isActive = link.dataset.pageLink === targetPage;
+    link.classList.toggle("is-active", isActive);
+    if (isActive) link.setAttribute("aria-current", "page");
+    else link.removeAttribute("aria-current");
+  });
+  if (updateHistory && window.location.hash !== `#${targetPage}`) {
+    window.history.pushState({ page: targetPage }, "", `#${targetPage}`);
+  }
+  if (scroll) window.scrollTo({ top: 0, behavior: "smooth" });
+}
+
 function init() {
   const savedTheme = localStorage.getItem("bilim-theme");
   if (savedTheme === "dark") document.documentElement.dataset.theme = "dark";
+  navigateToPage(getPageFromHash(), { scroll: false });
   applyLanguage();
   const minimumLoader = new Promise((resolve) => window.setTimeout(resolve, 850));
   Promise.all([minimumLoader, new Promise((resolve) => {
@@ -986,6 +2055,8 @@ $("#theme-toggle").addEventListener("click", () => {
 $("#start-diagnostic").addEventListener("click", () => openQuiz("diagnostic"));
 $("#begin-test").addEventListener("click", () => openQuiz("diagnostic"));
 $("#begin-english-test").addEventListener("click", () => openQuiz("english-diagnostic"));
+$("#begin-turkish-test").addEventListener("click", () => openQuiz("turkish-diagnostic"));
+$("#begin-russian-test").addEventListener("click", () => openQuiz("russian-diagnostic"));
 $("#topic-filters").addEventListener("click", (event) => {
   const button = event.target.closest("[data-filter]");
   if (!button) return;
@@ -1001,25 +2072,51 @@ $("#english-topic-grid").addEventListener("click", (event) => {
   const button = event.target.closest("[data-english-topic]");
   if (button) openQuiz("english-topic", button.dataset.englishTopic);
 });
+$("#turkish-topic-grid").addEventListener("click", (event) => {
+  const button = event.target.closest("[data-turkish-topic]");
+  if (button) openQuiz("turkish-topic", button.dataset.turkishTopic);
+});
+$("#russian-topic-grid").addEventListener("click", (event) => {
+  const button = event.target.closest("[data-russian-topic]");
+  if (button) openQuiz("russian-topic", button.dataset.russianTopic);
+});
 $("#answer-list").addEventListener("click", (event) => {
   const button = event.target.closest("[data-answer]");
   if (button) selectAnswer(Number(button.dataset.answer));
 });
 $("#next-question").addEventListener("click", advanceQuestion);
 $("#close-quiz").addEventListener("click", closeQuiz);
+$("#reveal-answers").addEventListener("click", () => {
+  if (!isDiagnosticMode()) return;
+  localStorage.setItem(diagnosticLockKey(quizMode), "1");
+  $("#mistakes-panel").hidden = !quizHasMistakes;
+  $("#diagnostic-lock-notice").hidden = false;
+  $("#reveal-answers").hidden = true;
+  $("#retry-quiz").hidden = true;
+});
 $("#close-result").addEventListener("click", () => {
   $("#result-modal").hidden = true;
   document.body.classList.remove("modal-open");
   renderTopics();
   renderEnglishTopics();
+  renderTurkishTopics();
+  renderRussianTopics();
 });
 $("#close-result-continue").addEventListener("click", () => {
   $("#result-modal").hidden = true;
   document.body.classList.remove("modal-open");
   renderTopics();
   renderEnglishTopics();
-  if (quizMode === "topic") $("#topics").scrollIntoView({ behavior: "smooth" });
-  if (quizMode === "english-topic") $("#english").scrollIntoView({ behavior: "smooth" });
+  renderTurkishTopics();
+  renderRussianTopics();
+  const page = quizMode === "english-diagnostic" || quizMode === "english-topic"
+    ? "english"
+    : quizMode === "turkish-diagnostic" || quizMode === "turkish-topic"
+      ? "turkish"
+      : quizMode === "russian-diagnostic" || quizMode === "russian-topic"
+        ? "russian"
+        : "math";
+  navigateToPage(page, { updateHistory: true });
 });
 $("#retry-quiz").addEventListener("click", () => {
   $("#result-modal").hidden = true;
@@ -1028,11 +2125,17 @@ $("#retry-quiz").addEventListener("click", () => {
 $("#menu-toggle").addEventListener("click", () => {
   $(".main-nav").classList.toggle("is-open");
 });
+$$("[data-page-link]").forEach((link) => link.addEventListener("click", (event) => {
+  event.preventDefault();
+  navigateToPage(link.dataset.pageLink, { updateHistory: true });
+}));
 $$(".main-nav a").forEach((link) => link.addEventListener("click", () => $(".main-nav").classList.remove("is-open")));
 $$("[data-home]").forEach((link) => link.addEventListener("click", (event) => {
   event.preventDefault();
-  window.scrollTo({ top: 0, behavior: "smooth" });
+  navigateToPage("home", { updateHistory: true });
 }));
+window.addEventListener("hashchange", () => navigateToPage(getPageFromHash(), { scroll: false }));
+window.addEventListener("popstate", () => navigateToPage(getPageFromHash()));
 document.addEventListener("keydown", (event) => {
   if ($("#quiz-modal").hidden) return;
   if (["1", "2", "3", "4"].includes(event.key)) selectAnswer(Number(event.key) - 1);

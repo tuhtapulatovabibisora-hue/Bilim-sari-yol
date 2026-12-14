@@ -2,8 +2,86 @@
 
 $brand-green: #2f7251;
 $page-background: #f6f7f2;
+$russian-blue: #466c9b;
 
 :root {
   --green: #{$brand-green};
   --page: #{$page-background};
+}
+
+.russian-section {
+  padding: 82px 0 74px;
+  overflow: hidden;
+  background: linear-gradient(145deg, color-mix(in srgb, #e4edf7, var(--surface) 58%), var(--surface));
+  border-block: 1px solid var(--line);
+}
+
+.diagnostic-card--russian .diagnostic-card__icon {
+  background: #e4edf7;
+  color: $russian-blue;
+  font-size: 17px;
+  font-weight: 800;
+  transform: rotate(3deg);
+}
+
+.russian-topic-grid {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 13px;
+}
+
+.russian-topic-card {
+  position: relative;
+  display: flex;
+  min-height: 201px;
+  flex-direction: column;
+  overflow: hidden;
+  padding: 18px 17px 14px;
+  border: 1px solid var(--line);
+  border-radius: 12px;
+  background: var(--surface);
+  animation: card-in .35s ease both;
+  animation-delay: var(--card-delay);
+  transition: transform .2s, box-shadow .2s, border-color .2s;
+
+  &:hover {
+    transform: translateY(-4px);
+    border-color: color-mix(in srgb, $russian-blue, var(--line) 42%);
+    box-shadow: 0 14px 34px rgba(20, 45, 70, .1);
+  }
+
+  h3 {
+    margin: 3px 0 5px;
+    font: 800 13px/1.35 var(--heading);
+    letter-spacing: -.25px;
+  }
+
+  > p {
+    min-height: 31px;
+    margin: 0;
+    color: var(--muted);
+    font-size: 9px;
+    line-height: 1.55;
+  }
+}
+
+.fact-strip--russian {
+  border-top: 0;
+  background: color-mix(in srgb, #e4edf7, var(--surface) 30%);
+
+  .fact-strip__label { color: #365b88; }
+  .fact-item span { color: #a53d4a; }
+  .fact-strip__track { animation-name: marquee-right; animation-duration: 40s; }
+}
+
+@media (max-width: 900px) {
+  .russian-topic-grid { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+}
+
+@media (max-width: 650px) {
+  .russian-section { padding: 62px 0 58px; }
+  .russian-topic-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 9px; }
+  .russian-topic-card { min-height: 190px; padding: 13px 12px 11px; }
+  .russian-topic-card h3 { font-size: 11px; }
+  .russian-topic-card > p { font-size: 8px; }
 }
