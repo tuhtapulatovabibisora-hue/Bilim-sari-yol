@@ -87,6 +87,7 @@ h1, h2, h3, p { margin-top: 0; }
 .hero__description { max-width: 440px; margin-bottom: 26px; color: var(--muted); font-size: 14px; line-height: 1.8; }
 .hero__actions { display: flex; align-items: center; gap: 24px; }
 .button { display: inline-flex; min-height: 48px; align-items: center; justify-content: center; gap: 18px; padding: 0 18px; border: 1px solid transparent; border-radius: 9px; cursor: pointer; font-size: 12px; font-weight: 700; transition: transform .2s, background .2s, box-shadow .2s; }
+.button[hidden] { display: none; }
 .button:hover:not(:disabled) { transform: translateY(-2px); box-shadow: 0 8px 20px rgba(47, 114, 81, .16); }
 .button--primary { background: var(--green); color: #fff; }
 .button--primary:hover:not(:disabled) { background: var(--green-dark); }
