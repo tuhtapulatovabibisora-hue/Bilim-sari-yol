@@ -21,10 +21,10 @@ const translations = {
     nameLabel: "Ismingiz", namePlaceholder: "Masalan: Bibisora", enterButton: "Boshlash", privacyNote: "Ro‘yxatdan o‘tish tez va bepul",
     nextQuestion: "Keyingi savol", selectAnswer: "Javobni tanlang", answerSelected: "Javob tanlandi",
     question: "Savol", of: "/", resultEyebrow: "SIZNING NATIJANGIZ", correctAnswers: "to‘g‘ri javob",
-    yourLevel: "Sizning darajangiz", reviewMistakes: "Xatolarni ko‘rib chiqish", tryAgain: "Yana bir urinish",
+    yourLevel: "Sizning darajangiz", reviewMistakes: "Xatolarni ko‘rib chiqish", reviewAllAnswers: "Barcha javoblar", tryAgain: "Yana bir urinish",
     revealAnswers: "Javoblarni ko‘rish",
-    diagnosticLockedNotice: "Javoblarni ko‘rdingiz. Bu 30 savolli testni endi qayta topshira olmaysiz.",
-    diagnosticLockedToast: "Bu 30 savolli testda javoblarni ko‘rgansiz, shu sabab uni qayta topshira olmaysiz.",
+    diagnosticLockedNotice: "Javoblaringiz ko‘rib chiqildi.",
+    diagnosticLockedToast: "Bu test natijasi saqlangan.",
     continueLearning: "O‘rganishni davom ettirish", noMistakes: "Ajoyib! Xato javob yo‘q.",
     level1: "Boshlang‘ich", level2: "Rivojlanayotgan", level3: "Yaxshi", level4: "Ilg‘or", level5: "Ekspert",
     level1Desc: "Asoslardan boshlang — har bir mashq sizni oldinga olib boradi.",
@@ -100,10 +100,10 @@ const translations = {
     nameLabel: "Your name", namePlaceholder: "For example, Alex", enterButton: "Get started", privacyNote: "Quick and free to join",
     nextQuestion: "Next question", selectAnswer: "Choose an answer", answerSelected: "Answer selected",
     question: "Question", of: "of", resultEyebrow: "YOUR RESULTS", correctAnswers: "correct answers",
-    yourLevel: "Your level", reviewMistakes: "Review your mistakes", tryAgain: "Try again",
+    yourLevel: "Your level", reviewMistakes: "Review your mistakes", reviewAllAnswers: "All answers", tryAgain: "Try again",
     revealAnswers: "View answers",
-    diagnosticLockedNotice: "You have viewed the answers. You cannot retake this 30-question test.",
-    diagnosticLockedToast: "You have viewed the answers for this 30-question test, so you cannot retake it.",
+    diagnosticLockedNotice: "Your answers have been reviewed.",
+    diagnosticLockedToast: "This test result has been saved.",
     continueLearning: "Continue learning", noMistakes: "Brilliant! No incorrect answers.",
     level1: "Getting started", level2: "Developing", level3: "Proficient", level4: "Advanced", level5: "Expert",
     level1Desc: "Start with the basics — every practice takes you a step forward.",
@@ -179,10 +179,10 @@ const translations = {
     nameLabel: "Ваше имя", namePlaceholder: "Например, Анна", enterButton: "Начать", privacyNote: "Быстрая и бесплатная регистрация",
     nextQuestion: "Следующий вопрос", selectAnswer: "Выберите ответ", answerSelected: "Ответ выбран",
     question: "Вопрос", of: "из", resultEyebrow: "ВАШ РЕЗУЛЬТАТ", correctAnswers: "правильных ответов",
-    yourLevel: "Ваш уровень", reviewMistakes: "Разбор ошибок", tryAgain: "Попробовать ещё раз",
+    yourLevel: "Ваш уровень", reviewMistakes: "Разбор ошибок", reviewAllAnswers: "Все ответы", tryAgain: "Попробовать ещё раз",
     revealAnswers: "Посмотреть ответы",
-    diagnosticLockedNotice: "Вы посмотрели ответы. Повторно пройти этот тест из 30 вопросов нельзя.",
-    diagnosticLockedToast: "Вы уже посмотрели ответы в этом тесте из 30 вопросов, поэтому пройти его повторно нельзя.",
+    diagnosticLockedNotice: "Ваши ответы просмотрены.",
+    diagnosticLockedToast: "Результат этого теста сохранён.",
     continueLearning: "Продолжить обучение", noMistakes: "Прекрасно! Ошибок нет.",
     level1: "Начальный", level2: "Развивающийся", level3: "Хороший", level4: "Продвинутый", level5: "Эксперт",
     level1Desc: "Начните с основ — каждая тренировка приближает вас к цели.",
@@ -687,8 +687,12 @@ const russianFacts = {
 
 const $ = (selector, root = document) => root.querySelector(selector);
 const $$ = (selector, root = document) => [...root.querySelectorAll(selector)];
+const supabaseClient = window.supabase?.createClient(
+  "https://nqqftubqvtcktfawgqjk.supabase.co",
+  "sb_publishable_zgfejkel_2c8Jpzn61pLlQ_6zylFbH2"
+);
 let language = localStorage.getItem("bilim-language") || "uz";
-let studentName = localStorage.getItem("bilim-student-name") || "";
+let studentName = "";
 let activeFilter = "all";
 let quizQuestions = [];
 let quizMode = "diagnostic";
@@ -699,6 +703,7 @@ let lastQuizMode = "diagnostic";
 let lastTopicId = null;
 let quizHasMistakes = false;
 let toastTimer;
+let pendingQuiz = null;
 const diagnosticLockKey = (mode) => `bilim-diagnostic-answers-viewed-${mode}`;
 
 function t(key, vars = {}) {
@@ -714,6 +719,7 @@ function applyLanguage() {
   $("#language-select").value = language;
   $("#profile-name").textContent = studentName || (language === "en" ? "Hello!" : language === "ru" ? "Привет!" : "Salom!");
   $(".profile-avatar").textContent = studentName ? studentName.trim().charAt(0).toUpperCase() : "S";
+  $("#profile-logout").hidden = !studentName;
   renderFilters();
   renderTopics();
   renderEnglishTopics();
@@ -1794,9 +1800,121 @@ function openRegistration(editing = false) {
   window.setTimeout(() => $("#student-name").focus(), 50);
 }
 
+function makeAdvancedTopicQuestion(topicId, i) {
+  const n = i + 7;
+  const x = n + 5;
+  const y = (n % 6) + 2;
+  const z = (n % 4) + 3;
+  const choose = (uz, en, ru, options, correct, category) =>
+    makeQ(uz, en, ru, options, correct, category, {
+      uz: "Bir nechta bosqichni bajaring va javobni tekshiring.",
+      en: "Complete the steps carefully and verify the final answer.",
+      ru: "Выполните несколько шагов и проверьте окончательный ответ."
+    });
+
+  const arithmetic = [
+    {
+      uz: `Murakkab hisob: (${x} + ${y}) × ${z} − ${n} = ?`,
+      en: `Advanced calculation: (${x} + ${y}) × ${z} − ${n} = ?`,
+      ru: `Сложное вычисление: (${x} + ${y}) × ${z} − ${n} = ?`,
+      answer: (x + y) * z - n
+    },
+    {
+      uz: `Qo‘llab hisoblang: ${x} × ${z} + ${y} × ${n} = ?`,
+      en: `Calculate carefully: ${x} × ${z} + ${y} × ${n} = ?`,
+      ru: `Вычислите внимательно: ${x} × ${z} + ${y} × ${n} = ?`,
+      answer: x * z + y * n
+    }
+  ][i % 2];
+  if (["arithmetic", "multiplication", "fractions", "decimals", "divisibility", "integers"].includes(topicId)) {
+    const answer = arithmetic.answer;
+    return choose(arithmetic.uz, arithmetic.en, arithmetic.ru,
+      [answer, answer + z, answer - y, answer + x].map(String), 0, "numbers");
+  }
+
+  if (["equations", "expressions", "powers", "ratios", "percentages", "sequences"].includes(topicId)) {
+    const left = y * x + z;
+    const answer = x;
+    return choose(
+      `Murakkab tenglama: ${y}x + ${z} = ${left}. x = ?`,
+      `Advanced equation: ${y}x + ${z} = ${left}. Find x.`,
+      `Сложное уравнение: ${y}x + ${z} = ${left}. Найдите x.`,
+      [answer, answer + y, answer - 1, answer + z].map(String),
+      0,
+      "algebra"
+    );
+  }
+
+  if (["geometry", "area", "angles", "triangles", "circles", "solids"].includes(topicId)) {
+    const answer = topicId === "triangles" ? 180 - (30 + n) : topicId === "angles" ? 180 - n : topicId === "circles" ? x * 2 : topicId === "solids" ? x * x * x : x * y;
+    const prompt = topicId === "triangles"
+      ? [`Murakkab uchburchak: 30° va ${n}° berilgan. Uchinchi burchak?`, `Advanced triangle: angles 30° and ${n}° are given. Find the third.`, `Сложный треугольник: даны углы 30° и ${n}°. Найдите третий.`]
+      : topicId === "angles"
+        ? [`Murakkab burchak: ${n}° bilan birga qo‘shni burchakni toping.`, `Advanced angle: find the supplementary angle to ${n}°.`, `Сложный угол: найдите смежный угол к ${n}°.`]
+        : topicId === "circles"
+          ? [`Aylana radiusi ${x} bo‘lsa, diametri?`, `If the radius of a circle is ${x}, find the diameter.`, `Если радиус окружности равен ${x}, найдите диаметр.`]
+          : topicId === "solids"
+            ? [`Tomoni ${x} bo‘lgan kub hajmi?`, `Find the volume of a cube with side ${x}.`, `Найдите объём куба со стороной ${x}.`]
+            : [`To‘g‘ri to‘rtburchak tomonlari ${x} va ${y} bo‘lsa, yuzi?`, `Find the area of a rectangle with sides ${x} and ${y}.`, `Найдите площадь прямоугольника со сторонами ${x} и ${y}.`];
+    return choose(prompt[0], prompt[1], prompt[2],
+      [answer, answer + x, answer - y, answer + z].map(String), 0, "geometry");
+  }
+
+  if (["functions", "probability", "statistics"].includes(topicId)) {
+    const answer = topicId === "probability" ? "1/6" : topicId === "statistics" ? x : y;
+    const prompts = topicId === "probability"
+      ? [`Murakkab ehtimollik: kubikda toq son tushish ehtimoli?`, `Advanced probability: probability of rolling an odd number?`, `Сложная вероятность: вероятность выпадения нечётного числа?`]
+      : topicId === "statistics"
+        ? [`${x}, ${x + y}, ${x + y * 2} sonlari o‘rta arifmetigi?`, `Find the mean of ${x}, ${x + y}, and ${x + y * 2}.`, `Найдите среднее чисел ${x}, ${x + y} и ${x + y * 2}.`]
+        : [`f(x) = ${y}x − ${z}. f(${x}) = ?`, `f(x) = ${y}x − ${z}. Find f(${x}).`, `f(x) = ${y}x − ${z}. Найдите f(${x}).`];
+    const options = topicId === "probability"
+      ? ["1/2", "1/6", "1/3", "2/3"]
+      : topicId === "statistics"
+        ? [x + y, x, x + y * 2, y].map(String)
+        : [y * x - z, y * x, y - z, x - z].map(String);
+    const correctIndex = topicId === "probability" ? 0 : topicId === "statistics" ? 0 : 0;
+    if (topicId === "probability") return choose(prompts[0], prompts[1], prompts[2], options, correctIndex, "more");
+    if (topicId === "statistics") {
+      return choose(prompts[0], prompts[1], prompts[2], options, 0, "more");
+    }
+    return choose(prompts[0], prompts[1], prompts[2], options, 0, "more");
+  }
+
+  const answer = x * z - y;
+  return choose(
+    `Murakkab masala: ${x} × ${z} − ${y} = ?`,
+    `Advanced problem: ${x} × ${z} − ${y} = ?`,
+    `Сложная задача: ${x} × ${z} − ${y} = ?`,
+    [answer, answer + z, answer - x, answer + y].map(String),
+    0,
+    "numbers"
+  );
+}
+
+function makeAdvancedLanguageQuestion(question, i = 0) {
+  const shift = (i * 3) % 4;
+  const options = [...question.options.slice(shift), ...question.options.slice(0, shift)];
+  const correctAnswer = question.answer;
+  const correctIndex = options.indexOf(correctAnswer);
+  return makeQ(
+    `Murakkak savol: ${question.prompt.uz}`,
+    `Advanced question: ${question.prompt.en}`,
+    `Сложный вопрос: ${question.prompt.ru}`,
+    options,
+    correctIndex,
+    question.category,
+    {
+      uz: "Kontekstni va barcha variantlarni tahlil qilib javob bering.",
+      en: "Analyze the context and every option before answering.",
+      ru: "Проанализируйте контекст и все варианты перед ответом."
+    }
+  );
+}
+
 function openQuiz(mode, topicId = null) {
-  if (isDiagnosticMode(mode) && localStorage.getItem(diagnosticLockKey(mode)) === "1") {
-    showToast(t("diagnosticLockedToast"));
+  if (!studentName) {
+    pendingQuiz = { mode, topicId };
+    openRegistration(false);
     return;
   }
   quizMode = mode;
@@ -1811,12 +1929,12 @@ function openQuiz(mode, topicId = null) {
         : mode === "russian-diagnostic"
           ? getRussianDiagnosticQuestions()
       : mode === "english-topic"
-        ? Array.from({ length: 15 }, (_, i) => makeEnglishTopicQuestion(topicId, i))
+          ? Array.from({ length: 15 }, (_, i) => makeAdvancedLanguageQuestion(makeEnglishTopicQuestion(topicId, i + 5), i))
         : mode === "turkish-topic"
-          ? Array.from({ length: 15 }, (_, i) => makeTurkishTopicQuestion(topicId, i))
+            ? Array.from({ length: 15 }, (_, i) => makeAdvancedLanguageQuestion(makeTurkishTopicQuestion(topicId, i + 5), i))
             : mode === "russian-topic"
-              ? Array.from({ length: 15 }, (_, i) => makeRussianTopicQuestion(topicId, i))
-        : Array.from({ length: 15 }, (_, i) => makeTopicQuestion(topicId, i));
+                ? Array.from({ length: 15 }, (_, i) => makeAdvancedLanguageQuestion(makeRussianTopicQuestion(topicId, i + 5), i))
+          : Array.from({ length: 15 }, (_, i) => makeAdvancedTopicQuestion(topicId, i));
   currentQuestion = 0;
   selectedAnswer = null;
   answers = [];
@@ -1895,11 +2013,14 @@ function showResults() {
   const ratio = correctCount / quizQuestions.length;
   const level = ratio < 0.2 ? 1 : ratio < 0.4 ? 2 : ratio < 0.64 ? 3 : ratio < 0.84 ? 4 : 5;
   const misses = quizQuestions.map((question, index) => ({ question, answer: answers[index] })).filter(({ question, answer }) => getAnswerOptions(question)[answer] !== getCorrectAnswer(question));
+  const reviewItems = isDiagnosticMode()
+    ? misses
+    : quizQuestions.map((question, index) => ({ question, answer: answers[index] }));
   quizHasMistakes = misses.length > 0;
   const isDiagnostic = isDiagnosticMode();
   $("#diagnostic-lock-notice").hidden = true;
   $("#reveal-answers").hidden = !isDiagnostic;
-  $("#retry-quiz").hidden = false;
+  $("#retry-quiz").hidden = isDiagnostic;
   $("#score-number").textContent = correctCount;
   $("#score-total").textContent = quizQuestions.length;
   $("#result-badge").textContent = `${correctCount}/${quizQuestions.length}`;
@@ -1913,11 +2034,15 @@ function showResults() {
       : modeIsRussian()
         ? t(`russianLevel${level}Desc`)
       : t(`level${level}Desc`);
-  $("#mistakes-panel").hidden = isDiagnostic || misses.length === 0;
-  $("#mistakes-list").innerHTML = misses.map(({ question, answer }, index) => {
+  $("#mistakes-panel").hidden = isDiagnostic || reviewItems.length === 0;
+  $("#mistakes-panel h3").textContent = t(isDiagnostic ? "reviewMistakes" : "reviewAllAnswers");
+  $("#mistakes-list").innerHTML = reviewItems.map(({ question, answer }, index) => {
     const prompt = question.prompt[language] || question.prompt.uz;
     const explanation = question.explanation[language] || question.explanation.en || "";
-    return `<article class="mistake-item"><div class="mistake-item__number">${String(index + 1).padStart(2, "0")}</div><div class="mistake-item__body"><strong>${prompt}</strong><div><span class="mistake-wrong">${t("mistakeYourAnswer")}: ${answer === undefined ? t("notAnswered") : getAnswerOptions(question)[answer]}</span><span class="mistake-right">${t("mistakeCorrect")}: ${getCorrectAnswer(question)}</span></div>${explanation ? `<p class="mistake-explanation">${explanation}</p>` : ""}</div></article>`;
+    const userAnswer = answer === undefined ? t("notAnswered") : getAnswerOptions(question)[answer];
+    const answerIsCorrect = userAnswer === getCorrectAnswer(question);
+    const answerClass = answerIsCorrect ? "mistake-right" : "mistake-wrong";
+    return `<article class="mistake-item"><div class="mistake-item__number">${String(index + 1).padStart(2, "0")}</div><div class="mistake-item__body"><strong>${prompt}</strong><div><span class="${answerClass}">${t("mistakeYourAnswer")}: ${userAnswer}</span><span class="mistake-right">${t("mistakeCorrect")}: ${getCorrectAnswer(question)}</span></div>${explanation ? `<p class="mistake-explanation">${explanation}</p>` : ""}</div></article>`;
   }).join("") || `<p class="no-mistakes">${t("noMistakes")}</p>`;
   if (quizMode === "topic" && lastTopicId) {
     const previousBest = Number(localStorage.getItem(`bilim-topic-${lastTopicId}`) || 0);
@@ -1939,6 +2064,21 @@ function showResults() {
     if (correctCount > previousBest) localStorage.setItem(`bilim-russian-topic-${lastTopicId}`, String(correctCount));
     localStorage.setItem(`bilim-russian-topic-done-${lastTopicId}`, "1");
   }
+  saveTestResult({
+    studentName: studentName || (language === "en" ? "Learner" : language === "ru" ? "Ученик" : "O‘quvchi"),
+    subject: modeIsEnglish() ? "English" : modeIsTurkish() ? "Turkish" : modeIsRussian() ? "Russian" : "Mathematics",
+    testType: isDiagnosticMode() ? "diagnostic" : "advanced-topic",
+    topicId: lastTopicId,
+    score: correctCount,
+    total: quizQuestions.length,
+    percentage: Math.round((correctCount / quizQuestions.length) * 100),
+    level,
+    answers: quizQuestions.map((question, index) => ({
+      prompt: question.prompt[language] || question.prompt.uz,
+      selected: answers[index] === undefined ? null : (question.optionsByLanguage?.[language] || question.options)[answers[index]],
+      correct: question.answerByLanguage?.[language] || question.answer
+    }))
+  });
   $("#result-modal").hidden = false;
   document.body.classList.add("modal-open");
 }
@@ -2002,19 +2142,89 @@ function navigateToPage(page, { updateHistory = false, scroll = true } = {}) {
   if (scroll) window.scrollTo({ top: 0, behavior: "smooth" });
 }
 
+async function saveTestResult(result) {
+  if (!supabaseClient) return;
+  const payload = {
+    student_name: result.studentName,
+    subject: result.subject,
+    test_type: result.testType,
+    topic_id: result.topicId,
+    score: result.score,
+    total: result.total,
+    percentage: result.percentage,
+    level: result.level,
+    answers: result.answers
+  };
+  const { error } = await supabaseClient.from("test_results").insert(payload);
+  if (error) {
+    console.error("Test natijasini saqlashda xatolik:", error.message);
+    showToast(language === "en"
+      ? "The result could not be saved. Please check Supabase setup."
+      : language === "ru"
+        ? "Результат не удалось сохранить. Проверьте настройки Supabase."
+        : "Natijani saqlab bo‘lmadi. Supabase sozlamasini tekshiring.");
+  }
+}
+
+async function loadAdminResults() {
+  if (!supabaseClient) return;
+  const { data, error } = await supabaseClient
+    .from("test_results")
+    .select("*")
+    .order("created_at", { ascending: false })
+    .limit(500);
+  if (error) {
+    $("#admin-error").textContent = error.message;
+    return;
+  }
+  $("#admin-result-count").textContent = `${data.length} natija`;
+  $("#admin-results").innerHTML = data.map((row) => `
+    <tr>
+      <td>${escapeHtml(row.student_name)}</td>
+      <td>${escapeHtml(row.subject)}</td>
+      <td>${escapeHtml(row.test_type)}${row.topic_id ? ` · ${escapeHtml(row.topic_id)}` : ""}</td>
+      <td><strong>${row.score}/${row.total}</strong> (${row.percentage}%)</td>
+      <td>${row.level}/5</td>
+      <td>${new Date(row.created_at).toLocaleString()}</td>
+    </tr>
+  `).join("");
+}
+
+function escapeHtml(value) {
+  return String(value ?? "").replace(/[&<>"']/g, (character) => ({
+    "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#039;"
+  }[character]));
+}
+
+async function showAdminDashboardIfAuthenticated() {
+  if (!supabaseClient) return false;
+  const { data: { session } } = await supabaseClient.auth.getSession();
+  if (!session || session.user.email !== "testfanlar2@gmail.com") return false;
+  $("#admin-login").hidden = true;
+  $("#admin-dashboard").hidden = false;
+  await loadAdminResults();
+  return true;
+}
+
 function init() {
   const savedTheme = localStorage.getItem("bilim-theme");
   if (savedTheme === "dark") document.documentElement.dataset.theme = "dark";
+  localStorage.removeItem("bilim-student-name");
+  studentName = "";
+  ["diagnostic", "english-diagnostic", "turkish-diagnostic", "russian-diagnostic"].forEach((mode) => {
+    localStorage.removeItem(`bilim-diagnostic-answers-viewed-${mode}`);
+  });
   navigateToPage(getPageFromHash(), { scroll: false });
   applyLanguage();
-  const minimumLoader = new Promise((resolve) => window.setTimeout(resolve, 850));
-  Promise.all([minimumLoader, new Promise((resolve) => {
-    if (document.readyState === "complete") resolve();
-    else window.addEventListener("load", resolve, { once: true });
-  })]).then(() => {
-    $("#loader").classList.add("is-hidden");
-    if (!studentName) window.setTimeout(() => openRegistration(), 300);
-  });
+  const releaseLoader = () => {
+    const loader = $("#loader");
+    if (loader) loader.classList.add("is-hidden");
+  };
+  window.setTimeout(releaseLoader, 850);
+  window.setTimeout(() => {
+    const loader = $("#loader");
+    if (loader) loader.classList.add("is-hidden");
+  }, 5000);
 }
 
 $("#registration-form").addEventListener("submit", (event) => {
@@ -2026,11 +2236,15 @@ $("#registration-form").addEventListener("submit", (event) => {
     return;
   }
   studentName = name;
-  localStorage.setItem("bilim-student-name", studentName);
   $("#registration-modal").hidden = true;
   document.body.classList.remove("modal-open");
   applyLanguage();
   showToast(language === "en" ? `Welcome, ${studentName}!` : language === "ru" ? `Добро пожаловать, ${studentName}!` : `Xush kelibsiz, ${studentName}!`);
+  if (pendingQuiz) {
+    const quizToStart = pendingQuiz;
+    pendingQuiz = null;
+    openQuiz(quizToStart.mode, quizToStart.topicId);
+  }
 });
 
 $$("[data-close-registration]").forEach((button) => button.addEventListener("click", () => {
@@ -2039,19 +2253,57 @@ $$("[data-close-registration]").forEach((button) => button.addEventListener("cli
     return;
   }
   $("#registration-modal").hidden = true;
+  pendingQuiz = null;
 }));
 
 $("#profile-button").addEventListener("click", () => openRegistration(true));
-$("#language-select").addEventListener("change", (event) => {
-  language = event.target.value;
-  localStorage.setItem("bilim-language", language);
+$("#profile-logout").addEventListener("click", () => {
+  studentName = "";
+  localStorage.removeItem("bilim-student-name");
+  pendingQuiz = null;
   applyLanguage();
+  showToast(language === "en" ? "You have left the profile." : language === "ru" ? "Вы вышли из профиля." : "Profildan chiqdingiz.");
 });
-$("#theme-toggle").addEventListener("click", () => {
-  const isDark = document.documentElement.dataset.theme !== "dark";
-  document.documentElement.dataset.theme = isDark ? "dark" : "light";
-  localStorage.setItem("bilim-theme", isDark ? "dark" : "light");
+$("#close-admin").addEventListener("click", () => {
+  $("#admin-modal").hidden = true;
+  document.body.classList.remove("modal-open");
 });
+$("#toggle-admin-password").addEventListener("click", () => {
+  const passwordInput = $("#admin-password");
+  const toggleButton = $("#toggle-admin-password");
+  const isHidden = passwordInput.type === "password";
+  passwordInput.type = isHidden ? "text" : "password";
+  toggleButton.classList.toggle("is-visible", isHidden);
+  toggleButton.setAttribute("aria-pressed", String(isHidden));
+  toggleButton.setAttribute("aria-label", isHidden ? "Parolni yashirish" : "Parolni ko‘rsatish");
+  passwordInput.focus();
+});
+$("#admin-login-form").addEventListener("submit", async (event) => {
+  event.preventDefault();
+  $("#admin-error").textContent = "";
+  const email = $("#admin-email").value.trim();
+  const password = $("#admin-password").value;
+  if (email !== "testfanlar2@gmail.com") {
+    $("#admin-error").textContent = "Faqat admin hisobiga ruxsat bor.";
+    return;
+  }
+  const { error } = await supabaseClient.auth.signInWithPassword({ email, password });
+  if (error) {
+    $("#admin-error").textContent = "Email yoki parol noto‘g‘ri.";
+    return;
+  }
+  $("#admin-login").hidden = true;
+  $("#admin-dashboard").hidden = false;
+  await loadAdminResults();
+});
+$("#admin-logout").addEventListener("click", async () => {
+  await supabaseClient?.auth.signOut();
+  $("#admin-dashboard").hidden = true;
+  $("#admin-login").hidden = false;
+  $("#admin-email").value = "";
+  $("#admin-password").value = "";
+});
+$("#admin-refresh").addEventListener("click", loadAdminResults);
 $("#start-diagnostic").addEventListener("click", () => openQuiz("diagnostic"));
 $("#begin-test").addEventListener("click", () => openQuiz("diagnostic"));
 $("#begin-english-test").addEventListener("click", () => openQuiz("english-diagnostic"));
@@ -2088,7 +2340,6 @@ $("#next-question").addEventListener("click", advanceQuestion);
 $("#close-quiz").addEventListener("click", closeQuiz);
 $("#reveal-answers").addEventListener("click", () => {
   if (!isDiagnosticMode()) return;
-  localStorage.setItem(diagnosticLockKey(quizMode), "1");
   $("#mistakes-panel").hidden = !quizHasMistakes;
   $("#diagnostic-lock-notice").hidden = false;
   $("#reveal-answers").hidden = true;
@@ -2119,27 +2370,57 @@ $("#close-result-continue").addEventListener("click", () => {
   navigateToPage(page, { updateHistory: true });
 });
 $("#retry-quiz").addEventListener("click", () => {
+  if (isDiagnosticMode()) return;
   $("#result-modal").hidden = true;
   openQuiz(lastQuizMode, lastTopicId);
 });
 $("#menu-toggle").addEventListener("click", () => {
   $(".main-nav").classList.toggle("is-open");
 });
-$$("[data-page-link]").forEach((link) => link.addEventListener("click", (event) => {
-  event.preventDefault();
-  navigateToPage(link.dataset.pageLink, { updateHistory: true });
-}));
 $$(".main-nav a").forEach((link) => link.addEventListener("click", () => $(".main-nav").classList.remove("is-open")));
-$$("[data-home]").forEach((link) => link.addEventListener("click", (event) => {
-  event.preventDefault();
-  navigateToPage("home", { updateHistory: true });
-}));
 window.addEventListener("hashchange", () => navigateToPage(getPageFromHash(), { scroll: false }));
 window.addEventListener("popstate", () => navigateToPage(getPageFromHash()));
 document.addEventListener("keydown", (event) => {
   if ($("#quiz-modal").hidden) return;
   if (["1", "2", "3", "4"].includes(event.key)) selectAnswer(Number(event.key) - 1);
   if (event.key === "Enter" && !$("#next-question").disabled) advanceQuestion();
+});
+
+// Document-level fallback: keeps header controls working even if a page
+// script is restored from browser cache or an element listener was missed.
+document.addEventListener("click", (event) => {
+  const themeButton = event.target.closest("#theme-toggle");
+  if (themeButton) {
+    const isDark = document.documentElement.dataset.theme !== "dark";
+    document.documentElement.dataset.theme = isDark ? "dark" : "light";
+    localStorage.setItem("bilim-theme", isDark ? "dark" : "light");
+  }
+
+  const adminButton = event.target.closest("#open-admin");
+  if (adminButton) {
+    $("#admin-modal").hidden = false;
+    document.body.classList.add("modal-open");
+    showAdminDashboardIfAuthenticated();
+  }
+
+  const pageLink = event.target.closest("[data-page-link]");
+  if (pageLink) {
+    event.preventDefault();
+    navigateToPage(pageLink.dataset.pageLink, { updateHistory: true });
+  }
+
+  const homeLink = event.target.closest("[data-home]");
+  if (homeLink) {
+    event.preventDefault();
+    navigateToPage("home", { updateHistory: true });
+  }
+});
+
+document.addEventListener("change", (event) => {
+  if (event.target?.id !== "language-select") return;
+  language = event.target.value;
+  localStorage.setItem("bilim-language", language);
+  applyLanguage();
 });
 
 init();

@@ -4,13 +4,22 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="theme-color" content="#f6f7f2">
+  <meta http-equiv="Cache-Control" content="no-cache, no-store, must-revalidate">
+  <meta http-equiv="Pragma" content="no-cache">
   <meta name="description" content="Bilim sari yo‘l — matematika, ingliz, turk va rus tili bo‘yicha testlar bilan bilimingizni rivojlantiring.">
   <title>Bilim sari yo‘l — Matematika va tillar</title>
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="styles.css?v=20261214">
-  <script src="app.js?v=20261214" defer></script>
+  <link rel="stylesheet" href="styles.css?v=20261218e">
+  <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2/dist/umd/supabase.min.js" defer></script>
+  <script src="app.js?v=20261218e" defer></script>
+  <script>
+    window.setTimeout(function () {
+      var loader = document.getElementById("loader");
+      if (loader) loader.classList.add("is-hidden");
+    }, 5000);
+  </script>
 </head>
 <body>
   <div class="loader" id="loader" aria-label="Sayt yuklanmoqda">
@@ -46,7 +55,9 @@
           <svg class="icon-sun" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4"></circle><path d="M12 2v2m0 16v2M4.93 4.93l1.42 1.42m11.3 11.3 1.42 1.42M2 12h2m16 0h2M4.93 19.07l1.42-1.42m11.3-11.3 1.42-1.42"></path></svg>
           <svg class="icon-moon" viewBox="0 0 24 24" aria-hidden="true"><path d="M20.2 15.4A8.5 8.5 0 0 1 8.6 3.8 8.6 8.6 0 1 0 20.2 15.4Z"></path></svg>
         </button>
+        <button class="admin-header-button" id="open-admin" type="button">Admin</button>
         <button class="profile-button" id="profile-button" type="button"><span class="profile-avatar">S</span><span id="profile-name">Salom!</span></button>
+        <button class="profile-logout" id="profile-logout" type="button" aria-label="Foydalanuvchi chiqishi" title="Chiqish" hidden>×</button>
         <button class="menu-toggle" id="menu-toggle" type="button" aria-label="Menyuni ochish"><span></span><span></span><span></span></button>
       </div>
     </header>
@@ -215,6 +226,37 @@
       <div class="mistakes-panel" id="mistakes-panel"><h3 data-i18n="reviewMistakes">Ko‘rib chiqish kerak</h3><div id="mistakes-list"></div></div>
       <p class="diagnostic-lock-notice" id="diagnostic-lock-notice" data-i18n="diagnosticLockedNotice" hidden>Javoblarni ko‘rdingiz. Bu 30 savolli testni endi qayta topshira olmaysiz.</p>
       <div class="result-actions"><button class="button button--primary" id="reveal-answers" type="button" data-i18n="revealAnswers" hidden>Javoblarni ko‘rish</button><button class="button button--primary" id="retry-quiz" type="button"><span data-i18n="tryAgain">Yana bir urinish</span><span class="button__arrow">↻</span></button><button class="button button--outline" id="close-result-continue" type="button" data-i18n="continueLearning">O‘rganishni davom ettirish</button></div>
+    </div>
+  </div>
+  <div class="modal-backdrop" id="admin-modal" role="dialog" aria-modal="true" aria-labelledby="admin-title" hidden>
+    <div class="modal admin-modal">
+      <button class="modal-close" id="close-admin" type="button" aria-label="Yopish">×</button>
+      <div id="admin-login">
+        <div class="modal-logo">A</div>
+        <h2 id="admin-title">Admin panel</h2>
+        <p>Supabase admin hisobiga kiring.</p>
+        <form id="admin-login-form" class="admin-form">
+          <label for="admin-email">Email</label>
+          <input id="admin-email" type="email" autocomplete="username" required>
+          <label for="admin-password">Parol</label>
+          <div class="password-field">
+            <input id="admin-password" type="password" autocomplete="current-password" required>
+            <button class="password-toggle" id="toggle-admin-password" type="button" aria-label="Parolni ko‘rsatish" aria-pressed="false">
+              <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M2.5 12s3.5-5 9.5-5 9.5 5 9.5 5-3.5 5-9.5 5-9.5-5-9.5-5Z"></path><circle cx="12" cy="12" r="2.5"></circle></svg>
+            </button>
+          </div>
+          <p class="form-error" id="admin-error" aria-live="polite"></p>
+          <button class="button button--primary button--full" type="submit">Kirish</button>
+        </form>
+      </div>
+      <div id="admin-dashboard" hidden>
+        <div class="admin-dashboard__top">
+          <div><span class="eyebrow">ADMIN PANEL</span><h2>Test natijalari</h2></div>
+          <button class="button button--outline" id="admin-logout" type="button">Chiqish</button>
+        </div>
+        <div class="admin-toolbar"><span id="admin-result-count">0 natija</span><button class="button button--outline" id="admin-refresh" type="button">Yangilash</button></div>
+        <div class="admin-table-wrap"><table class="admin-table"><thead><tr><th>Ism</th><th>Fan</th><th>Test</th><th>Natija</th><th>Daraja</th><th>Vaqt</th></tr></thead><tbody id="admin-results"></tbody></table></div>
+      </div>
     </div>
   </div>
   <div class="toast" id="toast" role="status" aria-live="polite"></div>
